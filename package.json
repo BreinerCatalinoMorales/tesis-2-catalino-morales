@@ -1,6 +1,5 @@
 {
   "name": "centinela-triaje",
-  "version": "1.0.1",
   "private": true,
   "description": "Prototipo local de triaje de alertas con reglas, ML y LLM",
   "dependencies": {

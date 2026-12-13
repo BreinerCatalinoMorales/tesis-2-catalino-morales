@@ -1,5 +1,4 @@
 {
-  "version": "1.0.1",
   "date": "2026-12-13",
   "files_sha256": {
     ".gitattributes": "116f60fa69ff75d4b063ecfedff96a73cb43e4f1ef3df6f09bbe933cd7169c82",
@@ -247,8 +246,8 @@
     "outputs/tesis/08_consola_soc/verificacion-navegador-v01.json": "5d8c6f995d9f9b5326534b4a040364271bec677e483be57e0d86768879b2dcf2",
     "outputs/tesis/08_consola_soc/verificacion-navegador-v02.json": "8608fcc8fea18d52844a60d12ed610b07518ef3e98a26ed8cbd3867862f95469",
     "outputs/tesis/08_consola_soc/verificacion-v02.json": "d1a96efbd2b59135a2df780813e36e24de2701d20ab14f3b0e3e9c96d511e9af",
-    "package-lock.json": "73dc23361f6c69fed3a26d37fcfcd01b05ca7768a291808fa6801a9edcce5f40",
-    "package.json": "f4d3b341e05a9549ac9a2479a4dddff26b4a4ea55829af9e7ea15a380f26da5b",
+    "package-lock.json": "2ec602f7d87fc64c25160e83929db66b50071be66aaf0f24719d5258fe1cb300",
+    "package.json": "38993b8da48a8f330bb6d8ba2a4e50b44bc7f1fae4da7ba34618334dfa2e2d09",
     "README.md": "a144102ac243e703278a0e9200796fc68e0cc53e1591f896d805b04c13e630a2",
     "requirements.txt": "d1b821290e9aff150bc217d5ebe200612a4eb6600c330edb760a9249e675c3a0",
     "scripts/import_workflow.py": "96be937e8b8bdc31d1041f463999f880007fae27d756511a687423e64265e7fe",
