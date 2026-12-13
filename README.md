@@ -57,3 +57,5 @@ Una puntuación ML no es gravedad ni probabilidad calibrada. Una cita literal de
 Este código permite inspeccionar y ejecutar un prototipo local; no es monitoreo de malware en producción. No contiene bases de propietario, credenciales ni claves de activación. Las licencias de datos y componentes se documentan por separado.
 
 Validación del paquete: se comprobaron las huellas de los artefactos distribuidos, la sintaxis Python y 22 condiciones del contrato del servicio. La instalación desde cero y el importador de n8n requieren comprobación en el entorno del revisor; no se presentan como ensayados en una máquina limpia.
+
+El repositorio distribuye los componentes y las evidencias de evaluación necesarios para inspeccionar el proyecto. Las capturas de pantalla y los materiales de preparación del informe se conservan fuera del código publicado.

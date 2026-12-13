@@ -232,13 +232,10 @@
     "outputs/tesis/04_experimentos/integracion_n8n/procedencia-n8n-v01.json": "4ba76718f9483faa6cd31361d57673303148e81a82dfbbf25150bd8023a8ab30",
     "outputs/tesis/04_experimentos/integracion_n8n_v02/auditoria-v02.json": "7e76ada2d1e24830360c1e07a767e07487aa908ae982627063c6b551742d38ff",
     "outputs/tesis/04_experimentos/integracion_n8n_v02/verificacion-publicacion-v02.json": "99d012def1579a094ffbdf29f96c036bdaa9a5cb16083976ec17056d7a3b208b",
-    "outputs/tesis/04_experimentos/integracion_n8n_v02/canvas-n8n-v02.png": "4bbc19974acd82928371c03055371ce7494b20ffdba6405384d16e377b71eb67",
     "outputs/tesis/08_consola_soc/verificacion-consola-v01.json": "420da48ca71bc9f055e1eea3784031e8b58b3c2f1c19d4648db9517089022d7d",
     "outputs/tesis/08_consola_soc/verificacion-navegador-v01.json": "5d8c6f995d9f9b5326534b4a040364271bec677e483be57e0d86768879b2dcf2",
     "outputs/tesis/08_consola_soc/verificacion-navegador-v02.json": "8608fcc8fea18d52844a60d12ed610b07518ef3e98a26ed8cbd3867862f95469",
-    "outputs/tesis/08_consola_soc/verificacion-v02.json": "d1a96efbd2b59135a2df780813e36e24de2701d20ab14f3b0e3e9c96d511e9af",
-    "outputs/tesis/08_consola_soc/llegadas-automaticas-v02.png": "d8cf9f5f00f0238f801125de82798e2045204e15f00e9f721c92f46e96dbe8d5",
-    "outputs/tesis/08_consola_soc/revision-analista-v02.png": "c0326d86cb7fc42a94284d714d018a3b9ebc71a9d3fa0ad987424f84ebdf6315"
+    "outputs/tesis/08_consola_soc/verificacion-v02.json": "d1a96efbd2b59135a2df780813e36e24de2701d20ab14f3b0e3e9c96d511e9af"
   },
   "note": "Artefactos científicos conservados; las supresiones de rutas locales se documentan individualmente. Los modelos y configuraciones predictoras permanecen intactos.",
   "path_redactions": [
