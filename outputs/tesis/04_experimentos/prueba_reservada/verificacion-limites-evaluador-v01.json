@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "synthetic_boundary_checks": 10,
+  "final_test_metrics_queried": false,
+  "scope": [
+    "No positive denominator produces undefined recall",
+    "Macro uses only scenarios with defined class denominator",
+    "Weighted and panel macro differ as expected",
+    "R2 coverage exclusions separated from labels",
+    "Empty support undefined"
+  ],
+  "scorer_sha256": "b850be07dbfe5a1868c44feeb16b132edf2fe3c9a3f6cb6519cac2f6892d1298"
+}

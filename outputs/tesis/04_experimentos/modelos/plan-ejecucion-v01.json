@@ -1,0 +1,134 @@
+{
+  "version": "0.1",
+  "registered_utc": "2026-10-21T03:43:43.626363+00:00",
+  "stage": "isolated-alert development and validation only",
+  "seed": 20261020,
+  "cohorts": [
+    "HOST-R1",
+    "NET-TRACE"
+  ],
+  "training": [
+    "fox",
+    "santos"
+  ],
+  "validation": [
+    "harrison",
+    "russellmitchell"
+  ],
+  "final_test_execution": false,
+  "candidates": [
+    {
+      "name": "lr_C0.1",
+      "kind": "logistic_regression",
+      "params": {
+        "C": 0.1
+      }
+    },
+    {
+      "name": "lr_C1",
+      "kind": "logistic_regression",
+      "params": {
+        "C": 1
+      }
+    },
+    {
+      "name": "lr_C10",
+      "kind": "logistic_regression",
+      "params": {
+        "C": 10
+      }
+    },
+    {
+      "name": "rf_depth8_leaf1",
+      "kind": "random_forest",
+      "params": {
+        "max_depth": 8,
+        "min_samples_leaf": 1
+      }
+    },
+    {
+      "name": "rf_depth8_leaf5",
+      "kind": "random_forest",
+      "params": {
+        "max_depth": 8,
+        "min_samples_leaf": 5
+      }
+    },
+    {
+      "name": "rf_depthNone_leaf1",
+      "kind": "random_forest",
+      "params": {
+        "max_depth": null,
+        "min_samples_leaf": 1
+      }
+    },
+    {
+      "name": "rf_depthNone_leaf5",
+      "kind": "random_forest",
+      "params": {
+        "max_depth": null,
+        "min_samples_leaf": 5
+      }
+    }
+  ],
+  "controls": [
+    {
+      "name": "control_detector",
+      "kind": "control_detector",
+      "params": {
+        "C": 1
+      }
+    },
+    {
+      "name": "control_family",
+      "kind": "control_family",
+      "params": {
+        "C": 1
+      }
+    },
+    {
+      "name": "control_description",
+      "kind": "control_description",
+      "params": {
+        "C": 1
+      }
+    }
+  ],
+  "thresholds": [
+    0,
+    0.01,
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95,
+    0.975,
+    0.99,
+    1
+  ],
+  "prediction": "investigate iff score>=threshold; score not asserted calibrated",
+  "selection": "Among full candidates satisfying weighted scenario-macro recall >=.95 on validation maximize weighted scenario-macro correct discard; tie recall then median warm per-alert latency (first 32 validation alerts) then name and threshold. Threshold 0 is allowed and explicitly identified as investigate-all behavior. If none feasible record failure, do not lower recall requirement.",
+  "training_weights": "Design N_h/n_h normalized within each scenario/class to equal total weight; then mean weight 1. Class-balanced scenario mixture is a design choice, not operational prevalence.",
+  "evaluation_weights": "Original design weights within each scenario/class; macro across scenarios; unweighted panel counts/rates also saved.",
+  "control_selection": "Same threshold grid and recall constraint, separately, never eligible as main full-input model",
+  "rules": [
+    "always_investigate",
+    "severity",
+    "explicit"
+  ],
+  "rule_policy": "triage_core.py fixed before validation; no post-validation rule revision in this run",
+  "refit_after_validation": false,
+  "training_vocabulary": "Fit exclusively on development, frozen for validation",
+  "sha256": {
+    "04_experimentos\\modelos\\triage_core.py": "5680481ec20258cc7b3add7fae4bda955ef7dfabc88348eb0594bb3da263d9be",
+    "03_datos\\entradas_comunes\\auditoria-solapamientos-v01.json": "7660da1f3812a697f033618a7dd21103cc271eee69bab423a31a367c249be8d5",
+    "03_datos\\viabilidad\\manifiesto-paneles-v01.json": "7fd74b4c7b10f905675abebf9ba38a947ab0c1f43d9178b6ed63ebbceb61b95e"
+  }
+}

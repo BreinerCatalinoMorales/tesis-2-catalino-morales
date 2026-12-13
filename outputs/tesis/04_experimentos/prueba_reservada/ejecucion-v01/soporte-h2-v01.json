@@ -1,0 +1,2409 @@
+{
+  "stage": "reserved_H2_descriptive_support",
+  "registered_source": {
+    "registered_utc": "2026-10-21T20:08:48.920372+00:00",
+    "source_sha256": "0ac4f58c36d04b00a410e6b4e9d53a9fd9f88b0d25ecf212fbb8b12737135962",
+    "final_metrics_not_yet_computed": true,
+    "scope": "Descriptive H2 availability and identical-input controls already in context amendment; no reselection or new predictor calls"
+  },
+  "subgroups": [
+    {
+      "cohort": "HOST-R1",
+      "method": "ML",
+      "condition": "context",
+      "has_retained_history": false,
+      "original_cases": 262,
+      "covered_cases": 262,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 8,
+        "FN": 27,
+        "TN": 165,
+        "FP": 62
+      },
+      "unweighted": {
+        "macro_recall": 0.19488636363636364,
+        "macro_correct_discard": 0.7145545314900154,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 73,
+            "recall": 0.2,
+            "recall_support": 10,
+            "correct_discard": 0.7619047619047619,
+            "correct_discard_support": 63
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 53,
+            "recall": 0.45454545454545453,
+            "recall_support": 11,
+            "correct_discard": 0.5952380952380952,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 68,
+            "recall": 0.0,
+            "recall_support": 6,
+            "correct_discard": 0.967741935483871,
+            "correct_discard_support": 62
+          },
+          {
+            "scenario": "wilson",
+            "cases": 68,
+            "recall": 0.125,
+            "recall_support": 8,
+            "correct_discard": 0.5333333333333333,
+            "correct_discard_support": 60
+          }
+        ],
+        "false_negatives_panel": 27,
+        "discarded_panel": 192
+      },
+      "original_design_weighted": {
+        "macro_recall": 0.19488636363636364,
+        "macro_correct_discard": 0.8474616191130815,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 73,
+            "recall": 0.2,
+            "recall_support": 10,
+            "correct_discard": 0.7817460317460314,
+            "correct_discard_support": 63
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 53,
+            "recall": 0.45454545454545453,
+            "recall_support": 11,
+            "correct_discard": 0.8402530644523526,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 68,
+            "recall": 0.0,
+            "recall_support": 6,
+            "correct_discard": 0.9661335841956727,
+            "correct_discard_support": 62
+          },
+          {
+            "scenario": "wilson",
+            "cases": 68,
+            "recall": 0.125,
+            "recall_support": 8,
+            "correct_discard": 0.8017137960582691,
+            "correct_discard_support": 60
+          }
+        ],
+        "false_negatives_panel": 27,
+        "discarded_panel": 192
+      },
+      "review_count": 0,
+      "precision_panel": 0.11428571428571428,
+      "discard_risk_panel": 0.140625
+    },
+    {
+      "cohort": "HOST-R1",
+      "method": "ML",
+      "condition": "masked_history",
+      "has_retained_history": false,
+      "original_cases": 262,
+      "covered_cases": 262,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 8,
+        "FN": 27,
+        "TN": 165,
+        "FP": 62
+      },
+      "unweighted": {
+        "macro_recall": 0.19488636363636364,
+        "macro_correct_discard": 0.7145545314900154,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 73,
+            "recall": 0.2,
+            "recall_support": 10,
+            "correct_discard": 0.7619047619047619,
+            "correct_discard_support": 63
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 53,
+            "recall": 0.45454545454545453,
+            "recall_support": 11,
+            "correct_discard": 0.5952380952380952,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 68,
+            "recall": 0.0,
+            "recall_support": 6,
+            "correct_discard": 0.967741935483871,
+            "correct_discard_support": 62
+          },
+          {
+            "scenario": "wilson",
+            "cases": 68,
+            "recall": 0.125,
+            "recall_support": 8,
+            "correct_discard": 0.5333333333333333,
+            "correct_discard_support": 60
+          }
+        ],
+        "false_negatives_panel": 27,
+        "discarded_panel": 192
+      },
+      "original_design_weighted": {
+        "macro_recall": 0.19488636363636364,
+        "macro_correct_discard": 0.8474616191130815,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 73,
+            "recall": 0.2,
+            "recall_support": 10,
+            "correct_discard": 0.7817460317460314,
+            "correct_discard_support": 63
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 53,
+            "recall": 0.45454545454545453,
+            "recall_support": 11,
+            "correct_discard": 0.8402530644523526,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 68,
+            "recall": 0.0,
+            "recall_support": 6,
+            "correct_discard": 0.9661335841956727,
+            "correct_discard_support": 62
+          },
+          {
+            "scenario": "wilson",
+            "cases": 68,
+            "recall": 0.125,
+            "recall_support": 8,
+            "correct_discard": 0.8017137960582691,
+            "correct_discard_support": 60
+          }
+        ],
+        "false_negatives_panel": 27,
+        "discarded_panel": 192
+      },
+      "review_count": 0,
+      "precision_panel": 0.11428571428571428,
+      "discard_risk_panel": 0.140625
+    },
+    {
+      "cohort": "HOST-R1",
+      "method": "ML",
+      "condition": "context",
+      "has_retained_history": true,
+      "original_cases": 538,
+      "covered_cases": 538,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 362,
+        "FN": 3,
+        "TN": 71,
+        "FP": 102
+      },
+      "unweighted": {
+        "macro_recall": 0.991814045463522,
+        "macro_correct_discard": 0.39169323588561333,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 127,
+            "recall": 1.0,
+            "recall_support": 90,
+            "correct_discard": 0.02702702702702703,
+            "correct_discard_support": 37
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 147,
+            "recall": 0.9887640449438202,
+            "recall_support": 89,
+            "correct_discard": 0.5344827586206896,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 132,
+            "recall": 0.9893617021276596,
+            "recall_support": 94,
+            "correct_discard": 0.6052631578947368,
+            "correct_discard_support": 38
+          },
+          {
+            "scenario": "wilson",
+            "cases": 132,
+            "recall": 0.9891304347826086,
+            "recall_support": 92,
+            "correct_discard": 0.4,
+            "correct_discard_support": 40
+          }
+        ],
+        "false_negatives_panel": 3,
+        "discarded_panel": 74
+      },
+      "original_design_weighted": {
+        "macro_recall": 0.9999575763659132,
+        "macro_correct_discard": 0.42199981020902766,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 127,
+            "recall": 1.0,
+            "recall_support": 90,
+            "correct_discard": 0.029124778237729142,
+            "correct_discard_support": 37
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 147,
+            "recall": 0.9998349290194783,
+            "recall_support": 89,
+            "correct_discard": 0.5929076099185456,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 132,
+            "recall": 0.9999976771088365,
+            "recall_support": 94,
+            "correct_discard": 0.611182875069201,
+            "correct_discard_support": 38
+          },
+          {
+            "scenario": "wilson",
+            "cases": 132,
+            "recall": 0.999997699335338,
+            "recall_support": 92,
+            "correct_discard": 0.45478397761063494,
+            "correct_discard_support": 40
+          }
+        ],
+        "false_negatives_panel": 3,
+        "discarded_panel": 74
+      },
+      "review_count": 0,
+      "precision_panel": 0.7801724137931034,
+      "discard_risk_panel": 0.04054054054054054
+    },
+    {
+      "cohort": "HOST-R1",
+      "method": "ML",
+      "condition": "masked_history",
+      "has_retained_history": true,
+      "original_cases": 538,
+      "covered_cases": 538,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 293,
+        "FN": 72,
+        "TN": 163,
+        "FP": 10
+      },
+      "unweighted": {
+        "macro_recall": 0.802437344161611,
+        "macro_correct_discard": 0.9411408005101289,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 127,
+            "recall": 0.7222222222222222,
+            "recall_support": 90,
+            "correct_discard": 0.918918918918919,
+            "correct_discard_support": 37
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 147,
+            "recall": 0.8089887640449438,
+            "recall_support": 89,
+            "correct_discard": 0.9482758620689655,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 132,
+            "recall": 0.7872340425531915,
+            "recall_support": 94,
+            "correct_discard": 0.9473684210526315,
+            "correct_discard_support": 38
+          },
+          {
+            "scenario": "wilson",
+            "cases": 132,
+            "recall": 0.8913043478260869,
+            "recall_support": 92,
+            "correct_discard": 0.95,
+            "correct_discard_support": 40
+          }
+        ],
+        "false_negatives_panel": 72,
+        "discarded_panel": 235
+      },
+      "original_design_weighted": {
+        "macro_recall": 0.9982459712514163,
+        "macro_correct_discard": 0.9657644569660147,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 127,
+            "recall": 0.9958595561444187,
+            "recall_support": 90,
+            "correct_discard": 0.9281490242460081,
+            "correct_discard_support": 37
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 147,
+            "recall": 0.9971937933311323,
+            "recall_support": 89,
+            "correct_discard": 0.989469420818145,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 132,
+            "recall": 0.9999535421767346,
+            "recall_support": 94,
+            "correct_discard": 0.9566340653257058,
+            "correct_discard_support": 38
+          },
+          {
+            "scenario": "wilson",
+            "cases": 132,
+            "recall": 0.9999769933533798,
+            "recall_support": 92,
+            "correct_discard": 0.9888053174741998,
+            "correct_discard_support": 40
+          }
+        ],
+        "false_negatives_panel": 72,
+        "discarded_panel": 235
+      },
+      "review_count": 0,
+      "precision_panel": 0.966996699669967,
+      "discard_risk_panel": 0.30638297872340425
+    },
+    {
+      "cohort": "HOST-R1",
+      "method": "LLM",
+      "condition": "context",
+      "has_retained_history": false,
+      "original_cases": 262,
+      "covered_cases": 262,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 31,
+        "FN": 4,
+        "TN": 12,
+        "FP": 215
+      },
+      "unweighted": {
+        "macro_recall": 0.8878787878787879,
+        "macro_correct_discard": 0.052508960573476704,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 73,
+            "recall": 0.9,
+            "recall_support": 10,
+            "correct_discard": 0.06349206349206349,
+            "correct_discard_support": 63
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 53,
+            "recall": 0.8181818181818182,
+            "recall_support": 11,
+            "correct_discard": 0.047619047619047616,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 68,
+            "recall": 0.8333333333333334,
+            "recall_support": 6,
+            "correct_discard": 0.03225806451612903,
+            "correct_discard_support": 62
+          },
+          {
+            "scenario": "wilson",
+            "cases": 68,
+            "recall": 1.0,
+            "recall_support": 8,
+            "correct_discard": 0.06666666666666667,
+            "correct_discard_support": 60
+          }
+        ],
+        "false_negatives_panel": 4,
+        "discarded_panel": 16
+      },
+      "original_design_weighted": {
+        "macro_recall": 0.8878787878787879,
+        "macro_correct_discard": 0.03211326217285755,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 73,
+            "recall": 0.9,
+            "recall_support": 10,
+            "correct_discard": 0.03910383597883597,
+            "correct_discard_support": 63
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 53,
+            "recall": 0.8181818181818182,
+            "recall_support": 11,
+            "correct_discard": 0.03977856860419138,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 68,
+            "recall": 0.8333333333333334,
+            "recall_support": 6,
+            "correct_discard": 0.027634054562558807,
+            "correct_discard_support": 62
+          },
+          {
+            "scenario": "wilson",
+            "cases": 68,
+            "recall": 1.0,
+            "recall_support": 8,
+            "correct_discard": 0.021936589545844043,
+            "correct_discard_support": 60
+          }
+        ],
+        "false_negatives_panel": 4,
+        "discarded_panel": 16
+      },
+      "review_count": 226,
+      "precision_panel": 0.12601626016260162,
+      "discard_risk_panel": 0.25
+    },
+    {
+      "cohort": "HOST-R1",
+      "method": "LLM",
+      "condition": "masked_history",
+      "has_retained_history": false,
+      "original_cases": 262,
+      "covered_cases": 262,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 31,
+        "FN": 4,
+        "TN": 12,
+        "FP": 215
+      },
+      "unweighted": {
+        "macro_recall": 0.8878787878787879,
+        "macro_correct_discard": 0.052508960573476704,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 73,
+            "recall": 0.9,
+            "recall_support": 10,
+            "correct_discard": 0.06349206349206349,
+            "correct_discard_support": 63
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 53,
+            "recall": 0.8181818181818182,
+            "recall_support": 11,
+            "correct_discard": 0.047619047619047616,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 68,
+            "recall": 0.8333333333333334,
+            "recall_support": 6,
+            "correct_discard": 0.03225806451612903,
+            "correct_discard_support": 62
+          },
+          {
+            "scenario": "wilson",
+            "cases": 68,
+            "recall": 1.0,
+            "recall_support": 8,
+            "correct_discard": 0.06666666666666667,
+            "correct_discard_support": 60
+          }
+        ],
+        "false_negatives_panel": 4,
+        "discarded_panel": 16
+      },
+      "original_design_weighted": {
+        "macro_recall": 0.8878787878787879,
+        "macro_correct_discard": 0.03211326217285755,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 73,
+            "recall": 0.9,
+            "recall_support": 10,
+            "correct_discard": 0.03910383597883597,
+            "correct_discard_support": 63
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 53,
+            "recall": 0.8181818181818182,
+            "recall_support": 11,
+            "correct_discard": 0.03977856860419138,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 68,
+            "recall": 0.8333333333333334,
+            "recall_support": 6,
+            "correct_discard": 0.027634054562558807,
+            "correct_discard_support": 62
+          },
+          {
+            "scenario": "wilson",
+            "cases": 68,
+            "recall": 1.0,
+            "recall_support": 8,
+            "correct_discard": 0.021936589545844043,
+            "correct_discard_support": 60
+          }
+        ],
+        "false_negatives_panel": 4,
+        "discarded_panel": 16
+      },
+      "review_count": 226,
+      "precision_panel": 0.12601626016260162,
+      "discard_risk_panel": 0.25
+    },
+    {
+      "cohort": "HOST-R1",
+      "method": "LLM",
+      "condition": "context",
+      "has_retained_history": true,
+      "original_cases": 538,
+      "covered_cases": 538,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 365,
+        "FN": 0,
+        "TN": 6,
+        "FP": 167
+      },
+      "unweighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 0.037080615097856484,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 127,
+            "recall": 1.0,
+            "recall_support": 90,
+            "correct_discard": 0.08108108108108109,
+            "correct_discard_support": 37
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 147,
+            "recall": 1.0,
+            "recall_support": 89,
+            "correct_discard": 0.017241379310344827,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 132,
+            "recall": 1.0,
+            "recall_support": 94,
+            "correct_discard": 0.0,
+            "correct_discard_support": 38
+          },
+          {
+            "scenario": "wilson",
+            "cases": 132,
+            "recall": 1.0,
+            "recall_support": 92,
+            "correct_discard": 0.05,
+            "correct_discard_support": 40
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 6
+      },
+      "original_design_weighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 0.040837095961843276,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 127,
+            "recall": 1.0,
+            "recall_support": 90,
+            "correct_discard": 0.08737433471318742,
+            "correct_discard_support": 37
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 147,
+            "recall": 1.0,
+            "recall_support": 89,
+            "correct_discard": 0.019126051932856304,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 132,
+            "recall": 1.0,
+            "recall_support": 94,
+            "correct_discard": 0.0,
+            "correct_discard_support": 38
+          },
+          {
+            "scenario": "wilson",
+            "cases": 132,
+            "recall": 1.0,
+            "recall_support": 92,
+            "correct_discard": 0.05684799720132937,
+            "correct_discard_support": 40
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 6
+      },
+      "review_count": 279,
+      "precision_panel": 0.6860902255639098,
+      "discard_risk_panel": 0.0
+    },
+    {
+      "cohort": "HOST-R1",
+      "method": "LLM",
+      "condition": "masked_history",
+      "has_retained_history": true,
+      "original_cases": 538,
+      "covered_cases": 538,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 345,
+        "FN": 20,
+        "TN": 12,
+        "FP": 161
+      },
+      "unweighted": {
+        "macro_recall": 0.9450078879199335,
+        "macro_correct_discard": 0.07255052239172022,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 127,
+            "recall": 0.9444444444444444,
+            "recall_support": 90,
+            "correct_discard": 0.16216216216216217,
+            "correct_discard_support": 37
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 147,
+            "recall": 0.9438202247191011,
+            "recall_support": 89,
+            "correct_discard": 0.05172413793103448,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 132,
+            "recall": 0.9787234042553191,
+            "recall_support": 94,
+            "correct_discard": 0.02631578947368421,
+            "correct_discard_support": 38
+          },
+          {
+            "scenario": "wilson",
+            "cases": 132,
+            "recall": 0.9130434782608695,
+            "recall_support": 92,
+            "correct_discard": 0.05,
+            "correct_discard_support": 40
+          }
+        ],
+        "false_negatives_panel": 20,
+        "discarded_panel": 32
+      },
+      "original_design_weighted": {
+        "macro_recall": 0.4019550320695593,
+        "macro_correct_discard": 0.06722135352922834,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 127,
+            "recall": 0.26101358065584623,
+            "recall_support": 90,
+            "correct_discard": 0.1437019515079834,
+            "correct_discard_support": 37
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 147,
+            "recall": 0.41096071310663584,
+            "recall_support": 89,
+            "correct_discard": 0.04176229692633095,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 132,
+            "recall": 0.5207364494143991,
+            "recall_support": 94,
+            "correct_discard": 0.026573168481269602,
+            "correct_discard_support": 38
+          },
+          {
+            "scenario": "wilson",
+            "cases": 132,
+            "recall": 0.41510938510135575,
+            "recall_support": 92,
+            "correct_discard": 0.05684799720132937,
+            "correct_discard_support": 40
+          }
+        ],
+        "false_negatives_panel": 20,
+        "discarded_panel": 32
+      },
+      "review_count": 452,
+      "precision_panel": 0.6818181818181818,
+      "discard_risk_panel": 0.625
+    },
+    {
+      "cohort": "HOST-R1",
+      "method": "rule_explicit",
+      "condition": "context",
+      "has_retained_history": false,
+      "original_cases": 262,
+      "covered_cases": 262,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 28,
+        "FN": 7,
+        "TN": 8,
+        "FP": 219
+      },
+      "unweighted": {
+        "macro_recall": 0.7814393939393939,
+        "macro_correct_discard": 0.03398617511520737,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 73,
+            "recall": 0.8,
+            "recall_support": 10,
+            "correct_discard": 0.047619047619047616,
+            "correct_discard_support": 63
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 53,
+            "recall": 0.9090909090909091,
+            "recall_support": 11,
+            "correct_discard": 0.023809523809523808,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 68,
+            "recall": 0.6666666666666666,
+            "recall_support": 6,
+            "correct_discard": 0.06451612903225806,
+            "correct_discard_support": 62
+          },
+          {
+            "scenario": "wilson",
+            "cases": 68,
+            "recall": 0.75,
+            "recall_support": 8,
+            "correct_discard": 0.0,
+            "correct_discard_support": 60
+          }
+        ],
+        "false_negatives_panel": 7,
+        "discarded_panel": 15
+      },
+      "original_design_weighted": {
+        "macro_recall": 0.7814393939393939,
+        "macro_correct_discard": 0.03131815905095038,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 73,
+            "recall": 0.8,
+            "recall_support": 10,
+            "correct_discard": 0.04885912698412697,
+            "correct_discard_support": 63
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 53,
+            "recall": 0.9090909090909091,
+            "recall_support": 11,
+            "correct_discard": 0.033610122578094107,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 68,
+            "recall": 0.6666666666666666,
+            "recall_support": 6,
+            "correct_discard": 0.042803386641580454,
+            "correct_discard_support": 62
+          },
+          {
+            "scenario": "wilson",
+            "cases": 68,
+            "recall": 0.75,
+            "recall_support": 8,
+            "correct_discard": 0.0,
+            "correct_discard_support": 60
+          }
+        ],
+        "false_negatives_panel": 7,
+        "discarded_panel": 15
+      },
+      "review_count": 227,
+      "precision_panel": 0.11336032388663968,
+      "discard_risk_panel": 0.4666666666666667
+    },
+    {
+      "cohort": "HOST-R1",
+      "method": "rule_explicit",
+      "condition": "masked_history",
+      "has_retained_history": false,
+      "original_cases": 262,
+      "covered_cases": 262,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 28,
+        "FN": 7,
+        "TN": 8,
+        "FP": 219
+      },
+      "unweighted": {
+        "macro_recall": 0.7814393939393939,
+        "macro_correct_discard": 0.03398617511520737,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 73,
+            "recall": 0.8,
+            "recall_support": 10,
+            "correct_discard": 0.047619047619047616,
+            "correct_discard_support": 63
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 53,
+            "recall": 0.9090909090909091,
+            "recall_support": 11,
+            "correct_discard": 0.023809523809523808,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 68,
+            "recall": 0.6666666666666666,
+            "recall_support": 6,
+            "correct_discard": 0.06451612903225806,
+            "correct_discard_support": 62
+          },
+          {
+            "scenario": "wilson",
+            "cases": 68,
+            "recall": 0.75,
+            "recall_support": 8,
+            "correct_discard": 0.0,
+            "correct_discard_support": 60
+          }
+        ],
+        "false_negatives_panel": 7,
+        "discarded_panel": 15
+      },
+      "original_design_weighted": {
+        "macro_recall": 0.7814393939393939,
+        "macro_correct_discard": 0.03131815905095038,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 73,
+            "recall": 0.8,
+            "recall_support": 10,
+            "correct_discard": 0.04885912698412697,
+            "correct_discard_support": 63
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 53,
+            "recall": 0.9090909090909091,
+            "recall_support": 11,
+            "correct_discard": 0.033610122578094107,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 68,
+            "recall": 0.6666666666666666,
+            "recall_support": 6,
+            "correct_discard": 0.042803386641580454,
+            "correct_discard_support": 62
+          },
+          {
+            "scenario": "wilson",
+            "cases": 68,
+            "recall": 0.75,
+            "recall_support": 8,
+            "correct_discard": 0.0,
+            "correct_discard_support": 60
+          }
+        ],
+        "false_negatives_panel": 7,
+        "discarded_panel": 15
+      },
+      "review_count": 227,
+      "precision_panel": 0.11336032388663968,
+      "discard_risk_panel": 0.4666666666666667
+    },
+    {
+      "cohort": "HOST-R1",
+      "method": "rule_explicit",
+      "condition": "context",
+      "has_retained_history": true,
+      "original_cases": 538,
+      "covered_cases": 538,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 363,
+        "FN": 2,
+        "TN": 30,
+        "FP": 143
+      },
+      "unweighted": {
+        "macro_recall": 0.9944132334581772,
+        "macro_correct_discard": 0.18048358022269093,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 127,
+            "recall": 0.9888888888888889,
+            "recall_support": 90,
+            "correct_discard": 0.2972972972972973,
+            "correct_discard_support": 37
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 147,
+            "recall": 0.9887640449438202,
+            "recall_support": 89,
+            "correct_discard": 0.1206896551724138,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 132,
+            "recall": 1.0,
+            "recall_support": 94,
+            "correct_discard": 0.07894736842105263,
+            "correct_discard_support": 38
+          },
+          {
+            "scenario": "wilson",
+            "cases": 132,
+            "recall": 1.0,
+            "recall_support": 92,
+            "correct_discard": 0.225,
+            "correct_discard_support": 40
+          }
+        ],
+        "false_negatives_panel": 2,
+        "discarded_panel": 32
+      },
+      "original_design_weighted": {
+        "macro_recall": 0.9999173278163138,
+        "macro_correct_discard": 0.17462094691093685,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 127,
+            "recall": 0.9998343822457767,
+            "recall_support": 90,
+            "correct_discard": 0.32037256061502056,
+            "correct_discard_support": 37
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 147,
+            "recall": 0.9998349290194783,
+            "recall_support": 89,
+            "correct_discard": 0.13388236352999414,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 132,
+            "recall": 1.0,
+            "recall_support": 94,
+            "correct_discard": 0.07971950544380882,
+            "correct_discard_support": 38
+          },
+          {
+            "scenario": "wilson",
+            "cases": 132,
+            "recall": 1.0,
+            "recall_support": 92,
+            "correct_discard": 0.16450935805492392,
+            "correct_discard_support": 40
+          }
+        ],
+        "false_negatives_panel": 2,
+        "discarded_panel": 32
+      },
+      "review_count": 383,
+      "precision_panel": 0.717391304347826,
+      "discard_risk_panel": 0.0625
+    },
+    {
+      "cohort": "HOST-R1",
+      "method": "rule_explicit",
+      "condition": "masked_history",
+      "has_retained_history": true,
+      "original_cases": 538,
+      "covered_cases": 538,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 363,
+        "FN": 2,
+        "TN": 30,
+        "FP": 143
+      },
+      "unweighted": {
+        "macro_recall": 0.9944132334581772,
+        "macro_correct_discard": 0.18048358022269093,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 127,
+            "recall": 0.9888888888888889,
+            "recall_support": 90,
+            "correct_discard": 0.2972972972972973,
+            "correct_discard_support": 37
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 147,
+            "recall": 0.9887640449438202,
+            "recall_support": 89,
+            "correct_discard": 0.1206896551724138,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 132,
+            "recall": 1.0,
+            "recall_support": 94,
+            "correct_discard": 0.07894736842105263,
+            "correct_discard_support": 38
+          },
+          {
+            "scenario": "wilson",
+            "cases": 132,
+            "recall": 1.0,
+            "recall_support": 92,
+            "correct_discard": 0.225,
+            "correct_discard_support": 40
+          }
+        ],
+        "false_negatives_panel": 2,
+        "discarded_panel": 32
+      },
+      "original_design_weighted": {
+        "macro_recall": 0.9999173278163138,
+        "macro_correct_discard": 0.17462094691093685,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 127,
+            "recall": 0.9998343822457767,
+            "recall_support": 90,
+            "correct_discard": 0.32037256061502056,
+            "correct_discard_support": 37
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 147,
+            "recall": 0.9998349290194783,
+            "recall_support": 89,
+            "correct_discard": 0.13388236352999414,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 132,
+            "recall": 1.0,
+            "recall_support": 94,
+            "correct_discard": 0.07971950544380882,
+            "correct_discard_support": 38
+          },
+          {
+            "scenario": "wilson",
+            "cases": 132,
+            "recall": 1.0,
+            "recall_support": 92,
+            "correct_discard": 0.16450935805492392,
+            "correct_discard_support": 40
+          }
+        ],
+        "false_negatives_panel": 2,
+        "discarded_panel": 32
+      },
+      "review_count": 410,
+      "precision_panel": 0.717391304347826,
+      "discard_risk_panel": 0.0625
+    },
+    {
+      "cohort": "NET-TRACE",
+      "method": "ML",
+      "condition": "context",
+      "has_retained_history": false,
+      "original_cases": 202,
+      "covered_cases": 202,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 21,
+        "FN": 0,
+        "TN": 181,
+        "FP": 0
+      },
+      "unweighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 1.0,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 45,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 1.0,
+            "correct_discard_support": 45
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 62,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 1.0,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 42,
+            "recall": 1.0,
+            "recall_support": 6,
+            "correct_discard": 1.0,
+            "correct_discard_support": 36
+          },
+          {
+            "scenario": "wilson",
+            "cases": 53,
+            "recall": 1.0,
+            "recall_support": 11,
+            "correct_discard": 1.0,
+            "correct_discard_support": 42
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 181
+      },
+      "original_design_weighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 1.0,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 45,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 1.0,
+            "correct_discard_support": 45
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 62,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 1.0,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 42,
+            "recall": 1.0,
+            "recall_support": 6,
+            "correct_discard": 1.0,
+            "correct_discard_support": 36
+          },
+          {
+            "scenario": "wilson",
+            "cases": 53,
+            "recall": 1.0,
+            "recall_support": 11,
+            "correct_discard": 1.0,
+            "correct_discard_support": 42
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 181
+      },
+      "review_count": 0,
+      "precision_panel": 1.0,
+      "discard_risk_panel": 0.0
+    },
+    {
+      "cohort": "NET-TRACE",
+      "method": "ML",
+      "condition": "masked_history",
+      "has_retained_history": false,
+      "original_cases": 202,
+      "covered_cases": 202,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 21,
+        "FN": 0,
+        "TN": 181,
+        "FP": 0
+      },
+      "unweighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 1.0,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 45,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 1.0,
+            "correct_discard_support": 45
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 62,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 1.0,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 42,
+            "recall": 1.0,
+            "recall_support": 6,
+            "correct_discard": 1.0,
+            "correct_discard_support": 36
+          },
+          {
+            "scenario": "wilson",
+            "cases": 53,
+            "recall": 1.0,
+            "recall_support": 11,
+            "correct_discard": 1.0,
+            "correct_discard_support": 42
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 181
+      },
+      "original_design_weighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 1.0,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 45,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 1.0,
+            "correct_discard_support": 45
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 62,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 1.0,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 42,
+            "recall": 1.0,
+            "recall_support": 6,
+            "correct_discard": 1.0,
+            "correct_discard_support": 36
+          },
+          {
+            "scenario": "wilson",
+            "cases": 53,
+            "recall": 1.0,
+            "recall_support": 11,
+            "correct_discard": 1.0,
+            "correct_discard_support": 42
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 181
+      },
+      "review_count": 0,
+      "precision_panel": 1.0,
+      "discard_risk_panel": 0.0
+    },
+    {
+      "cohort": "NET-TRACE",
+      "method": "ML",
+      "condition": "context",
+      "has_retained_history": true,
+      "original_cases": 250,
+      "covered_cases": 250,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 31,
+        "FN": 0,
+        "TN": 219,
+        "FP": 0
+      },
+      "unweighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 1.0,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 55,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 1.0,
+            "correct_discard_support": 55
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 46,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 1.0,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 78,
+            "recall": 1.0,
+            "recall_support": 14,
+            "correct_discard": 1.0,
+            "correct_discard_support": 64
+          },
+          {
+            "scenario": "wilson",
+            "cases": 71,
+            "recall": 1.0,
+            "recall_support": 13,
+            "correct_discard": 1.0,
+            "correct_discard_support": 58
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 219
+      },
+      "original_design_weighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 1.0,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 55,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 1.0,
+            "correct_discard_support": 55
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 46,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 1.0,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 78,
+            "recall": 1.0,
+            "recall_support": 14,
+            "correct_discard": 1.0,
+            "correct_discard_support": 64
+          },
+          {
+            "scenario": "wilson",
+            "cases": 71,
+            "recall": 1.0,
+            "recall_support": 13,
+            "correct_discard": 1.0,
+            "correct_discard_support": 58
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 219
+      },
+      "review_count": 0,
+      "precision_panel": 1.0,
+      "discard_risk_panel": 0.0
+    },
+    {
+      "cohort": "NET-TRACE",
+      "method": "ML",
+      "condition": "masked_history",
+      "has_retained_history": true,
+      "original_cases": 250,
+      "covered_cases": 250,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 31,
+        "FN": 0,
+        "TN": 219,
+        "FP": 0
+      },
+      "unweighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 1.0,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 55,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 1.0,
+            "correct_discard_support": 55
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 46,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 1.0,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 78,
+            "recall": 1.0,
+            "recall_support": 14,
+            "correct_discard": 1.0,
+            "correct_discard_support": 64
+          },
+          {
+            "scenario": "wilson",
+            "cases": 71,
+            "recall": 1.0,
+            "recall_support": 13,
+            "correct_discard": 1.0,
+            "correct_discard_support": 58
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 219
+      },
+      "original_design_weighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 1.0,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 55,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 1.0,
+            "correct_discard_support": 55
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 46,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 1.0,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 78,
+            "recall": 1.0,
+            "recall_support": 14,
+            "correct_discard": 1.0,
+            "correct_discard_support": 64
+          },
+          {
+            "scenario": "wilson",
+            "cases": 71,
+            "recall": 1.0,
+            "recall_support": 13,
+            "correct_discard": 1.0,
+            "correct_discard_support": 58
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 219
+      },
+      "review_count": 0,
+      "precision_panel": 1.0,
+      "discard_risk_panel": 0.0
+    },
+    {
+      "cohort": "NET-TRACE",
+      "method": "LLM",
+      "condition": "context",
+      "has_retained_history": false,
+      "original_cases": 202,
+      "covered_cases": 202,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 20,
+        "FN": 1,
+        "TN": 15,
+        "FP": 166
+      },
+      "unweighted": {
+        "macro_recall": 0.9696969696969697,
+        "macro_correct_discard": 0.08121921182266009,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 45,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 0.06666666666666667,
+            "correct_discard_support": 45
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 62,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 0.10344827586206896,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 42,
+            "recall": 1.0,
+            "recall_support": 6,
+            "correct_discard": 0.08333333333333333,
+            "correct_discard_support": 36
+          },
+          {
+            "scenario": "wilson",
+            "cases": 53,
+            "recall": 0.9090909090909091,
+            "recall_support": 11,
+            "correct_discard": 0.07142857142857142,
+            "correct_discard_support": 42
+          }
+        ],
+        "false_negatives_panel": 1,
+        "discarded_panel": 16
+      },
+      "original_design_weighted": {
+        "macro_recall": 0.9696969696969697,
+        "macro_correct_discard": 0.0812192118226601,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 45,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 0.06666666666666667,
+            "correct_discard_support": 45
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 62,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 0.10344827586206895,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 42,
+            "recall": 1.0,
+            "recall_support": 6,
+            "correct_discard": 0.08333333333333336,
+            "correct_discard_support": 36
+          },
+          {
+            "scenario": "wilson",
+            "cases": 53,
+            "recall": 0.9090909090909091,
+            "recall_support": 11,
+            "correct_discard": 0.07142857142857144,
+            "correct_discard_support": 42
+          }
+        ],
+        "false_negatives_panel": 1,
+        "discarded_panel": 16
+      },
+      "review_count": 167,
+      "precision_panel": 0.10752688172043011,
+      "discard_risk_panel": 0.0625
+    },
+    {
+      "cohort": "NET-TRACE",
+      "method": "LLM",
+      "condition": "masked_history",
+      "has_retained_history": false,
+      "original_cases": 202,
+      "covered_cases": 202,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 20,
+        "FN": 1,
+        "TN": 15,
+        "FP": 166
+      },
+      "unweighted": {
+        "macro_recall": 0.9696969696969697,
+        "macro_correct_discard": 0.08121921182266009,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 45,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 0.06666666666666667,
+            "correct_discard_support": 45
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 62,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 0.10344827586206896,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 42,
+            "recall": 1.0,
+            "recall_support": 6,
+            "correct_discard": 0.08333333333333333,
+            "correct_discard_support": 36
+          },
+          {
+            "scenario": "wilson",
+            "cases": 53,
+            "recall": 0.9090909090909091,
+            "recall_support": 11,
+            "correct_discard": 0.07142857142857142,
+            "correct_discard_support": 42
+          }
+        ],
+        "false_negatives_panel": 1,
+        "discarded_panel": 16
+      },
+      "original_design_weighted": {
+        "macro_recall": 0.9696969696969697,
+        "macro_correct_discard": 0.0812192118226601,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 45,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 0.06666666666666667,
+            "correct_discard_support": 45
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 62,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 0.10344827586206895,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 42,
+            "recall": 1.0,
+            "recall_support": 6,
+            "correct_discard": 0.08333333333333336,
+            "correct_discard_support": 36
+          },
+          {
+            "scenario": "wilson",
+            "cases": 53,
+            "recall": 0.9090909090909091,
+            "recall_support": 11,
+            "correct_discard": 0.07142857142857144,
+            "correct_discard_support": 42
+          }
+        ],
+        "false_negatives_panel": 1,
+        "discarded_panel": 16
+      },
+      "review_count": 167,
+      "precision_panel": 0.10752688172043011,
+      "discard_risk_panel": 0.0625
+    },
+    {
+      "cohort": "NET-TRACE",
+      "method": "LLM",
+      "condition": "context",
+      "has_retained_history": true,
+      "original_cases": 250,
+      "covered_cases": 250,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 31,
+        "FN": 0,
+        "TN": 7,
+        "FP": 212
+      },
+      "unweighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 0.0368066829004329,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 55,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 0.03636363636363636,
+            "correct_discard_support": 55
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 46,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 0.09523809523809523,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 78,
+            "recall": 1.0,
+            "recall_support": 14,
+            "correct_discard": 0.015625,
+            "correct_discard_support": 64
+          },
+          {
+            "scenario": "wilson",
+            "cases": 71,
+            "recall": 1.0,
+            "recall_support": 13,
+            "correct_discard": 0.0,
+            "correct_discard_support": 58
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 7
+      },
+      "original_design_weighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 0.03680668290043289,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 55,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 0.03636363636363634,
+            "correct_discard_support": 55
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 46,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 0.09523809523809522,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 78,
+            "recall": 1.0,
+            "recall_support": 14,
+            "correct_discard": 0.015625000000000003,
+            "correct_discard_support": 64
+          },
+          {
+            "scenario": "wilson",
+            "cases": 71,
+            "recall": 1.0,
+            "recall_support": 13,
+            "correct_discard": 0.0,
+            "correct_discard_support": 58
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 7
+      },
+      "review_count": 223,
+      "precision_panel": 0.12757201646090535,
+      "discard_risk_panel": 0.0
+    },
+    {
+      "cohort": "NET-TRACE",
+      "method": "LLM",
+      "condition": "masked_history",
+      "has_retained_history": true,
+      "original_cases": 250,
+      "covered_cases": 250,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 25,
+        "FN": 6,
+        "TN": 12,
+        "FP": 207
+      },
+      "unweighted": {
+        "macro_recall": 0.7902930402930403,
+        "macro_correct_discard": 0.059192253507986264,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 55,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 0.03636363636363636,
+            "correct_discard_support": 55
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 46,
+            "recall": 0.75,
+            "recall_support": 4,
+            "correct_discard": 0.11904761904761904,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 78,
+            "recall": 0.9285714285714286,
+            "recall_support": 14,
+            "correct_discard": 0.046875,
+            "correct_discard_support": 64
+          },
+          {
+            "scenario": "wilson",
+            "cases": 71,
+            "recall": 0.6923076923076923,
+            "recall_support": 13,
+            "correct_discard": 0.034482758620689655,
+            "correct_discard_support": 58
+          }
+        ],
+        "false_negatives_panel": 6,
+        "discarded_panel": 18
+      },
+      "original_design_weighted": {
+        "macro_recall": 0.7902930402930403,
+        "macro_correct_discard": 0.05919225350798625,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 55,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 0.03636363636363634,
+            "correct_discard_support": 55
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 46,
+            "recall": 0.75,
+            "recall_support": 4,
+            "correct_discard": 0.11904761904761903,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 78,
+            "recall": 0.9285714285714286,
+            "recall_support": 14,
+            "correct_discard": 0.04687500000000001,
+            "correct_discard_support": 64
+          },
+          {
+            "scenario": "wilson",
+            "cases": 71,
+            "recall": 0.6923076923076923,
+            "recall_support": 13,
+            "correct_discard": 0.03448275862068965,
+            "correct_discard_support": 58
+          }
+        ],
+        "false_negatives_panel": 6,
+        "discarded_panel": 18
+      },
+      "review_count": 211,
+      "precision_panel": 0.10775862068965517,
+      "discard_risk_panel": 0.3333333333333333
+    },
+    {
+      "cohort": "NET-TRACE",
+      "method": "rule_explicit",
+      "condition": "context",
+      "has_retained_history": false,
+      "original_cases": 202,
+      "covered_cases": 202,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 21,
+        "FN": 0,
+        "TN": 7,
+        "FP": 174
+      },
+      "unweighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 0.03654214559386973,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 45,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 0.06666666666666667,
+            "correct_discard_support": 45
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 62,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 0.05172413793103448,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 42,
+            "recall": 1.0,
+            "recall_support": 6,
+            "correct_discard": 0.027777777777777776,
+            "correct_discard_support": 36
+          },
+          {
+            "scenario": "wilson",
+            "cases": 53,
+            "recall": 1.0,
+            "recall_support": 11,
+            "correct_discard": 0.0,
+            "correct_discard_support": 42
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 7
+      },
+      "original_design_weighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 0.03654214559386973,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 45,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 0.06666666666666667,
+            "correct_discard_support": 45
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 62,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 0.05172413793103447,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 42,
+            "recall": 1.0,
+            "recall_support": 6,
+            "correct_discard": 0.02777777777777778,
+            "correct_discard_support": 36
+          },
+          {
+            "scenario": "wilson",
+            "cases": 53,
+            "recall": 1.0,
+            "recall_support": 11,
+            "correct_discard": 0.0,
+            "correct_discard_support": 42
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 7
+      },
+      "review_count": 176,
+      "precision_panel": 0.1076923076923077,
+      "discard_risk_panel": 0.0
+    },
+    {
+      "cohort": "NET-TRACE",
+      "method": "rule_explicit",
+      "condition": "masked_history",
+      "has_retained_history": false,
+      "original_cases": 202,
+      "covered_cases": 202,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 21,
+        "FN": 0,
+        "TN": 7,
+        "FP": 174
+      },
+      "unweighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 0.03654214559386973,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 45,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 0.06666666666666667,
+            "correct_discard_support": 45
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 62,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 0.05172413793103448,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 42,
+            "recall": 1.0,
+            "recall_support": 6,
+            "correct_discard": 0.027777777777777776,
+            "correct_discard_support": 36
+          },
+          {
+            "scenario": "wilson",
+            "cases": 53,
+            "recall": 1.0,
+            "recall_support": 11,
+            "correct_discard": 0.0,
+            "correct_discard_support": 42
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 7
+      },
+      "original_design_weighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 0.03654214559386973,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 45,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 0.06666666666666667,
+            "correct_discard_support": 45
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 62,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 0.05172413793103447,
+            "correct_discard_support": 58
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 42,
+            "recall": 1.0,
+            "recall_support": 6,
+            "correct_discard": 0.02777777777777778,
+            "correct_discard_support": 36
+          },
+          {
+            "scenario": "wilson",
+            "cases": 53,
+            "recall": 1.0,
+            "recall_support": 11,
+            "correct_discard": 0.0,
+            "correct_discard_support": 42
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 7
+      },
+      "review_count": 176,
+      "precision_panel": 0.1076923076923077,
+      "discard_risk_panel": 0.0
+    },
+    {
+      "cohort": "NET-TRACE",
+      "method": "rule_explicit",
+      "condition": "context",
+      "has_retained_history": true,
+      "original_cases": 250,
+      "covered_cases": 250,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 31,
+        "FN": 0,
+        "TN": 7,
+        "FP": 212
+      },
+      "unweighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 0.0368066829004329,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 55,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 0.03636363636363636,
+            "correct_discard_support": 55
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 46,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 0.09523809523809523,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 78,
+            "recall": 1.0,
+            "recall_support": 14,
+            "correct_discard": 0.015625,
+            "correct_discard_support": 64
+          },
+          {
+            "scenario": "wilson",
+            "cases": 71,
+            "recall": 1.0,
+            "recall_support": 13,
+            "correct_discard": 0.0,
+            "correct_discard_support": 58
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 7
+      },
+      "original_design_weighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 0.03680668290043289,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 55,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 0.03636363636363634,
+            "correct_discard_support": 55
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 46,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 0.09523809523809522,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 78,
+            "recall": 1.0,
+            "recall_support": 14,
+            "correct_discard": 0.015625000000000003,
+            "correct_discard_support": 64
+          },
+          {
+            "scenario": "wilson",
+            "cases": 71,
+            "recall": 1.0,
+            "recall_support": 13,
+            "correct_discard": 0.0,
+            "correct_discard_support": 58
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 7
+      },
+      "review_count": 220,
+      "precision_panel": 0.12757201646090535,
+      "discard_risk_panel": 0.0
+    },
+    {
+      "cohort": "NET-TRACE",
+      "method": "rule_explicit",
+      "condition": "masked_history",
+      "has_retained_history": true,
+      "original_cases": 250,
+      "covered_cases": 250,
+      "excluded": 0,
+      "confusion_panel": {
+        "TP": 31,
+        "FN": 0,
+        "TN": 7,
+        "FP": 212
+      },
+      "unweighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 0.0368066829004329,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 55,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 0.03636363636363636,
+            "correct_discard_support": 55
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 46,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 0.09523809523809523,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 78,
+            "recall": 1.0,
+            "recall_support": 14,
+            "correct_discard": 0.015625,
+            "correct_discard_support": 64
+          },
+          {
+            "scenario": "wilson",
+            "cases": 71,
+            "recall": 1.0,
+            "recall_support": 13,
+            "correct_discard": 0.0,
+            "correct_discard_support": 58
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 7
+      },
+      "original_design_weighted": {
+        "macro_recall": 1.0,
+        "macro_correct_discard": 0.03680668290043289,
+        "by_scenario": [
+          {
+            "scenario": "shaw",
+            "cases": 55,
+            "recall": null,
+            "recall_support": 0,
+            "correct_discard": 0.03636363636363634,
+            "correct_discard_support": 55
+          },
+          {
+            "scenario": "wardbeck",
+            "cases": 46,
+            "recall": 1.0,
+            "recall_support": 4,
+            "correct_discard": 0.09523809523809522,
+            "correct_discard_support": 42
+          },
+          {
+            "scenario": "wheeler",
+            "cases": 78,
+            "recall": 1.0,
+            "recall_support": 14,
+            "correct_discard": 0.015625000000000003,
+            "correct_discard_support": 64
+          },
+          {
+            "scenario": "wilson",
+            "cases": 71,
+            "recall": 1.0,
+            "recall_support": 13,
+            "correct_discard": 0.0,
+            "correct_discard_support": 58
+          }
+        ],
+        "false_negatives_panel": 0,
+        "discarded_panel": 7
+      },
+      "review_count": 223,
+      "precision_panel": 0.12757201646090535,
+      "discard_risk_panel": 0.0
+    }
+  ],
+  "identical_input_controls": [
+    {
+      "cohort": "HOST-R1",
+      "method": "ML",
+      "identical_input_pairs": 262,
+      "changed_decisions": [],
+      "note": "A failed LLM call is preserved and not cached; a later identical request on another ID may be a fresh call. Such differences do not measure added history."
+    },
+    {
+      "cohort": "HOST-R1",
+      "method": "LLM",
+      "identical_input_pairs": 262,
+      "changed_decisions": [],
+      "note": "A failed LLM call is preserved and not cached; a later identical request on another ID may be a fresh call. Such differences do not measure added history."
+    },
+    {
+      "cohort": "HOST-R1",
+      "method": "rule_explicit",
+      "identical_input_pairs": 262,
+      "changed_decisions": [],
+      "note": "A failed LLM call is preserved and not cached; a later identical request on another ID may be a fresh call. Such differences do not measure added history."
+    },
+    {
+      "cohort": "NET-TRACE",
+      "method": "ML",
+      "identical_input_pairs": 202,
+      "changed_decisions": [],
+      "note": "A failed LLM call is preserved and not cached; a later identical request on another ID may be a fresh call. Such differences do not measure added history."
+    },
+    {
+      "cohort": "NET-TRACE",
+      "method": "LLM",
+      "identical_input_pairs": 202,
+      "changed_decisions": [],
+      "note": "A failed LLM call is preserved and not cached; a later identical request on another ID may be a fresh call. Such differences do not measure added history."
+    },
+    {
+      "cohort": "NET-TRACE",
+      "method": "rule_explicit",
+      "identical_input_pairs": 202,
+      "changed_decisions": [],
+      "note": "A failed LLM call is preserved and not cached; a later identical request on another ID may be a fresh call. Such differences do not measure added history."
+    }
+  ],
+  "thresholds_changed": false,
+  "models_queried": false
+}

@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "checks_passed": 3932,
+  "saved_calls": 796,
+  "validation_cases": 724,
+  "final_test_executed": false,
+  "literal_support_is_not_semantic_correctness": true
+}

@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "operational_nodes": 19,
+  "explanatory_notes": 4,
+  "acceptance_checks": 28,
+  "acceptance_http_requests": 12,
+  "failure_http_status": 503,
+  "post_publication_replay_verified": true,
+  "published_version_matches_editor": true,
+  "v02_execution_snapshot": 16,
+  "v02_unique_triage_records": 5,
+  "v01_manifest_unchanged": true,
+  "reserved_manifest_unchanged": true,
+  "rules_only_review_reason": "mandatory_human_gate"
+}

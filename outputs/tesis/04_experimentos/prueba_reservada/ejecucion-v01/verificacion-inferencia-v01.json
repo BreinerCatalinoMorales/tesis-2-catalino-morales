@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "checks_passed": 98698,
+  "model_rule_predictions": 33804,
+  "logical_llm_predictions": 3756,
+  "final_test_verified": true,
+  "models_refit": false,
+  "configurations_reselected": false
+}

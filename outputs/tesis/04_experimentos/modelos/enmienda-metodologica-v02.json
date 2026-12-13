@@ -1,0 +1,10 @@
+{
+  "version": "0.2",
+  "registered_utc": "2026-10-21T03:47:37.794458+00:00",
+  "timing": "After development/validation inspection; before final test. Not claimed preregistered from outset.",
+  "trigger": "HOST-R1 original selection weighted recall .9961345 but panel recall .55, 90 positive cases discarded. Frequent attack strata dominate design weights.",
+  "change": "Require BOTH weighted scenario-macro recall and unweighted panel scenario-macro recall >=.95; same objective and tie rules afterward.",
+  "unchanged": "Same trained models, development/validation split, sample, labels, threshold grid and search budget. No additional fitting.",
+  "original_selection_preserved": "resumen-validacion-v01.json",
+  "status": "Prospective guard for reserved test; no final-test outcome used; no operational safety certification"
+}

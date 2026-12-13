@@ -1,0 +1,143 @@
+{
+  "version": "0.1",
+  "registered_utc": "2026-10-21T05:06:33.387396+00:00",
+  "stage": "bounded retrospective context, development and validation only",
+  "seed": 20261020,
+  "cohorts": [
+    "HOST-R1",
+    "NET-TRACE"
+  ],
+  "training": [
+    "fox",
+    "santos"
+  ],
+  "validation": [
+    "harrison",
+    "russellmitchell"
+  ],
+  "final_test_execution": false,
+  "candidates": [
+    {
+      "name": "lr_C0.1",
+      "kind": "logistic_regression",
+      "params": {
+        "C": 0.1
+      }
+    },
+    {
+      "name": "lr_C1",
+      "kind": "logistic_regression",
+      "params": {
+        "C": 1
+      }
+    },
+    {
+      "name": "lr_C10",
+      "kind": "logistic_regression",
+      "params": {
+        "C": 10
+      }
+    },
+    {
+      "name": "rf_depth8_leaf1",
+      "kind": "random_forest",
+      "params": {
+        "max_depth": 8,
+        "min_samples_leaf": 1
+      }
+    },
+    {
+      "name": "rf_depth8_leaf5",
+      "kind": "random_forest",
+      "params": {
+        "max_depth": 8,
+        "min_samples_leaf": 5
+      }
+    },
+    {
+      "name": "rf_depthNone_leaf1",
+      "kind": "random_forest",
+      "params": {
+        "max_depth": null,
+        "min_samples_leaf": 1
+      }
+    },
+    {
+      "name": "rf_depthNone_leaf5",
+      "kind": "random_forest",
+      "params": {
+        "max_depth": null,
+        "min_samples_leaf": 5
+      }
+    }
+  ],
+  "controls": [
+    {
+      "name": "control_detector",
+      "kind": "control_detector",
+      "params": {
+        "C": 1
+      }
+    },
+    {
+      "name": "control_family",
+      "kind": "control_family",
+      "params": {
+        "C": 1
+      }
+    },
+    {
+      "name": "control_description",
+      "kind": "control_description",
+      "params": {
+        "C": 1
+      }
+    }
+  ],
+  "thresholds": [
+    0,
+    0.01,
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95,
+    0.975,
+    0.99,
+    1
+  ],
+  "prediction": "investigate iff score>=threshold; score not asserted calibrated",
+  "selection": "Require BOTH weighted and unweighted scenario-macro recall >=.95; maximize weighted correct discard; tie weighted recall, latency, model name and threshold; no validation refit",
+  "training_weights": "Design N_h/n_h normalized within each scenario/class to equal total weight; then mean weight 1. Class-balanced scenario mixture is a design choice, not operational prevalence.",
+  "evaluation_weights": "Original design weights within each scenario/class; macro across scenarios; unweighted panel counts/rates also saved.",
+  "control_selection": "Same threshold grid and recall constraint, separately, never eligible as main full-input model",
+  "rules": [
+    "always_investigate",
+    "severity",
+    "explicit"
+  ],
+  "rule_policy": "context_core.py explicit policy fixed before context validation; simple focal policies unchanged",
+  "refit_after_validation": false,
+  "training_vocabulary": "Fit exclusively on development, frozen for validation",
+  "sha256": {
+    "04_experimentos/modelos_contexto/context_core.py": "e88911473326e5be137ca164f41d2784e31dd34db5da28e4fbb62785bf4ca3e8",
+    "04_experimentos/modelos_contexto/train_context.py": "c48e4e88f49f4c361377bd34bbd164a2d6556c81c9569bbdc9ce57742071be21",
+    "04_experimentos/modelos/triage_core.py": "9c70b6a7c6ec7f802a7325c89416eb8a5bd27c6f5e24952092ede6026bafd1ad",
+    "01_planificacion/enmienda-contexto-v01.md": "94c21154471277b2ed92754afd71b3f0e3241ac91cc50e7756778e5c16749d8a",
+    "04_experimentos/preparacion_datos/context_contract.py": "eb920b7b4e6678082a7ffc147ac6a3c89216a9c27eb9d521ce1a5c08a259373d",
+    "03_datos/entradas_contexto_presupuesto/resumen-contexto-v01.json": "f0775e8709f0dc572909bf92185f35ce819ef5e6fb00250239db3291222e31cc",
+    "03_datos/viabilidad/manifiesto-paneles-v01.json": "7fd74b4c7b10f905675abebf9ba38a947ab0c1f43d9178b6ed63ebbceb61b95e",
+    "03_datos/entradas_contexto_presupuesto/HOST-R1-development-v01.jsonl": "984ae04540b0ad0285d8a61a194aa362c25a17823b534ead37e0133a62fe2a19",
+    "03_datos/entradas_contexto_presupuesto/HOST-R1-validation-v01.jsonl": "81b509fb010e88a251b9438db91818bedea03bb63675121ff0d4dd5fcea71177",
+    "03_datos/entradas_contexto_presupuesto/NET-TRACE-development-v01.jsonl": "f82455393c776a0731dce2ae175274cc78852acf40fac591159b23eb8296c866",
+    "03_datos/entradas_contexto_presupuesto/NET-TRACE-validation-v01.jsonl": "30f851f9280c36f32478a49ff3b9e1cc383db89ffc9f66e4d2ae676962a042e8"
+  },
+  "context_policy": "01_planificacion/enmienda-contexto-v01.md"
+}

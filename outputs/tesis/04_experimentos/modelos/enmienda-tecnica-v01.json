@@ -1,0 +1,9 @@
+{
+  "registered_utc": "2026-10-21T03:46:00.972719+00:00",
+  "path": "04_experimentos\\modelos\\triage_core.py",
+  "previous_sha256": "5680481ec20258cc7b3add7fae4bda955ef7dfabc88348eb0594bb3da263d9be",
+  "effective_sha256": "9c70b6a7c6ec7f802a7325c89416eb8a5bd27c6f5e24952092ede6026bafd1ad",
+  "reason": "Compatibility: dense output for small categorical control matrices avoids int64 sparse indices rejected by liblinear. Same categories, estimator, hyperparameters and threshold budget.",
+  "first_attempt": "Stopped before control fit and before candidate selection; seven full models fitted, no final-test execution. Artifacts preserved in intento-incompleto-v01.",
+  "statistical_design_changed": false
+}

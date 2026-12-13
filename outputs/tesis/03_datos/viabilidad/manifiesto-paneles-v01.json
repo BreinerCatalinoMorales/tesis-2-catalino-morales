@@ -1,0 +1,1336 @@
+{
+  "version": "0.1",
+  "seed": 20261020,
+  "state": "reference_panels_frozen_before_model_training; input normalization pending",
+  "partition": {
+    "development": [
+      "fox",
+      "santos"
+    ],
+    "validation": [
+      "harrison",
+      "russellmitchell"
+    ],
+    "final_test": [
+      "shaw",
+      "wardbeck",
+      "wheeler",
+      "wilson"
+    ]
+  },
+  "reference_populations_separate": true,
+  "sampling_unit": "source-event group with hash-seeded priority; minimum-ID alert represents selected group",
+  "host_sampling": "Up to 100 per class/scenario, equal class counts within detector; positive types round-robin with finite support",
+  "network_sampling": "Up to 100 negatives and 100 positives/scenario; all scarce positive groups; shaw negative-only, no fabricated recall",
+  "input_policy": "Observable raw view only; reference, source line numbers and scenario outside input. Timestamp/IP/domain normalization is a later preprocessing step, before model evaluation.",
+  "strata": [
+    {
+      "cohort": "HOST-R1",
+      "scenario": "fox",
+      "target_per_class": 100,
+      "detector_pairing": {
+        "wazuh": 18,
+        "aminer": 82
+      },
+      "strata": [
+        {
+          "detector": "wazuh",
+          "class": "benign_proxy",
+          "type": "negative",
+          "N_groups": 18,
+          "n_groups": 18,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "service_scan",
+          "N_groups": 6,
+          "n_groups": 4,
+          "inclusion_probability": 0.6666666666666666,
+          "design_weight": 1.5
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "wpscan",
+          "N_groups": 4737,
+          "n_groups": 4,
+          "inclusion_probability": 0.0008444162972345366,
+          "design_weight": 1184.25
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "dirb",
+          "N_groups": 405855,
+          "n_groups": 4,
+          "inclusion_probability": 9.855736654716586e-06,
+          "design_weight": 101463.75
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "escalated_sudo_command",
+          "N_groups": 8,
+          "n_groups": 4,
+          "inclusion_probability": 0.5,
+          "design_weight": 2.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "attacker_change_user",
+          "N_groups": 2,
+          "n_groups": 2,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "benign_proxy",
+          "type": "negative",
+          "N_groups": 248,
+          "n_groups": 82,
+          "inclusion_probability": 0.33064516129032256,
+          "design_weight": 3.024390243902439
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "dnsteal",
+          "N_groups": 6,
+          "n_groups": 6,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "wpscan",
+          "N_groups": 4768,
+          "n_groups": 32,
+          "inclusion_probability": 0.006711409395973154,
+          "design_weight": 149.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "dirb",
+          "N_groups": 4480,
+          "n_groups": 33,
+          "inclusion_probability": 0.007366071428571428,
+          "design_weight": 135.75757575757575
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "webshell_cmd",
+          "N_groups": 3,
+          "n_groups": 3,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "crack_passwords",
+          "N_groups": 1,
+          "n_groups": 1,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "attacker_change_user",
+          "N_groups": 6,
+          "n_groups": 6,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "escalated_sudo_command",
+          "N_groups": 1,
+          "n_groups": 1,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        }
+      ]
+    },
+    {
+      "cohort": "NET-TRACE",
+      "scenario": "fox",
+      "strata": [
+        {
+          "class": "benign",
+          "type": "negative",
+          "N_groups": 2873,
+          "n_groups": 100,
+          "inclusion_probability": 0.03480682213713888,
+          "design_weight": 28.73
+        },
+        {
+          "class": "attack",
+          "type": "service_scan",
+          "N_groups": 18,
+          "n_groups": 18,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "class": "attack",
+          "type": "online_cracking",
+          "N_groups": 2,
+          "n_groups": 2,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        }
+      ],
+      "negative_only_scenario": false
+    },
+    {
+      "cohort": "HOST-R1",
+      "scenario": "harrison",
+      "target_per_class": 100,
+      "detector_pairing": {
+        "wazuh": 21,
+        "aminer": 79
+      },
+      "strata": [
+        {
+          "detector": "wazuh",
+          "class": "benign_proxy",
+          "type": "negative",
+          "N_groups": 21,
+          "n_groups": 21,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "service_scan",
+          "N_groups": 6,
+          "n_groups": 5,
+          "inclusion_probability": 0.8333333333333334,
+          "design_weight": 1.2
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "wpscan",
+          "N_groups": 4815,
+          "n_groups": 4,
+          "inclusion_probability": 0.0008307372793354102,
+          "design_weight": 1203.75
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "dirb",
+          "N_groups": 410575,
+          "n_groups": 5,
+          "inclusion_probability": 1.217804298849175e-05,
+          "design_weight": 82115.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "attacker_change_user",
+          "N_groups": 2,
+          "n_groups": 2,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "escalated_sudo_command",
+          "N_groups": 11,
+          "n_groups": 5,
+          "inclusion_probability": 0.45454545454545453,
+          "design_weight": 2.2
+        },
+        {
+          "detector": "aminer",
+          "class": "benign_proxy",
+          "type": "negative",
+          "N_groups": 190,
+          "n_groups": 79,
+          "inclusion_probability": 0.41578947368421054,
+          "design_weight": 2.4050632911392404
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "dnsteal",
+          "N_groups": 7,
+          "n_groups": 7,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "wpscan",
+          "N_groups": 4847,
+          "n_groups": 18,
+          "inclusion_probability": 0.003713637301423561,
+          "design_weight": 269.27777777777777
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "dirb",
+          "N_groups": 4533,
+          "n_groups": 19,
+          "inclusion_probability": 0.004191484667990294,
+          "design_weight": 238.57894736842104
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "webshell_cmd",
+          "N_groups": 3,
+          "n_groups": 3,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "crack_passwords",
+          "N_groups": 1,
+          "n_groups": 1,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "attacker_change_user",
+          "N_groups": 13,
+          "n_groups": 13,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "escalated_sudo_command",
+          "N_groups": 26,
+          "n_groups": 18,
+          "inclusion_probability": 0.6923076923076923,
+          "design_weight": 1.4444444444444444
+        }
+      ]
+    },
+    {
+      "cohort": "NET-TRACE",
+      "scenario": "harrison",
+      "strata": [
+        {
+          "class": "benign",
+          "type": "negative",
+          "N_groups": 5072,
+          "n_groups": 100,
+          "inclusion_probability": 0.01971608832807571,
+          "design_weight": 50.72
+        },
+        {
+          "class": "attack",
+          "type": "service_scan",
+          "N_groups": 12,
+          "n_groups": 12,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "class": "attack",
+          "type": "dnsteal",
+          "N_groups": 23591,
+          "n_groups": 88,
+          "inclusion_probability": 0.003730236106989954,
+          "design_weight": 268.07954545454544
+        }
+      ],
+      "negative_only_scenario": false
+    },
+    {
+      "cohort": "HOST-R1",
+      "scenario": "russellmitchell",
+      "target_per_class": 100,
+      "detector_pairing": {
+        "wazuh": 13,
+        "aminer": 87
+      },
+      "strata": [
+        {
+          "detector": "wazuh",
+          "class": "benign_proxy",
+          "type": "negative",
+          "N_groups": 13,
+          "n_groups": 13,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "service_scan",
+          "N_groups": 6,
+          "n_groups": 3,
+          "inclusion_probability": 0.5,
+          "design_weight": 2.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "dirb",
+          "N_groups": 4459,
+          "n_groups": 3,
+          "inclusion_probability": 0.0006727965911639381,
+          "design_weight": 1486.3333333333333
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "wpscan",
+          "N_groups": 3168,
+          "n_groups": 3,
+          "inclusion_probability": 0.000946969696969697,
+          "design_weight": 1056.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "escalated_sudo_command",
+          "N_groups": 5,
+          "n_groups": 3,
+          "inclusion_probability": 0.6,
+          "design_weight": 1.6666666666666667
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "attacker_change_user",
+          "N_groups": 1,
+          "n_groups": 1,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "benign_proxy",
+          "type": "negative",
+          "N_groups": 90,
+          "n_groups": 87,
+          "inclusion_probability": 0.9666666666666667,
+          "design_weight": 1.0344827586206897
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "dnsteal",
+          "N_groups": 6,
+          "n_groups": 6,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "dirb",
+          "N_groups": 63,
+          "n_groups": 30,
+          "inclusion_probability": 0.47619047619047616,
+          "design_weight": 2.1
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "wpscan",
+          "N_groups": 3184,
+          "n_groups": 30,
+          "inclusion_probability": 0.009422110552763818,
+          "design_weight": 106.13333333333334
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "webshell_cmd",
+          "N_groups": 3,
+          "n_groups": 3,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "crack_passwords",
+          "N_groups": 2,
+          "n_groups": 2,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "attacker_change_user",
+          "N_groups": 6,
+          "n_groups": 6,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "escalated_sudo_command",
+          "N_groups": 10,
+          "n_groups": 10,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        }
+      ]
+    },
+    {
+      "cohort": "NET-TRACE",
+      "scenario": "russellmitchell",
+      "strata": [
+        {
+          "class": "benign",
+          "type": "negative",
+          "N_groups": 2362,
+          "n_groups": 100,
+          "inclusion_probability": 0.04233700254022015,
+          "design_weight": 23.62
+        },
+        {
+          "class": "attack",
+          "type": "service_scan",
+          "N_groups": 24,
+          "n_groups": 24,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        }
+      ],
+      "negative_only_scenario": false
+    },
+    {
+      "cohort": "HOST-R1",
+      "scenario": "santos",
+      "target_per_class": 100,
+      "detector_pairing": {
+        "wazuh": 7,
+        "aminer": 93
+      },
+      "strata": [
+        {
+          "detector": "wazuh",
+          "class": "benign_proxy",
+          "type": "negative",
+          "N_groups": 7,
+          "n_groups": 7,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "service_scan",
+          "N_groups": 6,
+          "n_groups": 1,
+          "inclusion_probability": 0.16666666666666666,
+          "design_weight": 6.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "dirb",
+          "N_groups": 4459,
+          "n_groups": 2,
+          "inclusion_probability": 0.00044853106077595876,
+          "design_weight": 2229.5
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "wpscan",
+          "N_groups": 3264,
+          "n_groups": 1,
+          "inclusion_probability": 0.00030637254901960784,
+          "design_weight": 3264.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "escalated_sudo_command",
+          "N_groups": 8,
+          "n_groups": 1,
+          "inclusion_probability": 0.125,
+          "design_weight": 8.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "attacker_change_user",
+          "N_groups": 2,
+          "n_groups": 2,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "benign_proxy",
+          "type": "negative",
+          "N_groups": 162,
+          "n_groups": 93,
+          "inclusion_probability": 0.5740740740740741,
+          "design_weight": 1.7419354838709677
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "dnsteal",
+          "N_groups": 4,
+          "n_groups": 4,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "dirb",
+          "N_groups": 63,
+          "n_groups": 27,
+          "inclusion_probability": 0.42857142857142855,
+          "design_weight": 2.3333333333333335
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "wpscan",
+          "N_groups": 3286,
+          "n_groups": 26,
+          "inclusion_probability": 0.007912355447352405,
+          "design_weight": 126.38461538461539
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "webshell_cmd",
+          "N_groups": 3,
+          "n_groups": 3,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "crack_passwords",
+          "N_groups": 2,
+          "n_groups": 2,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "attacker_change_user",
+          "N_groups": 13,
+          "n_groups": 13,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "escalated_sudo_command",
+          "N_groups": 18,
+          "n_groups": 18,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        }
+      ]
+    },
+    {
+      "cohort": "NET-TRACE",
+      "scenario": "santos",
+      "strata": [
+        {
+          "class": "benign",
+          "type": "negative",
+          "N_groups": 4702,
+          "n_groups": 100,
+          "inclusion_probability": 0.02126754572522331,
+          "design_weight": 47.02
+        },
+        {
+          "class": "attack",
+          "type": "service_scan",
+          "N_groups": 11,
+          "n_groups": 11,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "class": "attack",
+          "type": "online_cracking",
+          "N_groups": 2,
+          "n_groups": 2,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "class": "attack",
+          "type": "dnsteal",
+          "N_groups": 12853,
+          "n_groups": 87,
+          "inclusion_probability": 0.006768847739827277,
+          "design_weight": 147.73563218390805
+        }
+      ],
+      "negative_only_scenario": false
+    },
+    {
+      "cohort": "HOST-R1",
+      "scenario": "shaw",
+      "target_per_class": 100,
+      "detector_pairing": {
+        "wazuh": 8,
+        "aminer": 92
+      },
+      "strata": [
+        {
+          "detector": "wazuh",
+          "class": "benign_proxy",
+          "type": "negative",
+          "N_groups": 8,
+          "n_groups": 8,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "wpscan",
+          "N_groups": 729,
+          "n_groups": 2,
+          "inclusion_probability": 0.0027434842249657062,
+          "design_weight": 364.5
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "dirb",
+          "N_groups": 4459,
+          "n_groups": 2,
+          "inclusion_probability": 0.00044853106077595876,
+          "design_weight": 2229.5
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "escalated_sudo_command",
+          "N_groups": 8,
+          "n_groups": 2,
+          "inclusion_probability": 0.25,
+          "design_weight": 4.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "attacker_change_user",
+          "N_groups": 2,
+          "n_groups": 2,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "benign_proxy",
+          "type": "negative",
+          "N_groups": 197,
+          "n_groups": 92,
+          "inclusion_probability": 0.467005076142132,
+          "design_weight": 2.141304347826087
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "dnsteal",
+          "N_groups": 2,
+          "n_groups": 2,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "other_annotated_attack",
+          "N_groups": 6,
+          "n_groups": 6,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "wpscan",
+          "N_groups": 743,
+          "n_groups": 24,
+          "inclusion_probability": 0.03230148048452221,
+          "design_weight": 30.958333333333332
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "dirb",
+          "N_groups": 63,
+          "n_groups": 24,
+          "inclusion_probability": 0.38095238095238093,
+          "design_weight": 2.625
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "webshell_cmd",
+          "N_groups": 3,
+          "n_groups": 3,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "crack_passwords",
+          "N_groups": 2,
+          "n_groups": 2,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "attacker_change_user",
+          "N_groups": 13,
+          "n_groups": 13,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "escalated_sudo_command",
+          "N_groups": 18,
+          "n_groups": 18,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        }
+      ]
+    },
+    {
+      "cohort": "NET-TRACE",
+      "scenario": "shaw",
+      "strata": [
+        {
+          "class": "benign",
+          "type": "negative",
+          "N_groups": 4280,
+          "n_groups": 100,
+          "inclusion_probability": 0.02336448598130841,
+          "design_weight": 42.8
+        }
+      ],
+      "negative_only_scenario": true
+    },
+    {
+      "cohort": "HOST-R1",
+      "scenario": "wardbeck",
+      "target_per_class": 100,
+      "detector_pairing": {
+        "wazuh": 22,
+        "aminer": 78
+      },
+      "strata": [
+        {
+          "detector": "wazuh",
+          "class": "benign_proxy",
+          "type": "negative",
+          "N_groups": 22,
+          "n_groups": 22,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "service_scan",
+          "N_groups": 6,
+          "n_groups": 5,
+          "inclusion_probability": 0.8333333333333334,
+          "design_weight": 1.2
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "wpscan",
+          "N_groups": 744,
+          "n_groups": 5,
+          "inclusion_probability": 0.006720430107526882,
+          "design_weight": 148.8
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "dirb",
+          "N_groups": 4459,
+          "n_groups": 5,
+          "inclusion_probability": 0.001121327651939897,
+          "design_weight": 891.8
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "escalated_sudo_command",
+          "N_groups": 8,
+          "n_groups": 5,
+          "inclusion_probability": 0.625,
+          "design_weight": 1.6
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "attacker_change_user",
+          "N_groups": 2,
+          "n_groups": 2,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "benign_proxy",
+          "type": "negative",
+          "N_groups": 425,
+          "n_groups": 78,
+          "inclusion_probability": 0.18352941176470589,
+          "design_weight": 5.448717948717949
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "dnsteal",
+          "N_groups": 4,
+          "n_groups": 4,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "wpscan",
+          "N_groups": 753,
+          "n_groups": 22,
+          "inclusion_probability": 0.029216467463479414,
+          "design_weight": 34.22727272727273
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "dirb",
+          "N_groups": 63,
+          "n_groups": 22,
+          "inclusion_probability": 0.3492063492063492,
+          "design_weight": 2.8636363636363638
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "webshell_cmd",
+          "N_groups": 4,
+          "n_groups": 4,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "crack_passwords",
+          "N_groups": 2,
+          "n_groups": 2,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "attacker_change_user",
+          "N_groups": 6,
+          "n_groups": 6,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "escalated_sudo_command",
+          "N_groups": 18,
+          "n_groups": 18,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        }
+      ]
+    },
+    {
+      "cohort": "NET-TRACE",
+      "scenario": "wardbeck",
+      "strata": [
+        {
+          "class": "benign",
+          "type": "negative",
+          "N_groups": 6230,
+          "n_groups": 100,
+          "inclusion_probability": 0.016051364365971106,
+          "design_weight": 62.3
+        },
+        {
+          "class": "attack",
+          "type": "service_scan",
+          "N_groups": 8,
+          "n_groups": 8,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        }
+      ],
+      "negative_only_scenario": false
+    },
+    {
+      "cohort": "HOST-R1",
+      "scenario": "wheeler",
+      "target_per_class": 100,
+      "detector_pairing": {
+        "wazuh": 9,
+        "aminer": 91
+      },
+      "strata": [
+        {
+          "detector": "wazuh",
+          "class": "benign_proxy",
+          "type": "negative",
+          "N_groups": 9,
+          "n_groups": 9,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "service_scan",
+          "N_groups": 6,
+          "n_groups": 2,
+          "inclusion_probability": 0.3333333333333333,
+          "design_weight": 3.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "dirb",
+          "N_groups": 412642,
+          "n_groups": 2,
+          "inclusion_probability": 4.84681636866824e-06,
+          "design_weight": 206321.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "wpscan",
+          "N_groups": 6634,
+          "n_groups": 2,
+          "inclusion_probability": 0.00030147723846849563,
+          "design_weight": 3317.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "attacker_change_user",
+          "N_groups": 1,
+          "n_groups": 1,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "escalated_sudo_command",
+          "N_groups": 8,
+          "n_groups": 2,
+          "inclusion_probability": 0.25,
+          "design_weight": 4.0
+        },
+        {
+          "detector": "aminer",
+          "class": "benign_proxy",
+          "type": "negative",
+          "N_groups": 144,
+          "n_groups": 91,
+          "inclusion_probability": 0.6319444444444444,
+          "design_weight": 1.5824175824175823
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "dnsteal",
+          "N_groups": 7,
+          "n_groups": 7,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "dirb",
+          "N_groups": 4532,
+          "n_groups": 29,
+          "inclusion_probability": 0.006398940864960283,
+          "design_weight": 156.27586206896552
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "wpscan",
+          "N_groups": 6648,
+          "n_groups": 29,
+          "inclusion_probability": 0.004362214199759326,
+          "design_weight": 229.24137931034483
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "webshell_cmd",
+          "N_groups": 2,
+          "n_groups": 2,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "attacker_change_user",
+          "N_groups": 6,
+          "n_groups": 6,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "escalated_sudo_command",
+          "N_groups": 18,
+          "n_groups": 18,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        }
+      ]
+    },
+    {
+      "cohort": "NET-TRACE",
+      "scenario": "wheeler",
+      "strata": [
+        {
+          "class": "benign",
+          "type": "negative",
+          "N_groups": 12516,
+          "n_groups": 100,
+          "inclusion_probability": 0.00798977309044423,
+          "design_weight": 125.16
+        },
+        {
+          "class": "attack",
+          "type": "service_scan",
+          "N_groups": 20,
+          "n_groups": 20,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        }
+      ],
+      "negative_only_scenario": false
+    },
+    {
+      "cohort": "HOST-R1",
+      "scenario": "wilson",
+      "target_per_class": 100,
+      "detector_pairing": {
+        "wazuh": 36,
+        "aminer": 64
+      },
+      "strata": [
+        {
+          "detector": "wazuh",
+          "class": "benign_proxy",
+          "type": "negative",
+          "N_groups": 36,
+          "n_groups": 36,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "service_scan",
+          "N_groups": 6,
+          "n_groups": 6,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "dirb",
+          "N_groups": 423708,
+          "n_groups": 10,
+          "inclusion_probability": 2.360115928894427e-05,
+          "design_weight": 42370.8
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "wpscan",
+          "N_groups": 3184,
+          "n_groups": 10,
+          "inclusion_probability": 0.00314070351758794,
+          "design_weight": 318.4
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "escalated_sudo_command",
+          "N_groups": 8,
+          "n_groups": 8,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "wazuh",
+          "class": "attack",
+          "type": "attacker_change_user",
+          "N_groups": 2,
+          "n_groups": 2,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "benign_proxy",
+          "type": "negative",
+          "N_groups": 325,
+          "n_groups": 64,
+          "inclusion_probability": 0.19692307692307692,
+          "design_weight": 5.078125
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "dnsteal",
+          "N_groups": 8,
+          "n_groups": 8,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "dirb",
+          "N_groups": 4531,
+          "n_groups": 22,
+          "inclusion_probability": 0.0048554403001544915,
+          "design_weight": 205.95454545454547
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "wpscan",
+          "N_groups": 3205,
+          "n_groups": 21,
+          "inclusion_probability": 0.006552262090483619,
+          "design_weight": 152.61904761904762
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "webshell_cmd",
+          "N_groups": 3,
+          "n_groups": 3,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "crack_passwords",
+          "N_groups": 1,
+          "n_groups": 1,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "attacker_change_user",
+          "N_groups": 7,
+          "n_groups": 7,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        },
+        {
+          "detector": "aminer",
+          "class": "attack",
+          "type": "escalated_sudo_command",
+          "N_groups": 2,
+          "n_groups": 2,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        }
+      ]
+    },
+    {
+      "cohort": "NET-TRACE",
+      "scenario": "wilson",
+      "strata": [
+        {
+          "class": "benign",
+          "type": "negative",
+          "N_groups": 16304,
+          "n_groups": 100,
+          "inclusion_probability": 0.006133464180569185,
+          "design_weight": 163.04
+        },
+        {
+          "class": "attack",
+          "type": "service_scan",
+          "N_groups": 24,
+          "n_groups": 24,
+          "inclusion_probability": 1.0,
+          "design_weight": 1.0
+        }
+      ],
+      "negative_only_scenario": false
+    }
+  ],
+  "files": [
+    {
+      "name": "paneles-referencia-v01.jsonl",
+      "sha256": "f967be78d420149abffd8b348d2f87b9f0d4b42fb9acdcb7cbd593021393ed1e"
+    }
+  ],
+  "counts": {
+    "HOST-R1|attack": 800,
+    "HOST-R1|benign_proxy": 800,
+    "NET-TRACE|benign": 800,
+    "NET-TRACE|attack": 296
+  },
+  "total_cases": 2696
+}

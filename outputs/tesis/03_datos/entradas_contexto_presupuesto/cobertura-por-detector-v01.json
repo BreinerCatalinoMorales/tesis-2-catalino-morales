@@ -1,0 +1,56 @@
+{
+  "HOST-R1-development|aminer": {
+    "cases": 350,
+    "with_context": 264,
+    "cross_detector_context": 203,
+    "prior_records": 664
+  },
+  "HOST-R1-development|wazuh": {
+    "cases": 50,
+    "with_context": 29,
+    "cross_detector_context": 19,
+    "prior_records": 61
+  },
+  "HOST-R1-final_test|wazuh": {
+    "cases": 150,
+    "with_context": 92,
+    "cross_detector_context": 56,
+    "prior_records": 211
+  },
+  "HOST-R1-final_test|aminer": {
+    "cases": 650,
+    "with_context": 446,
+    "cross_detector_context": 336,
+    "prior_records": 1277
+  },
+  "HOST-R1-validation|aminer": {
+    "cases": 332,
+    "with_context": 236,
+    "cross_detector_context": 188,
+    "prior_records": 554
+  },
+  "HOST-R1-validation|wazuh": {
+    "cases": 68,
+    "with_context": 38,
+    "cross_detector_context": 26,
+    "prior_records": 95
+  },
+  "NET-TRACE-development|suricata": {
+    "cases": 320,
+    "with_context": 173,
+    "cross_detector_context": 172,
+    "prior_records": 229
+  },
+  "NET-TRACE-final_test|suricata": {
+    "cases": 452,
+    "with_context": 250,
+    "cross_detector_context": 249,
+    "prior_records": 353
+  },
+  "NET-TRACE-validation|suricata": {
+    "cases": 324,
+    "with_context": 173,
+    "cross_detector_context": 172,
+    "prior_records": 227
+  }
+}

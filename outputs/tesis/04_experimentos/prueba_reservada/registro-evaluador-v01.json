@@ -1,0 +1,12 @@
+{
+  "registered_utc": "2026-10-21T19:08:21.488115+00:00",
+  "final_inference_in_progress": true,
+  "final_metrics_not_yet_computed": true,
+  "source_files_sha256": {
+    "outputs\\tesis\\04_experimentos\\prueba_reservada\\score_reserved.py": "b850be07dbfe5a1868c44feeb16b132edf2fe3c9a3f6cb6519cac2f6892d1298",
+    "outputs\\tesis\\03_datos\\entradas_comunes\\marcas-solapamiento-evaluador-v01.jsonl": "b1d132803ca6109fd9be251c54d8b67e0ce9b5c889d1fc798671b5bdc372d9cd",
+    "outputs\\tesis\\03_datos\\sensibilidades\\referencias-sensibilidad-v01.jsonl": "bf1f40d8782529b455f97768394bfc1a613d3b7efa090dd6709be48eaddb9c25",
+    "outputs\\tesis\\03_datos\\viabilidad\\manifiesto-paneles-v01.json": "7fd74b4c7b10f905675abebf9ba38a947ab0c1f43d9178b6ed63ebbceb61b95e"
+  },
+  "scope": "Predefined descriptive metrics and H1/H2 contrasts; no fit or model selection"
+}

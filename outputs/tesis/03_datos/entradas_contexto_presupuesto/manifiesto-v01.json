@@ -1,0 +1,16 @@
+{
+  "files_sha256": {
+    "cobertura-por-detector-v01.json": "c515d6f5e78d4eaee132125aa73e83fec9bf59e4e8aef315a8c072075b2b9882",
+    "HOST-R1-development-v01.jsonl": "984ae04540b0ad0285d8a61a194aa362c25a17823b534ead37e0133a62fe2a19",
+    "HOST-R1-final_test-v01.jsonl": "a2d82d33a6d349cb971df3fac98ad4de02c52dfeadb5568a9ff5d45ef2336338",
+    "HOST-R1-validation-v01.jsonl": "81b509fb010e88a251b9438db91818bedea03bb63675121ff0d4dd5fcea71177",
+    "informe-preparacion-contexto-v01.md": "626fdcbdf3444d30824a46536aa0e9f231098c09296396829ac66cc3a257230f",
+    "LEEME.md": "2839ccb6f5b13448462bbf9dcf712af7e8fd93379ffd2a5e04fa83fdc89919a8",
+    "NET-TRACE-development-v01.jsonl": "f82455393c776a0731dce2ae175274cc78852acf40fac591159b23eb8296c866",
+    "NET-TRACE-final_test-v01.jsonl": "d4276dbca7dd6852a4b734851463d60d6ccb61d29f81c284722da68af6d246d5",
+    "NET-TRACE-validation-v01.jsonl": "30f851f9280c36f32478a49ff3b9e1cc383db89ffc9f66e4d2ae676962a042e8",
+    "procedencia-contexto-v01.jsonl": "fc5c3b24d1ef3af7e032436aaf2dbd3402eb15d334e2670d85d8908a6d0a7faf",
+    "resumen-contexto-v01.json": "f0775e8709f0dc572909bf92185f35ce819ef5e6fb00250239db3291222e31cc",
+    "verificacion-contexto-v01.json": "a5bfd7a08b836fb9ecef2e423cc89bc9abde493236dacab50f6f2dea0407e110"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "registered_utc": "2026-10-21T19:09:34.788747+00:00",
+  "source_sha256": "ebc5937a74b999e8c42a756a160f523ccf19831d0c60e724cc91bf484caad127",
+  "scope": "Reproduce frozen model scores, rules, complete LLM requests, reuse and evidence control; no tuning or fitting",
+  "final_metrics_not_yet_computed": true
+}

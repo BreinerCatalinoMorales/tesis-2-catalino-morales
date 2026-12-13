@@ -1,0 +1,27 @@
+{
+  "scope": "Development and validation of isolated local LLM; no final test or prior-alert context",
+  "files_sha256": {
+    "ejecucion-v01/cierre-servicio-v01.json": "53789b570cc2ee1bcfa8d80c16d5f1322f799acbf63c1b6c5d5ddf536242aa68",
+    "ejecucion-v01/configuracion-fijada-v01.json": "ca0158e48054d369c7df0235fb5d96238b11679a967e6dbc4fea85dd16000503",
+    "ejecucion-v01/diagnostico-llm-v01.json": "a732607b9ad89c5e9a188702ba98fc04d72bd27c6ac910bba26b8646903fbdb3",
+    "ejecucion-v01/metricas-validacion-parcial.json": "5564199e95801d4cec0f0ded79481b90b77fae35aa5fed0f6be67060c9a1921d",
+    "ejecucion-v01/model-loaded-after-development.json": "640fdb689d9e6b0b8d10007c7643fece97321507be7386d374fde9423e056e77",
+    "ejecucion-v01/progreso.json": "490a53050d57a767791d66af3a338149086ca3dabf5b3ff72c2369e638015479",
+    "ejecucion-v01/respuestas-desarrollo.jsonl": "156eb31727dafa4cabf5130717e57b06bffe5b7b6665964bed9910b3b8763ce9",
+    "ejecucion-v01/respuestas-repeticion.jsonl": "04867de03cd23409a78fae23c31805a792b07126eba804d317117911238c2978",
+    "ejecucion-v01/respuestas-validacion.jsonl": "f3204cd3dd1aaac7b8f1313c24f0db291b80a638e566e443a29626061d11f93b",
+    "ejecucion-v01/resumen-llm-v01.json": "ac432c905908ecae47ba7869bc7642cebb3b259fc7431809e8229637362c9fb0",
+    "ejecucion-v01/verificacion-completa-v01.json": "96607eaca17f26535a3b24f086385ef47987759c728024650d73c49669179d27",
+    "ejecucion-v01/verificacion-previa-v01.json": "600ee40bd911a03d214efa9b808adb97909e64c9a4486349f8be734a663cea40",
+    "inference.py": "24fef55d7d8bae107b756a154d590eb1e8e927accb39053b2c3ec603ae579277",
+    "informe-llm-v01.md": "bea691900f1fe6be5c338e7002b4e003e026ecc106694a686e1a23eea53fe15f",
+    "LEEME.md": "33809e19ed271484a76d091935e4d59f4dc54b9ce4550b2fd9f32cfabfa05d98",
+    "llm_core.py": "54d51e7dfc70403d5c1100b0a83e5eafaa5ffe3741226fe62ac87f553945c429",
+    "plan-llm-v01.json": "2e293c6a1ea245c3112093f070dbabfe718278dcc2c525bfc9642510a12ae6fd",
+    "register_llm.py": "24aa9d13aa662023e21c3c51d9a9422303195a969f8da7516a1fb7adc41e12e7",
+    "run_llm.py": "c2b173256cd1370bca768f8dc0ff1e7a73ff3d16dbb2b520c45c5baaaa0ae08e",
+    "start-local.ps1": "7a03a6a16abce31d15f085d90a7261ecda66c91d8aa18e620f7b3f32e9e338c9",
+    "summarize_llm.py": "206ee3d68bff028a61e2be448c7d327acd24dc8aee5755acc11a398fd9e18f0c",
+    "verify_llm.py": "a7b38d5165d0ce5754732b8772a1a979d39e4695379760fbc8c1c18ff17b72cd"
+  }
+}

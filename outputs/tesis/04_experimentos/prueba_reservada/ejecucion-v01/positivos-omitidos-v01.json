@@ -1,0 +1,6320 @@
+[
+  {
+    "id": "c7401e52eeb1c242cda6e01c",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "24c585ad84a3ce075a1af66c",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "f8746d31ec2148b9322ea2ad",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8f3858c1c3a03f9c8c241fae",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "dc5acabcaff742ede7930d09",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "667f38916bf298164e968944",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6379efbf2a050663af8e1359",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "7ad4283cf93b4c1460987a51",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "3f525eadd5c79feefae90a01",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_logistic_regression",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8c92a606ce21960b2adc3e59",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_logistic_regression",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "c7401e52eeb1c242cda6e01c",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_logistic_regression",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "e4719c3c123ffb654816cfec",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_logistic_regression",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "203b818105f15f1ae10aa6c7",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_logistic_regression",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8f3858c1c3a03f9c8c241fae",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "82f125b36e0046b8470c9443",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "4504845b99bf6080537dc13d",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6379efbf2a050663af8e1359",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_logistic_regression",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "7ad4283cf93b4c1460987a51",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_logistic_regression",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6aac4de001dbce206b16e483",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_logistic_regression",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "759c0e192fb981201682750e",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_logistic_regression",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "c7401e52eeb1c242cda6e01c",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "24c585ad84a3ce075a1af66c",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "f8746d31ec2148b9322ea2ad",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8f3858c1c3a03f9c8c241fae",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "dc5acabcaff742ede7930d09",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "667f38916bf298164e968944",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6379efbf2a050663af8e1359",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "7ad4283cf93b4c1460987a51",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "3394fcbcc506e018d281b51e",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "44dedf8629bf03f5566f6591",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "d42151b831650ff04552af35",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "fe3953a92a544d072378bb57",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "9c9b017646306f8357170ea9",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "bd8fc83e478d1ee5b378a717",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "248feac6a7aab7f330aad6ab",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "c46a8293f2791e1d50179582",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "ad8b7760ebcbd1cca2dba8ae",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "1c111cb111771afde8ba0f43",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "24c585ad84a3ce075a1af66c",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "f8746d31ec2148b9322ea2ad",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8f3858c1c3a03f9c8c241fae",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "ed2ec30a9ac1a62be47bc07a",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6a5a73ca4512e9ec80372440",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "dc5acabcaff742ede7930d09",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "667f38916bf298164e968944",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6379efbf2a050663af8e1359",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "7ad4283cf93b4c1460987a51",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "control_family",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "d2536b3ad845f6efd15ee96d",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "shaw",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "7c52dc3ce72a2f7bc5adbcf3",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "shaw",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "c8316ddf55053589612dbb03",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "shaw",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "260a4f63bb4a47b95045e448",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "shaw",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "0ad5d2116b247c697a2dbb7c",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "cd5407adf4ad478c2a9eec13",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "110a03b44c1d111808e18c19",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "b74f70a024be977682d917de",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "f0c81b9e54578f55a9bd2426",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "0742f7df8b65b611682a2647",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "addf961b19dae6a6adff8651",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "84bab0ba8fc31b48b0af2498",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "5949a190753a24e784ad5597",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "a55e28186c5cef4085670886",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "312c4c1907fb6ee8d9fdde96",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "83811e4c19b396e78a789e94",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "aeb5a9c5f5c149a6440648ba",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "406edb5db6ee7486de7a74f0",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "b10407698d4b92caac9aa13a",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "ea3ccd2778f66cda2ea6700a",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "3f4de6a9b8550b515392c851",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "c7873bda0300b8461c140f75",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "974bd82bf67174aab14ef455",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "ab988fd5d3814e9307ecee26",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "3f525eadd5c79feefae90a01",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_explicit",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8c92a606ce21960b2adc3e59",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_explicit",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "c7401e52eeb1c242cda6e01c",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_explicit",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "e4719c3c123ffb654816cfec",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_explicit",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "203b818105f15f1ae10aa6c7",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_explicit",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "82f125b36e0046b8470c9443",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_explicit",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "4504845b99bf6080537dc13d",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_explicit",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6aac4de001dbce206b16e483",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_explicit",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "759c0e192fb981201682750e",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "rule_explicit",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "1ae9f175aeccbf94ea8a",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "control_description",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "0338707ac498cd5816cf",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "control_description",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "54abec34c911bf3efab7",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "control_description",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1f13ec66c8e354881560",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1ae9f175aeccbf94ea8a",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "20502ba3816af9cf119c",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "fde26ea453ef8c5de759",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "4d5931e2b4f54429dfed",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "40de8479692621cb4280",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "b0cb365bfebcf0e75b5e",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e8633ab0470f18159802",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "727423603aa299f96334",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "5f3c156cd348433ade95",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "0338707ac498cd5816cf",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "3e08c125e52174933ef7",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "27f55293d9cf79df7cc9",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "ea67c6f971da6749aa55",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "bfff71c3fbcd988f1119",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "8972be4d6c7dfc9f7aa9",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1af5930c42bf63dc2670",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "30699f19d6c9a08dc5d4",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "b6b73fb23f889d69a33b",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "5a79049ddb8dc88548ba",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e9d9aab5d9c96218560c",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1bf455c2cf5e55e2ebc9",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "6df958d3652c9d2cf627",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "c8621f122b038d970eb4",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "446b5a37af5eb30875c5",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "2701634f607b71e8473a",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "064a311643a0084285d5",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "45b1f45a5968f657150c",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "4fcb479c990913316bb3",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e1bff176f31372c2e94f",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1b634cd572c2a15e9394",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "54abec34c911bf3efab7",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "5ff691aedaf14ec98f19",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e368b37fee02829db07d",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "d21af6a6882b23b6ac33",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "ba835c69d376528236f7",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1f351fbd448825ef7b49",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "54b393d36efb3db3b3d2",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "08a86570188598e9ab56",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "841197579a3efa42a32c",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "8fc53d0145ae590733c1",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "0c776bb7c558cc704ee6",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "a55dd845a3899bc243eb",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "5d622eae687691116993",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e93b973e45b139858deb",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e5cf23a9b6fe5b33d910",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "62bd903e1aac1ad0f6d1",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "267ce2ccd0f63c14059f",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "af999f325929227f8672",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "3b0a7e5953905f2eab93",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "2c4d0e269b5efba0b2a2",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "2bed272834ca75e2d9b5",
+    "cohort": "NET-TRACE",
+    "condition": "isolated",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1c111cb111771afde8ba0f43",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "203b818105f15f1ae10aa6c7",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "248feac6a7aab7f330aad6ab",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "24c585ad84a3ce075a1af66c",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "3394fcbcc506e018d281b51e",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "3f525eadd5c79feefae90a01",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "44dedf8629bf03f5566f6591",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "4504845b99bf6080537dc13d",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6024b3145150f0585a4a0c3b",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "62698ea0f63424cd12f159cc",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "6379efbf2a050663af8e1359",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "667f38916bf298164e968944",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6a5a73ca4512e9ec80372440",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6aac4de001dbce206b16e483",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "759c0e192fb981201682750e",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "7ad4283cf93b4c1460987a51",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "82f125b36e0046b8470c9443",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8c92a606ce21960b2adc3e59",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8f3858c1c3a03f9c8c241fae",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "9c9b017646306f8357170ea9",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "aad309c6f49b33901bd17c98",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "ad8b7760ebcbd1cca2dba8ae",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "bd8fc83e478d1ee5b378a717",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "c46a8293f2791e1d50179582",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "d42151b831650ff04552af35",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "dc5acabcaff742ede7930d09",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "e4719c3c123ffb654816cfec",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "ed2ec30a9ac1a62be47bc07a",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "f8746d31ec2148b9322ea2ad",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "fe3953a92a544d072378bb57",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "24c585ad84a3ce075a1af66c",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6379efbf2a050663af8e1359",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_logistic_regression",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "667f38916bf298164e968944",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_logistic_regression",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "7ad4283cf93b4c1460987a51",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_logistic_regression",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8f3858c1c3a03f9c8c241fae",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "dc5acabcaff742ede7930d09",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_logistic_regression",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "f8746d31ec2148b9322ea2ad",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "1c111cb111771afde8ba0f43",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "203b818105f15f1ae10aa6c7",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "248feac6a7aab7f330aad6ab",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "24c585ad84a3ce075a1af66c",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "3394fcbcc506e018d281b51e",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "3f525eadd5c79feefae90a01",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "44dedf8629bf03f5566f6591",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "4504845b99bf6080537dc13d",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6024b3145150f0585a4a0c3b",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "62698ea0f63424cd12f159cc",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "6379efbf2a050663af8e1359",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "667f38916bf298164e968944",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6a5a73ca4512e9ec80372440",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6aac4de001dbce206b16e483",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "759c0e192fb981201682750e",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "7ad4283cf93b4c1460987a51",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "82f125b36e0046b8470c9443",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8c92a606ce21960b2adc3e59",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8f3858c1c3a03f9c8c241fae",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "9c9b017646306f8357170ea9",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "aad309c6f49b33901bd17c98",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "ad8b7760ebcbd1cca2dba8ae",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "bd8fc83e478d1ee5b378a717",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "c46a8293f2791e1d50179582",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "d42151b831650ff04552af35",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "dc5acabcaff742ede7930d09",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "e4719c3c123ffb654816cfec",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "ed2ec30a9ac1a62be47bc07a",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "f8746d31ec2148b9322ea2ad",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "fe3953a92a544d072378bb57",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "1c111cb111771afde8ba0f43",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "248feac6a7aab7f330aad6ab",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "24c585ad84a3ce075a1af66c",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "3394fcbcc506e018d281b51e",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "44dedf8629bf03f5566f6591",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "6379efbf2a050663af8e1359",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "667f38916bf298164e968944",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6a5a73ca4512e9ec80372440",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "7ad4283cf93b4c1460987a51",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8f3858c1c3a03f9c8c241fae",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "9c9b017646306f8357170ea9",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "ad8b7760ebcbd1cca2dba8ae",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "bd8fc83e478d1ee5b378a717",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "c46a8293f2791e1d50179582",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "d42151b831650ff04552af35",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "dc5acabcaff742ede7930d09",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "ed2ec30a9ac1a62be47bc07a",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "f8746d31ec2148b9322ea2ad",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "fe3953a92a544d072378bb57",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "control_family",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "0742f7df8b65b611682a2647",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "0ad5d2116b247c697a2dbb7c",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "110a03b44c1d111808e18c19",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "260a4f63bb4a47b95045e448",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "shaw",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "312c4c1907fb6ee8d9fdde96",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "3f4de6a9b8550b515392c851",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "406edb5db6ee7486de7a74f0",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "5949a190753a24e784ad5597",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "7c52dc3ce72a2f7bc5adbcf3",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "shaw",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "83811e4c19b396e78a789e94",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "84bab0ba8fc31b48b0af2498",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "974bd82bf67174aab14ef455",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "a55e28186c5cef4085670886",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "ab988fd5d3814e9307ecee26",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "addf961b19dae6a6adff8651",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "aeb5a9c5f5c149a6440648ba",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "b10407698d4b92caac9aa13a",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "b74f70a024be977682d917de",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "c7873bda0300b8461c140f75",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "c8316ddf55053589612dbb03",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "shaw",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "cd5407adf4ad478c2a9eec13",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "d2536b3ad845f6efd15ee96d",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "shaw",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "ea3ccd2778f66cda2ea6700a",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "f0c81b9e54578f55a9bd2426",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "203b818105f15f1ae10aa6c7",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_explicit",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "3f525eadd5c79feefae90a01",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_explicit",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "4504845b99bf6080537dc13d",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_explicit",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6aac4de001dbce206b16e483",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_explicit",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "759c0e192fb981201682750e",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_explicit",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "82f125b36e0046b8470c9443",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_explicit",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8c92a606ce21960b2adc3e59",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_explicit",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "c7401e52eeb1c242cda6e01c",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_explicit",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "e4719c3c123ffb654816cfec",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "rule_explicit",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "0338707ac498cd5816cf",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "control_description",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1ae9f175aeccbf94ea8a",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "control_description",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "54abec34c911bf3efab7",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "control_description",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "0338707ac498cd5816cf",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "064a311643a0084285d5",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "08a86570188598e9ab56",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "0c776bb7c558cc704ee6",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1ae9f175aeccbf94ea8a",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1af5930c42bf63dc2670",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1b634cd572c2a15e9394",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1bf455c2cf5e55e2ebc9",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1f13ec66c8e354881560",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1f351fbd448825ef7b49",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "20502ba3816af9cf119c",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "267ce2ccd0f63c14059f",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "2701634f607b71e8473a",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "27f55293d9cf79df7cc9",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "2bed272834ca75e2d9b5",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "2c4d0e269b5efba0b2a2",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "30699f19d6c9a08dc5d4",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "3b0a7e5953905f2eab93",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "3e08c125e52174933ef7",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "40de8479692621cb4280",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "446b5a37af5eb30875c5",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "45b1f45a5968f657150c",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "4d5931e2b4f54429dfed",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "4fcb479c990913316bb3",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "54abec34c911bf3efab7",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "54b393d36efb3db3b3d2",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "5a79049ddb8dc88548ba",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "5d622eae687691116993",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "5f3c156cd348433ade95",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "5ff691aedaf14ec98f19",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "62bd903e1aac1ad0f6d1",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "6df958d3652c9d2cf627",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "727423603aa299f96334",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "841197579a3efa42a32c",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "8972be4d6c7dfc9f7aa9",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "8fc53d0145ae590733c1",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "a55dd845a3899bc243eb",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "af999f325929227f8672",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "b0cb365bfebcf0e75b5e",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "b6b73fb23f889d69a33b",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "ba835c69d376528236f7",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "bfff71c3fbcd988f1119",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "c8621f122b038d970eb4",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "d21af6a6882b23b6ac33",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e1bff176f31372c2e94f",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e368b37fee02829db07d",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e5cf23a9b6fe5b33d910",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e8633ab0470f18159802",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e93b973e45b139858deb",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e9d9aab5d9c96218560c",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "ea67c6f971da6749aa55",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "fde26ea453ef8c5de759",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "037d54ced1772fa31ac33930",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "03ac7a6deef191c43d2579f6",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "04a89ac56c10fc521ad8bc65",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "05f536be4b608ad3b181dac0",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "08282cc6c31c1268e094bd29",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "0b94461bcb8b85d0fbdc900c",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "0ff0fee3551fefa0c5cb4a6f",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "137edba2ec1a5a80b72bb348",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "1626d57e624e0e7bb82c0cda",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "1c111cb111771afde8ba0f43",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "1fbd75b8bd64665f03ef5fc3",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "203b818105f15f1ae10aa6c7",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "248feac6a7aab7f330aad6ab",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "24c585ad84a3ce075a1af66c",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "2675306f414933bc45823112",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "26b24a86975fb712f979955f",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "28b23f8de5c7a18409454392",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "2eb0523ac1157d1500ba9f41",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "3394fcbcc506e018d281b51e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "3a56f4b473384911eb7b92b5",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "3b7a2812b4155eea9cf63823",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "3c12762249b9255e5389c811",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "3f525eadd5c79feefae90a01",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "407ea0f3082e8a25b056c7df",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "415277757474c6cfb656bfc1",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "44dedf8629bf03f5566f6591",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "4504845b99bf6080537dc13d",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "4517f91c41df338bda594473",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "4bc446069e31000e3add1304",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "4e9f2048a77a874224a9471e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "50ec065b258169e36f73255c",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "51567e8098562ba19a304557",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "5d2f201390838136ba839b0b",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "5e05c85cf8badbf8fa4c3f3e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "5fcd5cb4ef40d4434956e2f8",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "6024b3145150f0585a4a0c3b",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "62698ea0f63424cd12f159cc",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "6379efbf2a050663af8e1359",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "647b5601711278ab89b1ee47",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "663675c0b5db74797890d45e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "667f38916bf298164e968944",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6a5a73ca4512e9ec80372440",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6aac4de001dbce206b16e483",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6cc4742fa7651072cfa0aab4",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "6e741a36c3ec8fd5e86f9ef7",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "759c0e192fb981201682750e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "76c1808ffd05905c1de67e17",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "7a127a23a210c700ec737543",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "7a9732dc694c7beb7d33433a",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "7ad4283cf93b4c1460987a51",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "7efd2567abce6e3fad9f354e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "82f125b36e0046b8470c9443",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8c92a606ce21960b2adc3e59",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8f3858c1c3a03f9c8c241fae",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8fb120e902c2123267750b3e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "9c11780fc8247b6bb1561142",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "9c9b017646306f8357170ea9",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "9d08de03a63758be61b77b5e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "9d189d9573ed9405d8c2bb1c",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "a257e17b4586e2db77cfc378",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "a339741052824560df052552",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "aad309c6f49b33901bd17c98",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "abfc767801a463a877ef33cd",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "ad8b7760ebcbd1cca2dba8ae",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "b073e97c6667e8384b2b6054",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "b3d1f36f231ed26579bd137e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "b4562a6d076f310bf2ac2a0d",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "b8df5e9c42f16094ce925f2b",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "b9aa73e84a2d4379a54a95e1",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "ba62474b84d27a55855358f8",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "bbdbd3b44762c49654928142",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "bd8fc83e478d1ee5b378a717",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "bfb73c1164268d60985ef4bb",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "c0f3af19df665f7fe04526f9",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "c3c96f6e2f324f4f55ea7bc2",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "c46a8293f2791e1d50179582",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "c698b335ff3f5ebc0e104dfc",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "c7401e52eeb1c242cda6e01c",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "caca36a92c8f5bee6c87d529",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "cb2262bad4087ba1c4409e26",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "ce1ac44b2dcb4da3ea802562",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "cfa6d6147424968599483753",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "d2521f67394e0e2a4047089a",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "d37182235af2498809d39bff",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "d42151b831650ff04552af35",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "d5a60a9c290fb5c96d1f462f",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "dc5a2f0309fef0e25e6e8548",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "dc5acabcaff742ede7930d09",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "e0cab4225e3428f4468559ad",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "e17f3e71a30a9e7e1b30c310",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "e3ae77f0fd6d62cc6b72b183",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "e4719c3c123ffb654816cfec",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "e620bbce35f0d96a1b3b9b68",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "e680c6baff0209c993cc09ea",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "ed2ec30a9ac1a62be47bc07a",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "eedad21980b8292e304364e1",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "f025ca3c68fe5775eda65bcd",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "f8746d31ec2148b9322ea2ad",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "fe3953a92a544d072378bb57",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "ML",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "008de1c2be0be11bd8be363a",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "02e6625994a685e9c862c74f",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "04b5dcba6b38dfbdfc81029a",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "085668a2855d26a07e0ca7fd",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "11d612faa04f2de5fc52dda8",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "24c585ad84a3ce075a1af66c",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "2e737e6082fec9270ef9c76c",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "4041de824503bc2192a02922",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "wpscan"
+  },
+  {
+    "id": "45c476b714966d8a1b461012",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "47e30a41263c8768e8d920df",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "49129d2fddcfaab89aed54b7",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "52c992cd2df799a8c0d4098a",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "583cb1b51249edfcf85f5158",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "611276005dc568b0bd92b92c",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "621b4aa0274136490298d759",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "62e8a1c0e842d978da441b6a",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "6379efbf2a050663af8e1359",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "655026df4bdef0b4a2b9c510",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "656097ccf0baca8bfab1e0b5",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "667f38916bf298164e968944",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "704ab76ba635185153936a20",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "73242b07dd5e16bb0ec82fbe",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "77be6fcc188609e568934a00",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "7ad4283cf93b4c1460987a51",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8441990eb7ae73592bf791d6",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "8f3858c1c3a03f9c8c241fae",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "9667fbb5615aaa7fb5656351",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "97357e8632f6f0f9bcfd492d",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "abae8cb05adaa229fd3a468b",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "af4f9fb484bc381c5a9d3dcd",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "b7059d88ec8b055c4d6efc43",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "c02a48374d0ad8eefda06a32",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "c15113c06a88381155cee80f",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "c8a67141178b31a8d0bbd05a",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "cef230ba4c7976a6a55b9b48",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "d0a462824a979be388123263",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "d0e4a9462d614c1803e157c8",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "dc5acabcaff742ede7930d09",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "de058504b9c965bb7a604546",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "e50e61d4b8c4df0545d39ebd",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "f8746d31ec2148b9322ea2ad",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_logistic_regression",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "037d54ced1772fa31ac33930",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "03ac7a6deef191c43d2579f6",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "04a89ac56c10fc521ad8bc65",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "05f536be4b608ad3b181dac0",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "08282cc6c31c1268e094bd29",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "0b94461bcb8b85d0fbdc900c",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "0ff0fee3551fefa0c5cb4a6f",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "137edba2ec1a5a80b72bb348",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "1626d57e624e0e7bb82c0cda",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "1c111cb111771afde8ba0f43",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "1fbd75b8bd64665f03ef5fc3",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "203b818105f15f1ae10aa6c7",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "248feac6a7aab7f330aad6ab",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "24c585ad84a3ce075a1af66c",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "2675306f414933bc45823112",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "26b24a86975fb712f979955f",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "28b23f8de5c7a18409454392",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "2eb0523ac1157d1500ba9f41",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "3394fcbcc506e018d281b51e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "3a56f4b473384911eb7b92b5",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "3b7a2812b4155eea9cf63823",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "3c12762249b9255e5389c811",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "3f525eadd5c79feefae90a01",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "407ea0f3082e8a25b056c7df",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "415277757474c6cfb656bfc1",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "44dedf8629bf03f5566f6591",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "4504845b99bf6080537dc13d",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "4517f91c41df338bda594473",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "4bc446069e31000e3add1304",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "4e9f2048a77a874224a9471e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "50ec065b258169e36f73255c",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "51567e8098562ba19a304557",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "5d2f201390838136ba839b0b",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "5e05c85cf8badbf8fa4c3f3e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "5fcd5cb4ef40d4434956e2f8",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "6024b3145150f0585a4a0c3b",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "62698ea0f63424cd12f159cc",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "6379efbf2a050663af8e1359",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "647b5601711278ab89b1ee47",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "663675c0b5db74797890d45e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "667f38916bf298164e968944",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6a5a73ca4512e9ec80372440",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6aac4de001dbce206b16e483",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6cc4742fa7651072cfa0aab4",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "6e741a36c3ec8fd5e86f9ef7",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "759c0e192fb981201682750e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "76c1808ffd05905c1de67e17",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "7a127a23a210c700ec737543",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "7a9732dc694c7beb7d33433a",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "7ad4283cf93b4c1460987a51",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "7efd2567abce6e3fad9f354e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "82f125b36e0046b8470c9443",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8c92a606ce21960b2adc3e59",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8f3858c1c3a03f9c8c241fae",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8fb120e902c2123267750b3e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "9c11780fc8247b6bb1561142",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "9c9b017646306f8357170ea9",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "9d08de03a63758be61b77b5e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "9d189d9573ed9405d8c2bb1c",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "a257e17b4586e2db77cfc378",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "a339741052824560df052552",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "aad309c6f49b33901bd17c98",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "abfc767801a463a877ef33cd",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "ad8b7760ebcbd1cca2dba8ae",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "b073e97c6667e8384b2b6054",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "b3d1f36f231ed26579bd137e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "b4562a6d076f310bf2ac2a0d",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "b8df5e9c42f16094ce925f2b",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "b9aa73e84a2d4379a54a95e1",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "ba62474b84d27a55855358f8",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "bbdbd3b44762c49654928142",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "bd8fc83e478d1ee5b378a717",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "bfb73c1164268d60985ef4bb",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "c0f3af19df665f7fe04526f9",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "c3c96f6e2f324f4f55ea7bc2",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "c46a8293f2791e1d50179582",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "c698b335ff3f5ebc0e104dfc",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "c7401e52eeb1c242cda6e01c",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "caca36a92c8f5bee6c87d529",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "cb2262bad4087ba1c4409e26",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "ce1ac44b2dcb4da3ea802562",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "cfa6d6147424968599483753",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "d2521f67394e0e2a4047089a",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "d37182235af2498809d39bff",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "d42151b831650ff04552af35",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "d5a60a9c290fb5c96d1f462f",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "dc5a2f0309fef0e25e6e8548",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "dc5acabcaff742ede7930d09",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "e0cab4225e3428f4468559ad",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "e17f3e71a30a9e7e1b30c310",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "e3ae77f0fd6d62cc6b72b183",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "e4719c3c123ffb654816cfec",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "e620bbce35f0d96a1b3b9b68",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "e680c6baff0209c993cc09ea",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "ed2ec30a9ac1a62be47bc07a",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "eedad21980b8292e304364e1",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "f025ca3c68fe5775eda65bcd",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "f8746d31ec2148b9322ea2ad",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "fe3953a92a544d072378bb57",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "family_random_forest",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "1c111cb111771afde8ba0f43",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "248feac6a7aab7f330aad6ab",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "24c585ad84a3ce075a1af66c",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "3394fcbcc506e018d281b51e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "44dedf8629bf03f5566f6591",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "6379efbf2a050663af8e1359",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "667f38916bf298164e968944",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6a5a73ca4512e9ec80372440",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "7ad4283cf93b4c1460987a51",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8f3858c1c3a03f9c8c241fae",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "9c9b017646306f8357170ea9",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "ad8b7760ebcbd1cca2dba8ae",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "bd8fc83e478d1ee5b378a717",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "c46a8293f2791e1d50179582",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "d42151b831650ff04552af35",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "dc5acabcaff742ede7930d09",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "ed2ec30a9ac1a62be47bc07a",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "f8746d31ec2148b9322ea2ad",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "fe3953a92a544d072378bb57",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "control_family",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "other_annotated_attack"
+  },
+  {
+    "id": "0742f7df8b65b611682a2647",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "0ad5d2116b247c697a2dbb7c",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "110a03b44c1d111808e18c19",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "260a4f63bb4a47b95045e448",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "shaw",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "312c4c1907fb6ee8d9fdde96",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "3f4de6a9b8550b515392c851",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "406edb5db6ee7486de7a74f0",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "5949a190753a24e784ad5597",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "7c52dc3ce72a2f7bc5adbcf3",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "shaw",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "83811e4c19b396e78a789e94",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "84bab0ba8fc31b48b0af2498",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "974bd82bf67174aab14ef455",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "a55e28186c5cef4085670886",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "ab988fd5d3814e9307ecee26",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "addf961b19dae6a6adff8651",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "aeb5a9c5f5c149a6440648ba",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "b10407698d4b92caac9aa13a",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "b74f70a024be977682d917de",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "c7873bda0300b8461c140f75",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "c8316ddf55053589612dbb03",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "shaw",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "cd5407adf4ad478c2a9eec13",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "d2536b3ad845f6efd15ee96d",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "shaw",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "ea3ccd2778f66cda2ea6700a",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "f0c81b9e54578f55a9bd2426",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "203b818105f15f1ae10aa6c7",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_explicit",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "3f525eadd5c79feefae90a01",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_explicit",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "4504845b99bf6080537dc13d",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_explicit",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "6aac4de001dbce206b16e483",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_explicit",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "759c0e192fb981201682750e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_explicit",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "82f125b36e0046b8470c9443",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_explicit",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "8c92a606ce21960b2adc3e59",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_explicit",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "c7401e52eeb1c242cda6e01c",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_explicit",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "e4719c3c123ffb654816cfec",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "rule_explicit",
+    "scenario": "wardbeck",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "0338707ac498cd5816cf",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "control_description",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1ae9f175aeccbf94ea8a",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "control_description",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "54abec34c911bf3efab7",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "control_description",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "0338707ac498cd5816cf",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "064a311643a0084285d5",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "08a86570188598e9ab56",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "0c776bb7c558cc704ee6",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1ae9f175aeccbf94ea8a",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1af5930c42bf63dc2670",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1b634cd572c2a15e9394",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1bf455c2cf5e55e2ebc9",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1f13ec66c8e354881560",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1f351fbd448825ef7b49",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "20502ba3816af9cf119c",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "267ce2ccd0f63c14059f",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "2701634f607b71e8473a",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "27f55293d9cf79df7cc9",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "2bed272834ca75e2d9b5",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "2c4d0e269b5efba0b2a2",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "30699f19d6c9a08dc5d4",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "3b0a7e5953905f2eab93",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "3e08c125e52174933ef7",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "40de8479692621cb4280",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "446b5a37af5eb30875c5",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "45b1f45a5968f657150c",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "4d5931e2b4f54429dfed",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "4fcb479c990913316bb3",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "54abec34c911bf3efab7",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "54b393d36efb3db3b3d2",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "5a79049ddb8dc88548ba",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "5d622eae687691116993",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "5f3c156cd348433ade95",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "5ff691aedaf14ec98f19",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "62bd903e1aac1ad0f6d1",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "6df958d3652c9d2cf627",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "727423603aa299f96334",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "841197579a3efa42a32c",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "8972be4d6c7dfc9f7aa9",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "8fc53d0145ae590733c1",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "a55dd845a3899bc243eb",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "af999f325929227f8672",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "b0cb365bfebcf0e75b5e",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "b6b73fb23f889d69a33b",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "ba835c69d376528236f7",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "bfff71c3fbcd988f1119",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "c8621f122b038d970eb4",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "d21af6a6882b23b6ac33",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e1bff176f31372c2e94f",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e368b37fee02829db07d",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e5cf23a9b6fe5b33d910",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e8633ab0470f18159802",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e93b973e45b139858deb",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e9d9aab5d9c96218560c",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "ea67c6f971da6749aa55",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "fde26ea453ef8c5de759",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "rule_severity",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "c8316ddf55053589612dbb03",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "LLM",
+    "scenario": "shaw",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "cd5407adf4ad478c2a9eec13",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "LLM",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "f0c81b9e54578f55a9bd2426",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "LLM",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "0742f7df8b65b611682a2647",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "LLM",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "5949a190753a24e784ad5597",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "LLM",
+    "scenario": "wheeler",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "a55e28186c5cef4085670886",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "LLM",
+    "scenario": "wheeler",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "6aac4de001dbce206b16e483",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "759c0e192fb981201682750e",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "aeb5a9c5f5c149a6440648ba",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "ea3ccd2778f66cda2ea6700a",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "ab988fd5d3814e9307ecee26",
+    "cohort": "HOST-R1",
+    "condition": "isolated",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "escalated_sudo_command"
+  },
+  {
+    "id": "0ad5d2116b247c697a2dbb7c",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "LLM",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "3f525eadd5c79feefae90a01",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "LLM",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "4504845b99bf6080537dc13d",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "LLM",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "cd5407adf4ad478c2a9eec13",
+    "cohort": "HOST-R1",
+    "condition": "context",
+    "method": "LLM",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "62bd903e1aac1ad0f6d1",
+    "cohort": "NET-TRACE",
+    "condition": "context",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "0ad5d2116b247c697a2dbb7c",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "24ae6a10f4abd561632c3c8c",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "37af480abfa9ccf7b2de53fb",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "3f525eadd5c79feefae90a01",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "407ea0f3082e8a25b056c7df",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "shaw",
+    "detector": "aminer",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "4504845b99bf6080537dc13d",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wheeler",
+    "detector": "aminer",
+    "attack_type": "dnsteal"
+  },
+  {
+    "id": "5b64dfe6434cd5d4f439c83e",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "6098e55505aa7112a5f899bc",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wheeler",
+    "detector": "wazuh",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "7c52dc3ce72a2f7bc5adbcf3",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "shaw",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "7cfe29c89c46f610048c8f19",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "83811e4c19b396e78a789e94",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "84bab0ba8fc31b48b0af2498",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wheeler",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "8bf554d25f417a4c69c32f0b",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "95f59a37f9802e0652e2563b",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "96320ef91bd52f95798bfc01",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "ae8891384279837553a0c122",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "shaw",
+    "detector": "wazuh",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "aeb5a9c5f5c149a6440648ba",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "b7fd956401f76fe1ef82c793",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "c1f4adf3c9dcb1590fe0cafd",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "c636ed068dd28f8b5bacd412",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "c8316ddf55053589612dbb03",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "shaw",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "cd5407adf4ad478c2a9eec13",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wardbeck",
+    "detector": "wazuh",
+    "attack_type": "attacker_change_user"
+  },
+  {
+    "id": "cd6c72e5fcc4f28f5a6efdad",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "shaw",
+    "detector": "wazuh",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "f7564ee5de3f37b7e07fb459",
+    "cohort": "HOST-R1",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "wazuh",
+    "attack_type": "dirb"
+  },
+  {
+    "id": "1b634cd572c2a15e9394",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "1f13ec66c8e354881560",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wardbeck",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "4fcb479c990913316bb3",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "5ff691aedaf14ec98f19",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "62bd903e1aac1ad0f6d1",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "727423603aa299f96334",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wheeler",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  },
+  {
+    "id": "e1bff176f31372c2e94f",
+    "cohort": "NET-TRACE",
+    "condition": "masked_history",
+    "method": "LLM",
+    "scenario": "wilson",
+    "detector": "suricata",
+    "attack_type": "service_scan"
+  }
+]

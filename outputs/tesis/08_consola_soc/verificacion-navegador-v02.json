@@ -1,0 +1,18 @@
+{
+  "console_url": "http://127.0.0.1:8787/",
+  "observed": [
+    "simulation controls and actual arrivals",
+    "automatic completed arrival opens result",
+    "exact execution link #57",
+    "original LLM decision and literal validation",
+    "analyst form with three decisions and justification"
+  ],
+  "console_errors": 0,
+  "viewport_width": 916,
+  "document_width": 901,
+  "screenshots": [
+    "llegadas-automaticas-v02.png",
+    "revision-analista-v02.png"
+  ],
+  "review_submission_test": "API with isolated database; no live fictional decision"
+}

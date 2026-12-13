@@ -1,0 +1,30 @@
+{
+  "HOST-R1": {
+    "pairs": 400,
+    "same_request_hash": 126,
+    "changed_effective_decision": 138,
+    "transitions": {
+      "requiere_revision -> requiere_revision": 218,
+      "investigar -> requiere_revision": 102,
+      "requiere_revision -> descartar": 16,
+      "requiere_revision -> investigar": 15,
+      "investigar -> investigar": 34,
+      "descartar -> descartar": 10,
+      "investigar -> descartar": 4,
+      "descartar -> requiere_revision": 1
+    }
+  },
+  "NET-TRACE": {
+    "pairs": 324,
+    "same_request_hash": 151,
+    "changed_effective_decision": 8,
+    "transitions": {
+      "requiere_revision -> requiere_revision": 280,
+      "descartar -> descartar": 12,
+      "requiere_revision -> descartar": 4,
+      "investigar -> investigar": 24,
+      "requiere_revision -> investigar": 3,
+      "descartar -> requiere_revision": 1
+    }
+  }
+}

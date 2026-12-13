@@ -1,0 +1,13 @@
+{
+  "log_sha256": "57e921c1965f7894263cb08f060808fb71856bcab38d3238146dd3a47f29772e",
+  "evidence": [
+    "time=2026-10-21T13:28:51.835-05:00 level=INFO source=types.go:32 msg=\"inference compute\" id=0 filter_id=0 library=CUDA compute=8.6 name=CUDA0 description=\"NVIDIA GeForce RTX 3060\" libdirs=ollama,cuda_v12 driver=13.4 pci_id=0000:01:00.0 type=discrete total=\"12.0 GiB\" available=\"11.0 GiB\"",
+    "load_backend: loaded CUDA backend from ${PROJECT_ROOT}\\work\\tools\\ollama-0.40.6\\portable\\lib\\ollama\\cuda_v12\\ggml-cuda.dll",
+    "load_tensors: offloaded 37/37 layers to GPU"
+  ],
+  "libraries_sha256": {
+    "lib/ollama/cuda_v12/ggml-cuda.dll": "6a43d1e03c06961739c3e5c626c6f089945dc0f5fa56f0a076ae475088208ad1",
+    "lib/ollama/ggml-base.dll": "da9913762648d3d97829245096c9388a229e5b8e9a40d49513a56d69803a2a2c"
+  },
+  "historical_executable_sha_available": false
+}

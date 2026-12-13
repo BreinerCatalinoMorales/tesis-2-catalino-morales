@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "checks_passed": 18875,
+  "cases": 2696,
+  "independent_raw_and_csv_joins": true,
+  "R1_modified": false,
+  "models_queried": false,
+  "final_test_performance_queried": false
+}

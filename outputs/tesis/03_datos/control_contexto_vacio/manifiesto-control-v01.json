@@ -1,0 +1,56 @@
+{
+  "role": "Unexecuted paired zero-history input control for frozen context configurations",
+  "condition": "Same focal, schema, prompt, model and inference parameters; only observable prior history and dependent shapes removed",
+  "files_sha256": {
+    "HOST-R1-development-v01.jsonl": "a7259ffddc406d36fa58c0f7eaccdf0492d6e4233bf1a2dddd07c7f733a6a6e3",
+    "HOST-R1-final_test-v01.jsonl": "1e08eff480bfa25279ea2cddcdf81c3aa9f778d4f17fd610502c871569583505",
+    "HOST-R1-validation-v01.jsonl": "bc160d0905eb6820ffa7ff74faa749ca9276546af9d2ab1940af9092fe0724d0",
+    "NET-TRACE-development-v01.jsonl": "8ce2b2264d74d13d97e31c07d92321ba18da24bb7a3b20c3965c89e1cafa1b3e",
+    "NET-TRACE-final_test-v01.jsonl": "55000c170471aebf35b984b08adc5c37c0a0903719988525f56734c9ede289f8",
+    "NET-TRACE-validation-v01.jsonl": "e0fecb566c94adb5135e3af09de9fecdba1f531ce04cd42a3f186e07b3a52895"
+  },
+  "by_file": {
+    "HOST-R1-development-v01.jsonl": {
+      "cases": 400,
+      "with_history_in_context_condition": 293,
+      "identical_empty_history_input": 107
+    },
+    "HOST-R1-final_test-v01.jsonl": {
+      "cases": 800,
+      "with_history_in_context_condition": 538,
+      "identical_empty_history_input": 262
+    },
+    "HOST-R1-validation-v01.jsonl": {
+      "cases": 400,
+      "with_history_in_context_condition": 274,
+      "identical_empty_history_input": 126
+    },
+    "NET-TRACE-development-v01.jsonl": {
+      "cases": 320,
+      "with_history_in_context_condition": 173,
+      "identical_empty_history_input": 147
+    },
+    "NET-TRACE-final_test-v01.jsonl": {
+      "cases": 452,
+      "with_history_in_context_condition": 250,
+      "identical_empty_history_input": 202
+    },
+    "NET-TRACE-validation-v01.jsonl": {
+      "cases": 324,
+      "with_history_in_context_condition": 173,
+      "identical_empty_history_input": 151
+    }
+  },
+  "identical_inputs_can_reuse_response_by_identical_request_hash": 995,
+  "maximum_conservative_budget": 7407,
+  "checks_passed": 9083,
+  "models_queried": false,
+  "final_test_executed": false,
+  "analysis": "Primary context ablation must use identical frozen context configuration in both inputs. Original isolated-vs-context pipelines remain descriptive, not causal context attribution.",
+  "additional_verification": {
+    "independent_focal_only_normalization_cases": 2696,
+    "differences": 0,
+    "source_sha256": "f967be78d420149abffd8b348d2f87b9f0d4b42fb9acdcb7cbd593021393ed1e",
+    "purpose": "Ensure shared domain shapes retain no indirect history when masked"
+  }
+}

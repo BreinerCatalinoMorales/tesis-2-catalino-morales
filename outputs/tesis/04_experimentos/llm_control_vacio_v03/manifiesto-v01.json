@@ -1,0 +1,17 @@
+{
+  "files_sha256": {
+    "ejecucion-v01/backend-ejecucion-verificada.json": "4cff4a1228281a707b4465af185d14f7f4e3a1a8e0048a890f8c498fcb92a9b4",
+    "ejecucion-v01/diagnostico-pareado-v01.json": "51a913c055535a92f3aedb1cb3d76f734d05d0b4b462e8076006d71d2980c046",
+    "ejecucion-v01/progreso.json": "08e4270a70c08925a9e51854200885c802c2eb7516fdffd91d3152ef592e1672",
+    "ejecucion-v01/respuestas-control-v01.jsonl": "960b02d0ff1870b932dbcb46de06deb4a5afdb284d23ccb83d08fc9bd2a383bf",
+    "ejecucion-v01/resumen-control-v01.json": "8888b87622b20b7052ec58faef12d6db078c38eb2140be3d4dad3bc6ddd994b2",
+    "ejecucion-v01/verificacion-completa-v01.json": "79bb55b8a30f70bcb9f3f63c32f390e2027aae19281f6041b89f5b790e07b2ce",
+    "entorno-portable-verificado.json": "783bc089df23aca509a33c45b1f53bddbf59bb7e323d66f9b1b11a51d02d5f07",
+    "informe-control-v01.md": "db751da86b4fd9d6e1947090aa00a97a4180c3fe01cdf4cdc679c26fa8c85ae6",
+    "LEEME.md": "02eb55f4c9b50112fddbd262f3b0685e12e8a9444b1c5e39475c6b46521a79b7",
+    "plan-control-v01.json": "17f3c5d4689ff03218f61821183acf791fdd484c51ee05ee1d8d3f1a7d01980e",
+    "run_control.py": "aef6ef7f2d14f8b7ba723713c7738f6177dce479e40814e5562d0c86d3a004c8",
+    "start-local.ps1": "9a5454cf71916cc52cfc22f78e486ea512b15b881e4e72a3a858c28c7ffd8c84",
+    "verify_control.py": "8bddd35d99f3a1344ff78e92b262bfabc8dee0f9bc506cb5c1b6eb2a0f8708b9"
+  }
+}

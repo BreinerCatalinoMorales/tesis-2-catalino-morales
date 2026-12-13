@@ -1,0 +1,10 @@
+{
+  "verified_utc": "2026-10-21T18:29:16.784982+00:00",
+  "version": "0.40.6",
+  "backend": "CUDA",
+  "library": "cuda_v12",
+  "evidence_line": "time=2026-10-21T13:28:51.835-05:00 level=INFO source=types.go:32 msg=\"inference compute\" id=0 filter_id=0 library=CUDA compute=8.6 name=CUDA0 description=\"NVIDIA GeForce RTX 3060\" libdirs=ollama,cuda_v12 driver=13.4 pci_id=0000:01:00.0 type=discrete total=\"12.0 GiB\" available=\"11.0 GiB\"",
+  "log_sha256": "dad871ff15c33ed77adcb53faaf9a3f13febc315da5a68a55fe644221d9effb1",
+  "cuda_v13_disabled": "Moved unmodified extracted directory outside portable/lib/ollama to work/tools/ollama-0.40.6/cuda_v13-disabled-for-control; package archive remains verified",
+  "historical_binary_limitation": "Historical executable SHA unavailable; official version and observed CUDA/cuda_v12 backend matched."
+}

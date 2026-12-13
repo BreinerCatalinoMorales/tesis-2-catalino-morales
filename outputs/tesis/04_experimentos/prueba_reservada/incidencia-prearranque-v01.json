@@ -1,0 +1,8 @@
+{
+  "utc": "2026-10-21T19:11:22.790421+00:00",
+  "phase": "before_plan_registration_and_final_inference",
+  "issue": "Initial server discovery reported CPU only; registration stopped at backend precondition before any final predictor calls",
+  "resolution": "Stopped only task server, restarted portable runtime; discovered CUDA/cuda_v12 and passed registered gate",
+  "predictions_affected": 0,
+  "no_change_to_models_or_parameters": true
+}

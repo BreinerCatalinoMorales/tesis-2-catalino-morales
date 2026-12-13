@@ -1,0 +1,7 @@
+{
+  "registered_utc": "2026-10-21T19:58:50.127480+00:00",
+  "source_sha256": "bae774cb9c1470e6233b7591a63e186be23a6712ae530eafecf2363b062420ee",
+  "final_metrics_not_yet_computed": true,
+  "no_reselection": true,
+  "scope": "Implement complementary precision/F1 and relevant curves already in methodology. Secondary only, original configurations and thresholds unchanged."
+}

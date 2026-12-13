@@ -1,0 +1,11 @@
+{
+  "files": {
+    "auditar.py": "e9f71b27fb56c5a9a9546658a95f1b7d2d0bf991ef79b573d44cf0e0b48ec7b5",
+    "entorno-observado.json": "4da21a18c242072ac0d34b6e020982fdc1094eaa740b3fb030955187532c0e2c",
+    "informe.md": "4e5a5168f24f94afd3a7579fd5a220e3f3cc9498bf509306b2796d0fb1ac49e6",
+    "repeticiones-controladas.jsonl": "273887e4edc399ecb3d64d2bf7212af2a3caa3e3de61dc5d2f92ce6fba253ddf",
+    "repetir.py": "860e712ddfebba959facac2fe5740968202846694a26a0602a228f31689b3486",
+    "resultados-auditoria.json": "8f8c752dbe2e1c2abfdcfd8185e20b9eea28febb11d62b132b34f5d50adabe9f"
+  },
+  "checks": "6 repetitions, three identical request pairs, observed raw decision variation, reserved source unchanged"
+}

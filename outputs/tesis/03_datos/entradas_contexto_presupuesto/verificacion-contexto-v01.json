@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "checks_passed": 119375,
+  "cases": 2696,
+  "all_source_records_indexed": 2483436,
+  "selection_independently_verified": true,
+  "source_hashes_host_time_and_normalization_reproduced": true,
+  "budgeted_context_count_distribution": {
+    "0": 995,
+    "1": 694,
+    "2": 279,
+    "3": 498,
+    "4": 225,
+    "5": 5
+  },
+  "maximum_conservative_budget": 8189,
+  "focal_alerts_truncated": 0,
+  "models_executed": false,
+  "final_test_executed": false,
+  "limits": [
+    "Recorded dataset time is not verified online arrival",
+    "Exact collecting-host identity does not resolve multihomed aliases",
+    "Budget cap reduces context; missing history is not benignity evidence"
+  ]
+}

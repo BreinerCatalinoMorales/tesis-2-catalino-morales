@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "checks_passed": 3193,
+  "logical_evaluations": 788,
+  "runtime": "0.40.6",
+  "final_test_executed": false,
+  "reuse_does_not_add_independent_observations": true
+}

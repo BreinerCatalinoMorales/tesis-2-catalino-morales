@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "checks_passed": 11283,
+  "entries": 90,
+  "final_test_performance_queried": false,
+  "R1_R2_intersection_labels_equal": true
+}

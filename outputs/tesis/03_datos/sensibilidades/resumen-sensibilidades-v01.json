@@ -1,0 +1,121 @@
+{
+  "registered_policy": "01_planificacion/enmienda-sensibilidades-v01.md",
+  "completed_utc": "2026-10-21T18:16:33.802686+00:00",
+  "cases": 2696,
+  "all_original_records_sequence_checked": 2655821,
+  "descriptions_with_commas_handled": 0,
+  "source_audit": {
+    "fox": {
+      "wazuh_rows": 462523,
+      "aminer_rows": 10581
+    },
+    "santos": {
+      "wazuh_rows": 126513,
+      "aminer_rows": 4266
+    },
+    "harrison": {
+      "wazuh_rows": 583754,
+      "aminer_rows": 10194
+    },
+    "russellmitchell": {
+      "wazuh_rows": 41488,
+      "aminer_rows": 4056
+    },
+    "shaw": {
+      "wazuh_rows": 68539,
+      "aminer_rows": 2243
+    },
+    "wardbeck": {
+      "wazuh_rows": 88204,
+      "aminer_rows": 3053
+    },
+    "wheeler": {
+      "wazuh_rows": 603939,
+      "aminer_rows": 12222
+    },
+    "wilson": {
+      "wazuh_rows": 625303,
+      "aminer_rows": 8943
+    }
+  },
+  "by_cohort_partition": {
+    "HOST-R1|development": {
+      "cases": 400,
+      "R1_positive": 200,
+      "R1_negative": 200,
+      "R2_retained": 395,
+      "R2_quarantined_negatives": 5,
+      "R3_covered": 400,
+      "R3_changed_from_R1": 11,
+      "R1_positive_R3_negative": 6,
+      "R1_negative_R3_positive": 5
+    },
+    "NET-TRACE|development": {
+      "cases": 320,
+      "R1_positive": 120,
+      "R1_negative": 200,
+      "R2_retained": 315,
+      "R2_quarantined_negatives": 5,
+      "R3_covered": 320,
+      "R3_changed_from_R1": 92,
+      "R1_positive_R3_negative": 87,
+      "R1_negative_R3_positive": 5
+    },
+    "NET-TRACE|validation": {
+      "cases": 324,
+      "R1_positive": 124,
+      "R1_negative": 200,
+      "R2_retained": 311,
+      "R2_quarantined_negatives": 13,
+      "R3_covered": 324,
+      "R3_changed_from_R1": 100,
+      "R1_positive_R3_negative": 87,
+      "R1_negative_R3_positive": 13
+    },
+    "HOST-R1|validation": {
+      "cases": 400,
+      "R1_positive": 200,
+      "R1_negative": 200,
+      "R2_retained": 386,
+      "R2_quarantined_negatives": 14,
+      "R3_covered": 400,
+      "R3_changed_from_R1": 23,
+      "R1_positive_R3_negative": 9,
+      "R1_negative_R3_positive": 14
+    },
+    "HOST-R1|final_test": {
+      "cases": 800,
+      "R1_positive": 400,
+      "R1_negative": 400,
+      "R2_retained": 794,
+      "R2_quarantined_negatives": 6,
+      "R3_covered": 800,
+      "R3_changed_from_R1": 19,
+      "R1_positive_R3_negative": 13,
+      "R1_negative_R3_positive": 6
+    },
+    "NET-TRACE|final_test": {
+      "cases": 452,
+      "R1_positive": 52,
+      "R1_negative": 400,
+      "R2_retained": 442,
+      "R2_quarantined_negatives": 10,
+      "R3_covered": 452,
+      "R3_changed_from_R1": 10,
+      "R1_positive_R3_negative": 0,
+      "R1_negative_R3_positive": 10
+    }
+  },
+  "files_sha256": {
+    "referencias-sensibilidad-v01.jsonl": "bf1f40d8782529b455f97768394bfc1a613d3b7efa090dd6709be48eaddb9c25"
+  },
+  "plan_sha256": "d9e60c042d57156cdca8f2808ef9e0aa18cd851450603b90d207d812abfb27f8",
+  "R1_modified": false,
+  "models_queried": false,
+  "final_test_performance_queried": false,
+  "limitations": [
+    "R2-T is temporal-conflict exclusion, not an independent sufficiency review",
+    "R3 is a scenario-level time proxy, not operational truth",
+    "Preparation of final references does not query final model performance"
+  ]
+}

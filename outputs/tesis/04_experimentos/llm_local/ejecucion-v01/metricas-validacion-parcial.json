@@ -1,0 +1,216 @@
+{
+  "HOST-R1": {
+    "cases": 400,
+    "weighted": {
+      "macro_recall": 0.9997965169833634,
+      "macro_correct_discard": 0.06179127891629821,
+      "by_scenario": [
+        {
+          "scenario": "harrison",
+          "cases": 200,
+          "recall": 0.9999901139019721,
+          "recall_support": 100,
+          "correct_discard": 0.03419521267022616,
+          "correct_discard_support": 100
+        },
+        {
+          "scenario": "russellmitchell",
+          "cases": 200,
+          "recall": 0.9996029200647547,
+          "recall_support": 100,
+          "correct_discard": 0.08938734516237025,
+          "correct_discard_support": 100
+        }
+      ],
+      "false_negatives_panel": 6,
+      "discarded_panel": 18
+    },
+    "unweighted": {
+      "macro_recall": 0.97,
+      "macro_correct_discard": 0.06,
+      "by_scenario": [
+        {
+          "scenario": "harrison",
+          "cases": 200,
+          "recall": 0.97,
+          "recall_support": 100,
+          "correct_discard": 0.03,
+          "correct_discard_support": 100
+        },
+        {
+          "scenario": "russellmitchell",
+          "cases": 200,
+          "recall": 0.97,
+          "recall_support": 100,
+          "correct_discard": 0.09,
+          "correct_discard_support": 100
+        }
+      ],
+      "false_negatives_panel": 6,
+      "discarded_panel": 18
+    },
+    "raw_unweighted": {
+      "macro_recall": 0.96,
+      "macro_correct_discard": 0.075,
+      "by_scenario": [
+        {
+          "scenario": "harrison",
+          "cases": 200,
+          "recall": 0.96,
+          "recall_support": 100,
+          "correct_discard": 0.03,
+          "correct_discard_support": 100
+        },
+        {
+          "scenario": "russellmitchell",
+          "cases": 200,
+          "recall": 0.96,
+          "recall_support": 100,
+          "correct_discard": 0.12,
+          "correct_discard_support": 100
+        }
+      ],
+      "false_negatives_panel": 8,
+      "discarded_panel": 23
+    },
+    "raw_weighted": {
+      "macro_recall": 0.9997495231513263,
+      "macro_correct_discard": 0.07668916977669325,
+      "by_scenario": [
+        {
+          "scenario": "harrison",
+          "cases": 200,
+          "recall": 0.9999877600691084,
+          "recall_support": 100,
+          "correct_discard": 0.03419521267022616,
+          "correct_discard_support": 100
+        },
+        {
+          "scenario": "russellmitchell",
+          "cases": 200,
+          "recall": 0.9995112862335442,
+          "recall_support": 100,
+          "correct_discard": 0.11918312688316034,
+          "correct_discard_support": 100
+        }
+      ],
+      "false_negatives_panel": 8,
+      "discarded_panel": 23
+    },
+    "effective_reviews": 213,
+    "raw_reviews": 182,
+    "schema_invalid": 0,
+    "citation_invalid": 66,
+    "technical_errors": 0,
+    "guard_changed_decision": 31,
+    "warm_median_seconds": 1.7681148500123527,
+    "constraints_met": true
+  },
+  "NET-TRACE": {
+    "cases": 324,
+    "weighted": {
+      "macro_recall": 1.0,
+      "macro_correct_discard": 0.02500000000000001,
+      "by_scenario": [
+        {
+          "scenario": "harrison",
+          "cases": 200,
+          "recall": 1.0,
+          "recall_support": 100,
+          "correct_discard": 0.0,
+          "correct_discard_support": 100
+        },
+        {
+          "scenario": "russellmitchell",
+          "cases": 124,
+          "recall": 1.0,
+          "recall_support": 24,
+          "correct_discard": 0.05000000000000002,
+          "correct_discard_support": 100
+        }
+      ],
+      "false_negatives_panel": 0,
+      "discarded_panel": 5
+    },
+    "unweighted": {
+      "macro_recall": 1.0,
+      "macro_correct_discard": 0.025,
+      "by_scenario": [
+        {
+          "scenario": "harrison",
+          "cases": 200,
+          "recall": 1.0,
+          "recall_support": 100,
+          "correct_discard": 0.0,
+          "correct_discard_support": 100
+        },
+        {
+          "scenario": "russellmitchell",
+          "cases": 124,
+          "recall": 1.0,
+          "recall_support": 24,
+          "correct_discard": 0.05,
+          "correct_discard_support": 100
+        }
+      ],
+      "false_negatives_panel": 0,
+      "discarded_panel": 5
+    },
+    "raw_unweighted": {
+      "macro_recall": 1.0,
+      "macro_correct_discard": 0.025,
+      "by_scenario": [
+        {
+          "scenario": "harrison",
+          "cases": 200,
+          "recall": 1.0,
+          "recall_support": 100,
+          "correct_discard": 0.0,
+          "correct_discard_support": 100
+        },
+        {
+          "scenario": "russellmitchell",
+          "cases": 124,
+          "recall": 1.0,
+          "recall_support": 24,
+          "correct_discard": 0.05,
+          "correct_discard_support": 100
+        }
+      ],
+      "false_negatives_panel": 0,
+      "discarded_panel": 5
+    },
+    "raw_weighted": {
+      "macro_recall": 1.0,
+      "macro_correct_discard": 0.02500000000000001,
+      "by_scenario": [
+        {
+          "scenario": "harrison",
+          "cases": 200,
+          "recall": 1.0,
+          "recall_support": 100,
+          "correct_discard": 0.0,
+          "correct_discard_support": 100
+        },
+        {
+          "scenario": "russellmitchell",
+          "cases": 124,
+          "recall": 1.0,
+          "recall_support": 24,
+          "correct_discard": 0.05000000000000002,
+          "correct_discard_support": 100
+        }
+      ],
+      "false_negatives_panel": 0,
+      "discarded_panel": 5
+    },
+    "effective_reviews": 67,
+    "raw_reviews": 9,
+    "schema_invalid": 0,
+    "citation_invalid": 58,
+    "technical_errors": 0,
+    "guard_changed_decision": 58,
+    "warm_median_seconds": 1.6497403999965172,
+    "constraints_met": true
+  }
+}

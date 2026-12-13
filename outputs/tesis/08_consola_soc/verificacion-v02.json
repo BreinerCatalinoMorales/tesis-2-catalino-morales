@@ -1,0 +1,52 @@
+{
+  "checks_passed": 25,
+  "checks": [
+    "unknown job rejected",
+    "short justification rejected",
+    "review benign",
+    "review escalate",
+    "review information",
+    "append-only review history",
+    "boolean count rejected",
+    "replay limit",
+    "minimum interval",
+    "duplicate replay rejected",
+    "stop replay",
+    "stop persisted",
+    "live v02 health",
+    "two arrivals without manual analysis",
+    "both arrivals analyzed through n8n",
+    "persisted engine record verified",
+    "exact n8n execution linked",
+    "human gate retained",
+    "LLM actually available",
+    "simulation uses development only",
+    "persisted engine record verified",
+    "exact n8n execution linked",
+    "human gate retained",
+    "LLM actually available",
+    "simulation uses development only"
+  ],
+  "replay_id": "79f11dd46a05452299a84ffacb1da0e7",
+  "arrivals": [
+    {
+      "alert_id": "HOST-R1:21e040a8a26f1a04455c7026",
+      "arrived": "2026-10-22T21:17:27.010336+00:00",
+      "description": "PAM: Login session closed.",
+      "id": "3fc1925da1c14098a72252e3fe5a446f",
+      "job_id": "9e9fac2f3fb547bcbf5f8201ff564194",
+      "replay_id": "79f11dd46a05452299a84ffacb1da0e7",
+      "status": "completed"
+    },
+    {
+      "alert_id": "HOST-R1:1dccceb9d2ea5e2e7d520ab8",
+      "arrived": "2026-10-22T21:17:21.949147+00:00",
+      "description": "CMS (WordPress or Joomla) login attempt.",
+      "id": "9f26c47a75dc4891ba1956f8d56f9e9e",
+      "job_id": "8e4220625ee141aeac6d0d00d90e6364",
+      "replay_id": "79f11dd46a05452299a84ffacb1da0e7",
+      "status": "completed"
+    }
+  ],
+  "human_review_tests": "Temporary database only; no fictional analyst decisions added to live console."
+}

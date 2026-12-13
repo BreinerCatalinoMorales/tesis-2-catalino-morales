@@ -1,0 +1,119 @@
+{
+  "final_test_support": [
+    {
+      "cohort": "HOST-R1",
+      "criterion": "normalized_hash",
+      "status": "novel",
+      "reference_class": "attack",
+      "cases": 298
+    },
+    {
+      "cohort": "HOST-R1",
+      "criterion": "normalized_hash",
+      "status": "novel",
+      "reference_class": "benign_proxy",
+      "cases": 172
+    },
+    {
+      "cohort": "HOST-R1",
+      "criterion": "normalized_hash",
+      "status": "seen",
+      "reference_class": "attack",
+      "cases": 102
+    },
+    {
+      "cohort": "HOST-R1",
+      "criterion": "normalized_hash",
+      "status": "seen",
+      "reference_class": "benign_proxy",
+      "cases": 228
+    },
+    {
+      "cohort": "HOST-R1",
+      "criterion": "template_hash",
+      "status": "novel",
+      "reference_class": "attack",
+      "cases": 257
+    },
+    {
+      "cohort": "HOST-R1",
+      "criterion": "template_hash",
+      "status": "novel",
+      "reference_class": "benign_proxy",
+      "cases": 83
+    },
+    {
+      "cohort": "HOST-R1",
+      "criterion": "template_hash",
+      "status": "seen",
+      "reference_class": "attack",
+      "cases": 143
+    },
+    {
+      "cohort": "HOST-R1",
+      "criterion": "template_hash",
+      "status": "seen",
+      "reference_class": "benign_proxy",
+      "cases": 317
+    },
+    {
+      "cohort": "NET-TRACE",
+      "criterion": "normalized_hash",
+      "status": "novel",
+      "reference_class": "attack",
+      "cases": 46
+    },
+    {
+      "cohort": "NET-TRACE",
+      "criterion": "normalized_hash",
+      "status": "novel",
+      "reference_class": "benign",
+      "cases": 384
+    },
+    {
+      "cohort": "NET-TRACE",
+      "criterion": "normalized_hash",
+      "status": "seen",
+      "reference_class": "attack",
+      "cases": 6
+    },
+    {
+      "cohort": "NET-TRACE",
+      "criterion": "normalized_hash",
+      "status": "seen",
+      "reference_class": "benign",
+      "cases": 16
+    },
+    {
+      "cohort": "NET-TRACE",
+      "criterion": "template_hash",
+      "status": "novel",
+      "reference_class": "attack",
+      "cases": 19
+    },
+    {
+      "cohort": "NET-TRACE",
+      "criterion": "template_hash",
+      "status": "novel",
+      "reference_class": "benign",
+      "cases": 15
+    },
+    {
+      "cohort": "NET-TRACE",
+      "criterion": "template_hash",
+      "status": "seen",
+      "reference_class": "attack",
+      "cases": 33
+    },
+    {
+      "cohort": "NET-TRACE",
+      "criterion": "template_hash",
+      "status": "seen",
+      "reference_class": "benign",
+      "cases": 385
+    }
+  ],
+  "scope": "Exploratory sensitivity subset; no reselection, no new population weights, not replacement of frozen benchmark",
+  "selection_changed": false,
+  "labels_used_to_define_transform": false
+}

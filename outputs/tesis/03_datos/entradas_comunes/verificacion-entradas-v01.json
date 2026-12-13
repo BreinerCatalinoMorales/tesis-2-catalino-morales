@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "cases": 2696,
+  "checks_passed": 10799,
+  "regressions": [
+    "Identity/date/process/user/ephemeral port substitutions invariant",
+    "IP equality retained across log and structured",
+    "Root privilege and executable arguments retained",
+    "Different IPs distinct; repeat equal",
+    "Service port retained; high port aliased",
+    "HTTP code id retained, audit event id removed",
+    "DNS payload removed and shape retained"
+  ],
+  "residual_supported_patterns": {
+    "ipv4": 0,
+    "timestamp": 0
+  },
+  "source_sha256": "f967be78d420149abffd8b348d2f87b9f0d4b42fb9acdcb7cbd593021393ed1e",
+  "limits": [
+    "Not certified full anonymization of all free text",
+    "Message template similarity does not prove leakage",
+    "No model quality assessed",
+    "Common preceding context not constructed in this isolated-alert stage"
+  ]
+}

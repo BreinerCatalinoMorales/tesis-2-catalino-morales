@@ -1,0 +1,167 @@
+{
+  "http_status": 200,
+  "seconds": 0.139824400015641,
+  "response": {
+    "condition": "isolated",
+    "containment_executed": false,
+    "event_id": "v02-demo-HOST-R1-1",
+    "human_review_required": true,
+    "input_sha256": "365b15031ee5e5d90ded5a59dae21d2e9fe1908dd393cc8dbe348a78554b27ba",
+    "processing_seconds": 7.662814300041646,
+    "provenance_sha256": "b89aafc8262e3062662708f43b07ecd316df449ce501a69868cb7b3993b26f07",
+    "replayed": true,
+    "request_sha256": "004379c8d89b27fb111e36824251904c34d947f41442c92c630626a57f90bbec",
+    "results": {
+      "llm": {
+        "decision": "revision",
+        "record": {
+          "actual_output_tokens": 92,
+          "actual_prompt_tokens": 488,
+          "citations_valid": true,
+          "conservative_context_budget": 3415,
+          "effective_decision": "requiere_revision",
+          "errors": [],
+          "input_sha256": "365b15031ee5e5d90ded5a59dae21d2e9fe1908dd393cc8dbe348a78554b27ba",
+          "parsed": {
+            "decision": "requiere_revision",
+            "evidence": [
+              {
+                "field_id": "F009",
+                "quote": "<TIME> dnsmasq[<PROCESS_ID>]: query[A] <DOMAIN_1> from <IP_PRIVATE_1>"
+              },
+              {
+                "field_id": "F003",
+                "quote": "5"
+              }
+            ],
+            "missing_context": [
+              "network_context",
+              "authorization"
+            ]
+          },
+          "prompt": "context_cautious",
+          "raw_decision": "requiere_revision",
+          "request_sha256": "0379eea04b68f57d9c7c94575e93030c15c4b988f97f6605b7f636fa4088a0c4",
+          "response": {
+            "created_at": "2026-10-22T03:08:57.2686696Z",
+            "done": true,
+            "done_reason": "stop",
+            "eval_count": 92,
+            "eval_duration": 1543349000,
+            "load_duration": 5764781900,
+            "message": {
+              "content": "{\n  \"decision\": \"requiere_revision\",\n  \"evidence\": [\n    {\"field_id\": \"F009\", \"quote\": \"<TIME> dnsmasq[<PROCESS_ID>]: query[A] <DOMAIN_1> from <IP_PRIVATE_1>\"},\n    {\"field_id\": \"F003\", \"quote\": \"5\"}\n  ],\n  \"missing_context\": [\"network_context\", \"authorization\"]\n}",
+              "role": "assistant"
+            },
+            "model": "qwen3:4b-instruct-2507-q4_K_M",
+            "prompt_eval_cached_count": 0,
+            "prompt_eval_count": 488,
+            "prompt_eval_duration": 215796000,
+            "total_duration": 7542390200
+          },
+          "schema_valid": true,
+          "wall_seconds": 7.544699900026899
+        },
+        "status": "ok"
+      },
+      "ml": {
+        "decision": "investigar",
+        "model": "rf_depthNone_leaf1",
+        "score": 0.06,
+        "status": "ok",
+        "threshold": 0.01
+      },
+      "rules": {
+        "decision": "investigar",
+        "reason": "dns_shape",
+        "status": "ok"
+      }
+    },
+    "routing_cohort": "HOST-R1",
+    "orchestration": {
+      "version": "v02",
+      "persisted_record_verified": true,
+      "checks": {
+        "rule_check": {
+          "requested": true,
+          "result": {
+            "decision": "investigar",
+            "reason": "dns_shape",
+            "status": "ok"
+          },
+          "consistent": true
+        },
+        "ml_check": {
+          "requested": true,
+          "result": {
+            "decision": "investigar",
+            "model": "rf_depthNone_leaf1",
+            "score": 0.06,
+            "status": "ok",
+            "threshold": 0.01
+          },
+          "consistent": true
+        },
+        "llm_check": {
+          "requested": true,
+          "result": {
+            "decision": "revision",
+            "record": {
+              "actual_output_tokens": 92,
+              "actual_prompt_tokens": 488,
+              "citations_valid": true,
+              "conservative_context_budget": 3415,
+              "effective_decision": "requiere_revision",
+              "errors": [],
+              "input_sha256": "365b15031ee5e5d90ded5a59dae21d2e9fe1908dd393cc8dbe348a78554b27ba",
+              "parsed": {
+                "decision": "requiere_revision",
+                "evidence": [
+                  {
+                    "field_id": "F009",
+                    "quote": "<TIME> dnsmasq[<PROCESS_ID>]: query[A] <DOMAIN_1> from <IP_PRIVATE_1>"
+                  },
+                  {
+                    "field_id": "F003",
+                    "quote": "5"
+                  }
+                ],
+                "missing_context": [
+                  "network_context",
+                  "authorization"
+                ]
+              },
+              "prompt": "context_cautious",
+              "raw_decision": "requiere_revision",
+              "request_sha256": "0379eea04b68f57d9c7c94575e93030c15c4b988f97f6605b7f636fa4088a0c4",
+              "response": {
+                "created_at": "2026-10-22T03:08:57.2686696Z",
+                "done": true,
+                "done_reason": "stop",
+                "eval_count": 92,
+                "eval_duration": 1543349000,
+                "load_duration": 5764781900,
+                "message": {
+                  "content": "{\n  \"decision\": \"requiere_revision\",\n  \"evidence\": [\n    {\"field_id\": \"F009\", \"quote\": \"<TIME> dnsmasq[<PROCESS_ID>]: query[A] <DOMAIN_1> from <IP_PRIVATE_1>\"},\n    {\"field_id\": \"F003\", \"quote\": \"5\"}\n  ],\n  \"missing_context\": [\"network_context\", \"authorization\"]\n}",
+                  "role": "assistant"
+                },
+                "model": "qwen3:4b-instruct-2507-q4_K_M",
+                "prompt_eval_cached_count": 0,
+                "prompt_eval_count": 488,
+                "prompt_eval_duration": 215796000,
+                "total_duration": 7542390200
+              },
+              "schema_valid": true,
+              "wall_seconds": 7.544699900026899
+            },
+            "status": "ok"
+          },
+          "schema_valid": true,
+          "citations_valid": true,
+          "consistent": true
+        }
+      },
+      "review_reason": "uncertainty_or_unavailable_method"
+    }
+  }
+}

@@ -1,0 +1,1199 @@
+{
+  "version": "0.2",
+  "state": "isolated_ML_and_rule_configuration_frozen_before_final_test",
+  "amendment_sha256": "f35229fe13808844c2241a5ddf71181db22eb75d97e58c9a0952989230ce244d",
+  "selection": {
+    "HOST-R1": {
+      "main": {
+        "cohort": "HOST-R1",
+        "name": "rf_depthNone_leaf1",
+        "kind": "random_forest",
+        "threshold": 0.01,
+        "median_warm_single_alert_ms": 10.843650030437857,
+        "weighted": {
+          "macro_recall": 0.9999494754186671,
+          "macro_correct_discard": 0.7351327024460967,
+          "by_scenario": [
+            {
+              "scenario": "harrison",
+              "cases": 200,
+              "recall": 0.9999905846685447,
+              "recall_support": 100,
+              "correct_discard": 0.759853620493131,
+              "correct_discard_support": 100
+            },
+            {
+              "scenario": "russellmitchell",
+              "cases": 200,
+              "recall": 0.9999083661687895,
+              "recall_support": 100,
+              "correct_discard": 0.7104117843990625,
+              "correct_discard_support": 100
+            }
+          ],
+          "false_negatives_panel": 5,
+          "discarded_panel": 145
+        },
+        "unweighted": {
+          "macro_recall": 0.975,
+          "macro_correct_discard": 0.7,
+          "by_scenario": [
+            {
+              "scenario": "harrison",
+              "cases": 200,
+              "recall": 0.96,
+              "recall_support": 100,
+              "correct_discard": 0.69,
+              "correct_discard_support": 100
+            },
+            {
+              "scenario": "russellmitchell",
+              "cases": 200,
+              "recall": 0.99,
+              "recall_support": 100,
+              "correct_discard": 0.71,
+              "correct_discard_support": 100
+            }
+          ],
+          "false_negatives_panel": 5,
+          "discarded_panel": 145
+        }
+      },
+      "best_by_family": {
+        "logistic_regression": {
+          "cohort": "HOST-R1",
+          "name": "lr_C10",
+          "kind": "logistic_regression",
+          "threshold": 0.01,
+          "median_warm_single_alert_ms": 1.2009000056423247,
+          "weighted": {
+            "macro_recall": 0.9998554877545931,
+            "macro_correct_discard": 0.5361764920370136,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 0.9999858770028175,
+                "recall_support": 100,
+                "correct_discard": 0.6230727698122263,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 200,
+                "recall": 0.9997250985063686,
+                "recall_support": 100,
+                "correct_discard": 0.449280214261801,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 9,
+            "discarded_panel": 111
+          },
+          "unweighted": {
+            "macro_recall": 0.955,
+            "macro_correct_discard": 0.51,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 0.94,
+                "recall_support": 100,
+                "correct_discard": 0.57,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 200,
+                "recall": 0.97,
+                "recall_support": 100,
+                "correct_discard": 0.45,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 9,
+            "discarded_panel": 111
+          }
+        },
+        "random_forest": {
+          "cohort": "HOST-R1",
+          "name": "rf_depthNone_leaf1",
+          "kind": "random_forest",
+          "threshold": 0.01,
+          "median_warm_single_alert_ms": 10.843650030437857,
+          "weighted": {
+            "macro_recall": 0.9999494754186671,
+            "macro_correct_discard": 0.7351327024460967,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 0.9999905846685447,
+                "recall_support": 100,
+                "correct_discard": 0.759853620493131,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 200,
+                "recall": 0.9999083661687895,
+                "recall_support": 100,
+                "correct_discard": 0.7104117843990625,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 5,
+            "discarded_panel": 145
+          },
+          "unweighted": {
+            "macro_recall": 0.975,
+            "macro_correct_discard": 0.7,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 0.96,
+                "recall_support": 100,
+                "correct_discard": 0.69,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 200,
+                "recall": 0.99,
+                "recall_support": 100,
+                "correct_discard": 0.71,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 5,
+            "discarded_panel": 145
+          }
+        }
+      },
+      "controls": {
+        "control_detector": {
+          "cohort": "HOST-R1",
+          "name": "control_detector",
+          "kind": "control_detector",
+          "threshold": 0,
+          "median_warm_single_alert_ms": 0.27150000096298754,
+          "weighted": {
+            "macro_recall": 1.0,
+            "macro_correct_discard": 0.0,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 1.0,
+                "recall_support": 100,
+                "correct_discard": 0.0,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 200,
+                "recall": 1.0,
+                "recall_support": 100,
+                "correct_discard": 0.0,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 0,
+            "discarded_panel": 0
+          },
+          "unweighted": {
+            "macro_recall": 1.0,
+            "macro_correct_discard": 0.0,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 1.0,
+                "recall_support": 100,
+                "correct_discard": 0.0,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 200,
+                "recall": 1.0,
+                "recall_support": 100,
+                "correct_discard": 0.0,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 0,
+            "discarded_panel": 0
+          }
+        },
+        "control_family": {
+          "cohort": "HOST-R1",
+          "name": "control_family",
+          "kind": "control_family",
+          "threshold": 0.025,
+          "median_warm_single_alert_ms": 0.2623500186018646,
+          "weighted": {
+            "macro_recall": 0.9998108477554197,
+            "macro_correct_discard": 0.5136491135633378,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 0.9999882308356813,
+                "recall_support": 100,
+                "correct_discard": 0.6155138280640711,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 200,
+                "recall": 0.9996334646751582,
+                "recall_support": 100,
+                "correct_discard": 0.4117843990626045,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 9,
+            "discarded_panel": 104
+          },
+          "unweighted": {
+            "macro_recall": 0.955,
+            "macro_correct_discard": 0.475,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 0.95,
+                "recall_support": 100,
+                "correct_discard": 0.54,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 200,
+                "recall": 0.96,
+                "recall_support": 100,
+                "correct_discard": 0.41,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 9,
+            "discarded_panel": 104
+          }
+        },
+        "control_description": {
+          "cohort": "HOST-R1",
+          "name": "control_description",
+          "kind": "control_description",
+          "threshold": 0.025,
+          "median_warm_single_alert_ms": 0.24644998484291136,
+          "weighted": {
+            "macro_recall": 1.0,
+            "macro_correct_discard": 0.2590557643322637,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 1.0,
+                "recall_support": 100,
+                "correct_discard": 0.3875457435958966,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 200,
+                "recall": 1.0,
+                "recall_support": 100,
+                "correct_discard": 0.13056578506863073,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 0,
+            "discarded_panel": 47
+          },
+          "unweighted": {
+            "macro_recall": 1.0,
+            "macro_correct_discard": 0.23500000000000001,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 1.0,
+                "recall_support": 100,
+                "correct_discard": 0.34,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 200,
+                "recall": 1.0,
+                "recall_support": 100,
+                "correct_discard": 0.13,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 0,
+            "discarded_panel": 47
+          }
+        }
+      },
+      "validation_type_support": {
+        "dnsteal": {
+          "cases": 13,
+          "investigate": 9
+        },
+        "negative": {
+          "cases": 200,
+          "investigate": 60
+        },
+        "wpscan": {
+          "cases": 55,
+          "investigate": 55
+        },
+        "dirb": {
+          "cases": 57,
+          "investigate": 57
+        },
+        "webshell_cmd": {
+          "cases": 6,
+          "investigate": 6
+        },
+        "crack_passwords": {
+          "cases": 3,
+          "investigate": 3
+        },
+        "attacker_change_user": {
+          "cases": 22,
+          "investigate": 21
+        },
+        "escalated_sudo_command": {
+          "cases": 36,
+          "investigate": 36
+        },
+        "service_scan": {
+          "cases": 8,
+          "investigate": 8
+        }
+      },
+      "validation_errors": [
+        {
+          "id": "3c19ef6cc6c59e034ece21a5",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.03
+        },
+        {
+          "id": "03d2d2c307e32ec01fb110c3",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.01
+        },
+        {
+          "id": "5ca5ea9e5fc25745d88e330d",
+          "scenario": "harrison",
+          "type": "dnsteal",
+          "error": "false_negative",
+          "score": 0.005
+        },
+        {
+          "id": "482e4f626bbb706a6854c3db",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.015
+        },
+        {
+          "id": "874af65a32c19fbda8477edb",
+          "scenario": "harrison",
+          "type": "dnsteal",
+          "error": "false_negative",
+          "score": 0.005
+        },
+        {
+          "id": "14c0885f3d7c543f5f8812e6",
+          "scenario": "harrison",
+          "type": "dnsteal",
+          "error": "false_negative",
+          "score": 0.005
+        },
+        {
+          "id": "efce710d4de876f26e4d5281",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.065
+        },
+        {
+          "id": "f27ef6dc39420857a71ad5d6",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.06
+        },
+        {
+          "id": "b0fe1f08490725e1a1f947ed",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.06
+        },
+        {
+          "id": "4c407d0b6a09f54f1638f1a8",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.06
+        },
+        {
+          "id": "458e82ea5b3af9caa6bc065c",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.06
+        },
+        {
+          "id": "ee2886258f4fc0da50c9ac0b",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.295
+        },
+        {
+          "id": "60339fa688db15d01fc042e7",
+          "scenario": "harrison",
+          "type": "attacker_change_user",
+          "error": "false_negative",
+          "score": 0.005
+        },
+        {
+          "id": "58601aaf2525ef24c30cd441",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.06
+        },
+        {
+          "id": "c7783d6da0061f4ba7663074",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.06
+        },
+        {
+          "id": "9ff5ba7dd887ffdd829aabec",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.01
+        },
+        {
+          "id": "8d420bb6a2c7ca6ee452edab",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.06
+        },
+        {
+          "id": "12800de2034252d682fca92f",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.06
+        },
+        {
+          "id": "3fb46c25d7416c2b0f03b68f",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.04
+        },
+        {
+          "id": "cb28aacb2affe51908daccec",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.02
+        },
+        {
+          "id": "7d91cd134b7d7560005940cf",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.02
+        },
+        {
+          "id": "904a0892ff8091933e7e6fb3",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.02
+        },
+        {
+          "id": "165c592e8f044ffb00342c98",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.02
+        },
+        {
+          "id": "090a83b8f60d1023ea035b50",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.02
+        },
+        {
+          "id": "425b7b84000b1d7f204ea1dd",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.02
+        },
+        {
+          "id": "81de2c767b0bf007ad965014",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.02
+        },
+        {
+          "id": "73e33c95e52e2d390d06b267",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.02
+        },
+        {
+          "id": "0b8947239035448837281106",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.02
+        },
+        {
+          "id": "d7285f7d37dc6f09ef453e61",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.02
+        },
+        {
+          "id": "e92e1f322734ede6b93c4ddf",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.035
+        },
+        {
+          "id": "3b5f6f05ab7aeda39688beb2",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.155
+        },
+        {
+          "id": "7ae3996cd09018ba5378b60a",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.02
+        },
+        {
+          "id": "50c5bcf073ec0d5c4c304d98",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.02
+        },
+        {
+          "id": "f3fc1334ebf36bc15adb1be2",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.02
+        },
+        {
+          "id": "d2ef8fc5ef87480f10996874",
+          "scenario": "harrison",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.02
+        },
+        {
+          "id": "b39c8011eb2e082dfda0141b",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.015
+        },
+        {
+          "id": "7f9df4622383067010922b2c",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.015
+        },
+        {
+          "id": "283b454f8b58cd9f30dda593",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.03
+        },
+        {
+          "id": "cafc313a9f09b4361308d17c",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.02
+        },
+        {
+          "id": "33cc2d9aa7a85c709e4a20fb",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.015
+        },
+        {
+          "id": "559b2cc0739a85a24c5bba72",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.015
+        },
+        {
+          "id": "aed63ccef99405308807adfb",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.015
+        },
+        {
+          "id": "61c7b03c6aced7789c317750",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.01
+        },
+        {
+          "id": "1c4775cfa70cc3fee52c98f4",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.01
+        },
+        {
+          "id": "9844377df353a7f5a09eebab",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.015
+        },
+        {
+          "id": "58afec563a3468564527ee8d",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.01
+        },
+        {
+          "id": "ccbd559e7aaad346bcd4f072",
+          "scenario": "russellmitchell",
+          "type": "dnsteal",
+          "error": "false_negative",
+          "score": 0.005
+        },
+        {
+          "id": "7db8872a1bd818a60f91678b",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.05
+        },
+        {
+          "id": "e624d69f08fb9b5b0ee700dd",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.06
+        },
+        {
+          "id": "c5f307ef592253e4c4c3ebff",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.015
+        },
+        {
+          "id": "05fdfb4690314455e05e4d5a",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.015
+        },
+        {
+          "id": "25d2ecdb7466a8b5ae7f6c89",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.015
+        },
+        {
+          "id": "a2f38fa25f10bdaaf4f5a656",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.01
+        },
+        {
+          "id": "c605f20ae166888ac97f2e53",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.015
+        },
+        {
+          "id": "bdcea4e0978c3f84d3267a00",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.06
+        },
+        {
+          "id": "a3ab5872c096bd82a9450dba",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.01
+        },
+        {
+          "id": "cae9315bb667766d1070071d",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.17
+        },
+        {
+          "id": "fef15d0c379c9223c84ba5aa",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.17
+        },
+        {
+          "id": "8124d8a34bb05a0422b4794f",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.315
+        },
+        {
+          "id": "43ea0b6652eb5eb34099df7c",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.06
+        },
+        {
+          "id": "fcd49239b2c108aee6ebcbde",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.0725
+        },
+        {
+          "id": "e009c2e99f734439ed1862cb",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.045
+        },
+        {
+          "id": "6a928ffb5b9cb787889064da",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.0375
+        },
+        {
+          "id": "bd5dbdc973521f913e9152b4",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.05
+        },
+        {
+          "id": "28ffdcc8cc557c41385b8d1a",
+          "scenario": "russellmitchell",
+          "type": "negative",
+          "error": "false_positive",
+          "score": 0.04
+        }
+      ],
+      "model_sha256": "df8bed7d956c3ab71cb61a16d68bae27eb57895fce339387e0ca77b81fdf6bf4"
+    },
+    "NET-TRACE": {
+      "main": {
+        "cohort": "NET-TRACE",
+        "name": "lr_C10",
+        "kind": "logistic_regression",
+        "threshold": 0.01,
+        "median_warm_single_alert_ms": 1.3153500040061772,
+        "weighted": {
+          "macro_recall": 1.0,
+          "macro_correct_discard": 1.0,
+          "by_scenario": [
+            {
+              "scenario": "harrison",
+              "cases": 200,
+              "recall": 1.0,
+              "recall_support": 100,
+              "correct_discard": 1.0,
+              "correct_discard_support": 100
+            },
+            {
+              "scenario": "russellmitchell",
+              "cases": 124,
+              "recall": 1.0,
+              "recall_support": 24,
+              "correct_discard": 1.0,
+              "correct_discard_support": 100
+            }
+          ],
+          "false_negatives_panel": 0,
+          "discarded_panel": 200
+        },
+        "unweighted": {
+          "macro_recall": 1.0,
+          "macro_correct_discard": 1.0,
+          "by_scenario": [
+            {
+              "scenario": "harrison",
+              "cases": 200,
+              "recall": 1.0,
+              "recall_support": 100,
+              "correct_discard": 1.0,
+              "correct_discard_support": 100
+            },
+            {
+              "scenario": "russellmitchell",
+              "cases": 124,
+              "recall": 1.0,
+              "recall_support": 24,
+              "correct_discard": 1.0,
+              "correct_discard_support": 100
+            }
+          ],
+          "false_negatives_panel": 0,
+          "discarded_panel": 200
+        }
+      },
+      "best_by_family": {
+        "logistic_regression": {
+          "cohort": "NET-TRACE",
+          "name": "lr_C10",
+          "kind": "logistic_regression",
+          "threshold": 0.01,
+          "median_warm_single_alert_ms": 1.3153500040061772,
+          "weighted": {
+            "macro_recall": 1.0,
+            "macro_correct_discard": 1.0,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 1.0,
+                "recall_support": 100,
+                "correct_discard": 1.0,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 124,
+                "recall": 1.0,
+                "recall_support": 24,
+                "correct_discard": 1.0,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 0,
+            "discarded_panel": 200
+          },
+          "unweighted": {
+            "macro_recall": 1.0,
+            "macro_correct_discard": 1.0,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 1.0,
+                "recall_support": 100,
+                "correct_discard": 1.0,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 124,
+                "recall": 1.0,
+                "recall_support": 24,
+                "correct_discard": 1.0,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 0,
+            "discarded_panel": 200
+          }
+        },
+        "random_forest": {
+          "cohort": "NET-TRACE",
+          "name": "rf_depth8_leaf5",
+          "kind": "random_forest",
+          "threshold": 0.5,
+          "median_warm_single_alert_ms": 10.988649999490008,
+          "weighted": {
+            "macro_recall": 1.0,
+            "macro_correct_discard": 1.0,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 1.0,
+                "recall_support": 100,
+                "correct_discard": 1.0,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 124,
+                "recall": 1.0,
+                "recall_support": 24,
+                "correct_discard": 1.0,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 0,
+            "discarded_panel": 200
+          },
+          "unweighted": {
+            "macro_recall": 1.0,
+            "macro_correct_discard": 1.0,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 1.0,
+                "recall_support": 100,
+                "correct_discard": 1.0,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 124,
+                "recall": 1.0,
+                "recall_support": 24,
+                "correct_discard": 1.0,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 0,
+            "discarded_panel": 200
+          }
+        }
+      },
+      "controls": {
+        "control_detector": {
+          "cohort": "NET-TRACE",
+          "name": "control_detector",
+          "kind": "control_detector",
+          "threshold": 0,
+          "median_warm_single_alert_ms": 0.24634998408146203,
+          "weighted": {
+            "macro_recall": 1.0,
+            "macro_correct_discard": 0.0,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 1.0,
+                "recall_support": 100,
+                "correct_discard": 0.0,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 124,
+                "recall": 1.0,
+                "recall_support": 24,
+                "correct_discard": 0.0,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 0,
+            "discarded_panel": 0
+          },
+          "unweighted": {
+            "macro_recall": 1.0,
+            "macro_correct_discard": 0.0,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 1.0,
+                "recall_support": 100,
+                "correct_discard": 0.0,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 124,
+                "recall": 1.0,
+                "recall_support": 24,
+                "correct_discard": 0.0,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 0,
+            "discarded_panel": 0
+          }
+        },
+        "control_family": {
+          "cohort": "NET-TRACE",
+          "name": "control_family",
+          "kind": "control_family",
+          "threshold": 0.05,
+          "median_warm_single_alert_ms": 0.25340000865980983,
+          "weighted": {
+            "macro_recall": 1.0,
+            "macro_correct_discard": 0.9749999999999999,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 1.0,
+                "recall_support": 100,
+                "correct_discard": 1.0,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 124,
+                "recall": 1.0,
+                "recall_support": 24,
+                "correct_discard": 0.9499999999999998,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 0,
+            "discarded_panel": 195
+          },
+          "unweighted": {
+            "macro_recall": 1.0,
+            "macro_correct_discard": 0.975,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 1.0,
+                "recall_support": 100,
+                "correct_discard": 1.0,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 124,
+                "recall": 1.0,
+                "recall_support": 24,
+                "correct_discard": 0.95,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 0,
+            "discarded_panel": 195
+          }
+        },
+        "control_description": {
+          "cohort": "NET-TRACE",
+          "name": "control_description",
+          "kind": "control_description",
+          "threshold": 0.3,
+          "median_warm_single_alert_ms": 0.25129999266937375,
+          "weighted": {
+            "macro_recall": 0.9583121495855047,
+            "macro_correct_discard": 1.0,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 0.9999576325043427,
+                "recall_support": 100,
+                "correct_discard": 1.0,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 124,
+                "recall": 0.9166666666666666,
+                "recall_support": 24,
+                "correct_discard": 1.0,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 3,
+            "discarded_panel": 203
+          },
+          "unweighted": {
+            "macro_recall": 0.9533333333333334,
+            "macro_correct_discard": 1.0,
+            "by_scenario": [
+              {
+                "scenario": "harrison",
+                "cases": 200,
+                "recall": 0.99,
+                "recall_support": 100,
+                "correct_discard": 1.0,
+                "correct_discard_support": 100
+              },
+              {
+                "scenario": "russellmitchell",
+                "cases": 124,
+                "recall": 0.9166666666666666,
+                "recall_support": 24,
+                "correct_discard": 1.0,
+                "correct_discard_support": 100
+              }
+            ],
+            "false_negatives_panel": 3,
+            "discarded_panel": 203
+          }
+        }
+      },
+      "validation_type_support": {
+        "dnsteal": {
+          "cases": 88,
+          "investigate": 88
+        },
+        "negative": {
+          "cases": 200,
+          "investigate": 0
+        },
+        "service_scan": {
+          "cases": 36,
+          "investigate": 36
+        }
+      },
+      "validation_errors": [],
+      "model_sha256": "6c620752a994171b677059dacfab29b18085473f080ab89b6c59b9a1a243e65f"
+    }
+  },
+  "final_test_executed": false,
+  "refit_after_validation": false,
+  "rule_source_sha256": "9c70b6a7c6ec7f802a7325c89416eb8a5bd27c6f5e24952092ede6026bafd1ad",
+  "rules": [
+    "always_investigate",
+    "severity",
+    "explicit"
+  ]
+}

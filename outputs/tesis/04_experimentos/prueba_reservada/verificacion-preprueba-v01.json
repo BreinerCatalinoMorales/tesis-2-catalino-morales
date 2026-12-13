@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "checks_passed": 18100,
+  "partition": "validation_only",
+  "final_test_inference": false,
+  "no_fit": true
+}

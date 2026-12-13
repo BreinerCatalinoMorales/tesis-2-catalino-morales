@@ -1,0 +1,7 @@
+{
+  "utc": "2026-10-21T17:48:59.084337+00:00",
+  "cloud_disabled_log_verified": true,
+  "context_api_port_closed": true,
+  "registered_server_pid": 6268,
+  "note": "Temporary service was already absent when closing this stage; explicit unload was not observed or claimed."
+}

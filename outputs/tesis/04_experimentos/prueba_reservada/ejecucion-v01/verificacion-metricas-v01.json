@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "checks_passed": 45510,
+  "metric_entries": 180,
+  "paired_contrasts": 72,
+  "independent_confusion_and_rates": true
+}

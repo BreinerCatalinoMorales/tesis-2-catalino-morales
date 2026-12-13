@@ -1,0 +1,9 @@
+{
+  "logical_completed": 3756,
+  "logical_expected": 3756,
+  "new_inference_calls": 2724,
+  "condition": "masked_history",
+  "cohort": "NET-TRACE",
+  "last_error": null,
+  "utc": "2026-10-21T20:39:42.065278+00:00"
+}

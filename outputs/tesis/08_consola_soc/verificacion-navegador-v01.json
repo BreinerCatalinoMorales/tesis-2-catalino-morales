@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "manual_ui_submission": true,
+  "ui_completed_job_execution": 43,
+  "filtered_wazuh_result_execution": 44,
+  "history_visible": true,
+  "exact_execution_link_opened_and_verified_in_n8n": 44,
+  "browser_errors_observed": [],
+  "horizontal_overflow": false,
+  "real_browser_screenshot": "consola-soc-v01.png"
+}

@@ -1,0 +1,16 @@
+{
+  "registered_utc": "2026-10-21T18:15:02.382651+00:00",
+  "policy": "01_planificacion/enmienda-sensibilidades-v01.md",
+  "inputs_sha256": {
+    "outputs\\tesis\\01_planificacion\\enmienda-sensibilidades-v01.md": "6af083fe77f0a5d34173c6a7b31136e9fd93ae3dc601007ac44d2777a39b8945",
+    "outputs\\tesis\\03_datos\\viabilidad\\paneles-referencia-v01.jsonl": "f967be78d420149abffd8b348d2f87b9f0d4b42fb9acdcb7cbd593021393ed1e",
+    "outputs\\tesis\\03_datos\\viabilidad\\manifiesto-paneles-v01.json": "7fd74b4c7b10f905675abebf9ba38a947ab0c1f43d9178b6ed63ebbceb61b95e",
+    "work\\ait-audit\\alerts_csv.zip": "2bf1a81527a3fe15d92079a7834c9d77c5305546e15569657d2097d6294825c3",
+    "work\\ait-audit\\ait_ads-verified.zip": "9f0595c4ebe56ac9223763881f55369dd4f249a8108064e4ae108eb3309aeeb9"
+  },
+  "models_queried": false,
+  "final_test_performance_queried": false,
+  "registered_after_R1_development_validation": true,
+  "R2_variant": "R2-T temporal-conflict exclusion, not a sufficiency or expert-review certificate",
+  "R3": "Official CSV time_label; no new intervals"
+}

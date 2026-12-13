@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "training_ids_from_development_only": true,
+  "normalized_final_test_files_read": false,
+  "registered_sources_match": true,
+  "serialization_reload_predictions_identical": 20,
+  "validation_canary_vocabulary_unchanged": 14,
+  "selection_recomputed_from_validation_only": true
+}

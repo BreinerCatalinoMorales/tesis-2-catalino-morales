@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "completed_run_verified": true,
+  "checks_passed": 2918,
+  "development_validation_input_budget_cases": 1444,
+  "regressions": [
+    "Exact excerpt accepted",
+    "Fabricated excerpt remitted to review",
+    "Uncited discard remitted to review",
+    "Review with no citations retained",
+    "Truncated generation never accepted",
+    "Unexpected response fields rejected",
+    "Mistyped evidence rejected",
+    "Unknown field ID rejected",
+    "Reference fields rejected",
+    "Reference fields rejected",
+    "basic context fits conservative budget",
+    "basic no caller tools or commands",
+    "context_cautious context fits conservative budget",
+    "context_cautious no caller tools or commands",
+    "Every development/validation input fits both registered budgets"
+  ],
+  "final_test_executed": false,
+  "limits": [
+    "Literal citation support is not semantic correctness",
+    "No guarantee against all embedded instructions",
+    "Validation does not establish final efficacy"
+  ]
+}

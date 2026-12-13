@@ -1,0 +1,711 @@
+{
+  "id": "tesisTriajeV01",
+  "name": "Tesis — triaje local con registro",
+  "active": false,
+  "nodes": [
+    {
+      "id": "node-1",
+      "name": "01 · Recibir alerta",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -1120,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "tesis-triaje-v01",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "webhookId": "tesis-triaje-v01"
+    },
+    {
+      "id": "node-2",
+      "name": "02 · Validar y normalizar",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -870,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/prepare",
+        "options": {
+          "timeout": 240000,
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": true,
+              "responseFormat": "json"
+            }
+          }
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.body) }}"
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "id": "node-3",
+      "name": "03 · ¿Entrada válida?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        -620,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "condition",
+              "leftValue": "={{ $json.statusCode === 200 && $json.body?.valid === true }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "node-4",
+      "name": "04 · Fijar trazabilidad",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -370,
+        -100
+      ],
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "={{ JSON.stringify({ request: $(\"01 · Recibir alerta\").first().json.body, preparation: $json.body, workflow_version: \"v02\" }) }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "node-5",
+      "name": "05 · Ejecutar enfoques congelados",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -100,
+        -100
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/triage",
+        "options": {
+          "timeout": 240000,
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": true,
+              "responseFormat": "json"
+            }
+          }
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.request) }}"
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "id": "node-6",
+      "name": "06 · ¿Triaje confirmado?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        160,
+        -100
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "condition",
+              "leftValue": "={{ $json.statusCode === 200 && !!$json.body?.results }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "node-7",
+      "name": "07A · Inspeccionar reglas",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        440,
+        -360
+      ],
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "={{ JSON.stringify({ rule_check: { requested: !!$(\"05 · Ejecutar enfoques congelados\").first().json.body.results.rules, result: $(\"05 · Ejecutar enfoques congelados\").first().json.body.results.rules ?? null, consistent: !$(\"05 · Ejecutar enfoques congelados\").first().json.body.results.rules || [\"investigar\",\"descartar\",\"revision\"].includes($(\"05 · Ejecutar enfoques congelados\").first().json.body.results.rules.decision) } }) }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "node-8",
+      "name": "07B · Comprobar umbral ML",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        440,
+        -100
+      ],
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "={{ JSON.stringify({ ml_check: { requested: !!$(\"05 · Ejecutar enfoques congelados\").first().json.body.results.ml, result: $(\"05 · Ejecutar enfoques congelados\").first().json.body.results.ml ?? null, consistent: !$(\"05 · Ejecutar enfoques congelados\").first().json.body.results.ml || (Number.isFinite($(\"05 · Ejecutar enfoques congelados\").first().json.body.results.ml.score) && $(\"05 · Ejecutar enfoques congelados\").first().json.body.results.ml.decision === ($(\"05 · Ejecutar enfoques congelados\").first().json.body.results.ml.score >= $(\"05 · Ejecutar enfoques congelados\").first().json.body.results.ml.threshold ? \"investigar\" : \"descartar\")) } }) }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "node-9",
+      "name": "07C · Inspeccionar guardia LLM",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        440,
+        160
+      ],
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "={{ JSON.stringify({ llm_check: { requested: !!$(\"05 · Ejecutar enfoques congelados\").first().json.body.results.llm, result: $(\"05 · Ejecutar enfoques congelados\").first().json.body.results.llm ?? null, schema_valid: $(\"05 · Ejecutar enfoques congelados\").first().json.body.results.llm?.record?.schema_valid ?? null, citations_valid: $(\"05 · Ejecutar enfoques congelados\").first().json.body.results.llm?.record?.citations_valid ?? null, consistent: !$(\"05 · Ejecutar enfoques congelados\").first().json.body.results.llm || ($(\"05 · Ejecutar enfoques congelados\").first().json.body.results.llm.record ? $(\"05 · Ejecutar enfoques congelados\").first().json.body.results.llm.decision === ($(\"05 · Ejecutar enfoques congelados\").first().json.body.results.llm.record.effective_decision === \"requiere_revision\" ? \"revision\" : $(\"05 · Ejecutar enfoques congelados\").first().json.body.results.llm.record.effective_decision) : $(\"05 · Ejecutar enfoques congelados\").first().json.body.results.llm.decision === \"revision\") } }) }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "node-10",
+      "name": "08 · Reunir controles",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        740,
+        -100
+      ],
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "numberInputs": 3,
+        "options": {}
+      }
+    },
+    {
+      "id": "node-11",
+      "name": "09 · Leer registro persistido",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        990,
+        -100
+      ],
+      "parameters": {
+        "method": "GET",
+        "url": "={{ \"http://127.0.0.1:8765/records/\" + encodeURIComponent($(\"05 · Ejecutar enfoques congelados\").first().json.body.event_id) }}",
+        "options": {
+          "timeout": 240000,
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": true,
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "id": "node-12",
+      "name": "10 · ¿Registro y controles íntegros?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1240,
+        -100
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "condition",
+              "leftValue": "={{ $json.statusCode === 200 && $json.body?.found === true && $json.body.response.request_sha256 === $(\"05 · Ejecutar enfoques congelados\").first().json.body.request_sha256 && $(\"08 · Reunir controles\").first().json.rule_check.consistent && $(\"08 · Reunir controles\").first().json.ml_check.consistent && $(\"08 · Reunir controles\").first().json.llm_check.consistent }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "node-13",
+      "name": "11 · ¿Hay incertidumbre?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1490,
+        -180
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "condition",
+              "leftValue": "={{ Object.values($json.body.response.results).some(r => r.decision === \"revision\" || r.status !== \"ok\") }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "node-14",
+      "name": "12A · Ficha con incertidumbre",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1760,
+        -340
+      ],
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "={{ JSON.stringify({ statusCode: 200, body: { ...$(\"09 · Leer registro persistido\").first().json.body.response, replayed: $(\"05 · Ejecutar enfoques congelados\").first().json.body.replayed, orchestration: { version: \"v02\", persisted_record_verified: true, checks: $(\"08 · Reunir controles\").first().json, review_reason: \"uncertainty_or_unavailable_method\" } } }) }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "node-15",
+      "name": "12B · Ficha para revisión humana",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1760,
+        -40
+      ],
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "={{ JSON.stringify({ statusCode: 200, body: { ...$(\"09 · Leer registro persistido\").first().json.body.response, replayed: $(\"05 · Ejecutar enfoques congelados\").first().json.body.replayed, orchestration: { version: \"v02\", persisted_record_verified: true, checks: $(\"08 · Reunir controles\").first().json, review_reason: \"mandatory_human_gate\" } } }) }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "node-16",
+      "name": "13 · Responder con evidencia",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        2040,
+        -180
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json.body }}",
+        "options": {
+          "responseCode": "={{ $json.statusCode }}"
+        }
+      }
+    },
+    {
+      "id": "node-17",
+      "name": "E1 · Registrar rechazo de entrada",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -350,
+        540
+      ],
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "={{ JSON.stringify({ statusCode: $json.statusCode >= 400 ? $json.statusCode : 503, body: { ...($json.body ?? {error:\"preparation_service_unavailable\"}), triage_confirmed: false, human_review_required: true, stage: \"input_validation\" } }) }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "node-18",
+      "name": "E2 · Registrar fallo o conflicto",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        700,
+        540
+      ],
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "={{ JSON.stringify({ statusCode: $json.statusCode >= 400 ? $json.statusCode : 503, body: { ...($json.body ?? {error:\"triage_service_unavailable\"}), triage_confirmed: false, human_review_required: true, stage: \"triage_or_persistence\" } }) }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "node-19",
+      "name": "E3 · Responder sin confirmar triaje",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        1250,
+        540
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json.body }}",
+        "options": {
+          "responseCode": "={{ $json.statusCode }}"
+        }
+      }
+    },
+    {
+      "id": "node-20",
+      "name": "Guía · entrada",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -1190,
+        -650
+      ],
+      "parameters": {
+        "content": "## 1. Entrada y procedencia\nValidación estricta y normalización observable.\n\nEntradas inválidas pasan a la ruta inferior y no reciben una clasificación confirmada.",
+        "width": 930,
+        "height": 1000,
+        "color": 5
+      }
+    },
+    {
+      "id": "node-21",
+      "name": "Guía · comparación",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -240,
+        -650
+      ],
+      "parameters": {
+        "content": "## 2. Tres enfoques, resultados independientes\nEl servicio ejecuta reglas, ML y LLM congelados.\n\nLas tres ramas inspeccionan esas salidas; no son inferencias paralelas adicionales ni una votación.",
+        "width": 1120,
+        "height": 1000,
+        "color": 4
+      }
+    },
+    {
+      "id": "node-22",
+      "name": "Guía · revisión",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        900,
+        -650
+      ],
+      "parameters": {
+        "content": "## 3. Persistencia y revisión humana\nSe relee el registro y se comprueba su huella.\n\nLas fichas conservan recomendaciones, controles y estado de incertidumbre. Ninguna rama cierra alertas ni ejecuta contención.",
+        "width": 1440,
+        "height": 1000,
+        "color": 3
+      }
+    },
+    {
+      "id": "node-23",
+      "name": "Guía · errores",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -560,
+        440
+      ],
+      "parameters": {
+        "content": "## Ruta de excepciones\nRechazo, conflicto o indisponibilidad → respuesta explícita sin confirmar triaje.\n\nCada ejecución conserva su recorrido en n8n. El estado de ejecución exitoso puede corresponder a un rechazo HTTP gestionado.",
+        "width": 2160,
+        "height": 400,
+        "color": 2
+      }
+    }
+  ],
+  "connections": {
+    "01 · Recibir alerta": {
+      "main": [
+        [
+          {
+            "node": "02 · Validar y normalizar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "02 · Validar y normalizar": {
+      "main": [
+        [
+          {
+            "node": "03 · ¿Entrada válida?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "03 · ¿Entrada válida?": {
+      "main": [
+        [
+          {
+            "node": "04 · Fijar trazabilidad",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "E1 · Registrar rechazo de entrada",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "04 · Fijar trazabilidad": {
+      "main": [
+        [
+          {
+            "node": "05 · Ejecutar enfoques congelados",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "05 · Ejecutar enfoques congelados": {
+      "main": [
+        [
+          {
+            "node": "06 · ¿Triaje confirmado?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "06 · ¿Triaje confirmado?": {
+      "main": [
+        [
+          {
+            "node": "07A · Inspeccionar reglas",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "07B · Comprobar umbral ML",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "07C · Inspeccionar guardia LLM",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "E2 · Registrar fallo o conflicto",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "08 · Reunir controles": {
+      "main": [
+        [
+          {
+            "node": "09 · Leer registro persistido",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "09 · Leer registro persistido": {
+      "main": [
+        [
+          {
+            "node": "10 · ¿Registro y controles íntegros?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "10 · ¿Registro y controles íntegros?": {
+      "main": [
+        [
+          {
+            "node": "11 · ¿Hay incertidumbre?",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "E2 · Registrar fallo o conflicto",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "11 · ¿Hay incertidumbre?": {
+      "main": [
+        [
+          {
+            "node": "12A · Ficha con incertidumbre",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "12B · Ficha para revisión humana",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "12A · Ficha con incertidumbre": {
+      "main": [
+        [
+          {
+            "node": "13 · Responder con evidencia",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "12B · Ficha para revisión humana": {
+      "main": [
+        [
+          {
+            "node": "13 · Responder con evidencia",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "E1 · Registrar rechazo de entrada": {
+      "main": [
+        [
+          {
+            "node": "E3 · Responder sin confirmar triaje",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "E2 · Registrar fallo o conflicto": {
+      "main": [
+        [
+          {
+            "node": "E3 · Responder sin confirmar triaje",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "07A · Inspeccionar reglas": {
+      "main": [
+        [
+          {
+            "node": "08 · Reunir controles",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "07B · Comprobar umbral ML": {
+      "main": [
+        [
+          {
+            "node": "08 · Reunir controles",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "07C · Inspeccionar guardia LLM": {
+      "main": [
+        [
+          {
+            "node": "08 · Reunir controles",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveDataSuccessExecution": "all",
+    "saveDataErrorExecution": "all",
+    "executionTimeout": 300,
+    "timezone": "America/Lima"
+  },
+  "pinData": {},
+  "tags": []
+}

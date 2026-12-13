@@ -1,0 +1,156 @@
+{
+  "version": "0.1",
+  "condition": "retrospective_dataset_time_context_not_verified_online_arrival",
+  "cases": 2696,
+  "window_seconds": 60,
+  "maximum_context": 20,
+  "strictly_earlier": true,
+  "ties_excluded": true,
+  "host_identity": "Exact equality AMiner.ID / Wazuh agent.ip within same scenario; for network this identifies collecting sensor, not flow endpoint",
+  "source_time_policy": "Wazuh @timestamp; AMiner max DetectionTimestamp and all constituent Timestamps. No proof of true SOC receipt time. No cross-clock causal guarantee.",
+  "normalization": "Frozen isolated normalizer applied with shared maps, focal first then chronological context, common final domain shapes; original isolated inputs unchanged",
+  "selection": "20 most recent strictly earlier records, stable timestamp/member/line rank; no reference labels or predictions",
+  "by_cohort_partition": {
+    "HOST-R1|development": {
+      "cases": 400,
+      "with_context": 293,
+      "retained_context_alerts": 725,
+      "capped_cases": 149,
+      "excluded_tie_pairs": 53129,
+      "same_raw_line_hash_duplicates_retained": 0,
+      "budget_trimmed_cases": 271,
+      "budget_removed_alerts": 3475
+    },
+    "NET-TRACE|development": {
+      "cases": 320,
+      "with_context": 173,
+      "retained_context_alerts": 229,
+      "capped_cases": 110,
+      "excluded_tie_pairs": 704,
+      "same_raw_line_hash_duplicates_retained": 3,
+      "budget_trimmed_cases": 292,
+      "budget_removed_alerts": 3609
+    },
+    "HOST-R1|validation": {
+      "cases": 400,
+      "with_context": 274,
+      "retained_context_alerts": 649,
+      "capped_cases": 141,
+      "excluded_tie_pairs": 34858,
+      "same_raw_line_hash_duplicates_retained": 0,
+      "budget_trimmed_cases": 240,
+      "budget_removed_alerts": 3274
+    },
+    "NET-TRACE|validation": {
+      "cases": 324,
+      "with_context": 173,
+      "retained_context_alerts": 227,
+      "capped_cases": 101,
+      "excluded_tie_pairs": 736,
+      "same_raw_line_hash_duplicates_retained": 6,
+      "budget_trimmed_cases": 296,
+      "budget_removed_alerts": 3534
+    },
+    "HOST-R1|final_test": {
+      "cases": 800,
+      "with_context": 538,
+      "retained_context_alerts": 1488,
+      "capped_cases": 321,
+      "excluded_tie_pairs": 97036,
+      "same_raw_line_hash_duplicates_retained": 0,
+      "budget_trimmed_cases": 464,
+      "budget_removed_alerts": 6549
+    },
+    "NET-TRACE|final_test": {
+      "cases": 452,
+      "with_context": 250,
+      "retained_context_alerts": 353,
+      "capped_cases": 241,
+      "excluded_tie_pairs": 1230,
+      "same_raw_line_hash_duplicates_retained": 0,
+      "budget_trimmed_cases": 417,
+      "budget_removed_alerts": 6524
+    }
+  },
+  "source_audit": {
+    "fox_aminer.json": {
+      "records": 10581,
+      "aminer_max_detection_and_constituent_time": 10581
+    },
+    "fox_wazuh.json": {
+      "records": 462523,
+      "wazuh_dataset_timestamp": 462523
+    },
+    "harrison_aminer.json": {
+      "records": 10194,
+      "aminer_max_detection_and_constituent_time": 10194
+    },
+    "harrison_wazuh.json": {
+      "records": 583754,
+      "wazuh_dataset_timestamp": 583754
+    },
+    "russellmitchell_aminer.json": {
+      "records": 4056,
+      "aminer_max_detection_and_constituent_time": 4056
+    },
+    "russellmitchell_wazuh.json": {
+      "records": 41488,
+      "wazuh_dataset_timestamp": 41488
+    },
+    "santos_aminer.json": {
+      "records": 4266,
+      "aminer_max_detection_and_constituent_time": 4266
+    },
+    "santos_wazuh.json": {
+      "records": 126513,
+      "wazuh_dataset_timestamp": 126513
+    },
+    "shaw_aminer.json": {
+      "records": 2243,
+      "aminer_max_detection_and_constituent_time": 2243
+    },
+    "shaw_wazuh.json": {
+      "records": 68539,
+      "wazuh_dataset_timestamp": 68539
+    },
+    "wardbeck_aminer.json": {
+      "records": 3053,
+      "aminer_max_detection_and_constituent_time": 3053
+    },
+    "wardbeck_wazuh.json": {
+      "records": 88204,
+      "wazuh_dataset_timestamp": 88204
+    },
+    "wheeler_aminer.json": {
+      "records": 12222,
+      "aminer_max_detection_and_constituent_time": 12222
+    },
+    "wheeler_wazuh.json": {
+      "records": 603939,
+      "wazuh_dataset_timestamp": 603939
+    },
+    "wilson_aminer.json": {
+      "records": 8943,
+      "aminer_max_detection_and_constituent_time": 8943
+    },
+    "wilson_wazuh.json": {
+      "records": 625303,
+      "wazuh_dataset_timestamp": 625303
+    }
+  },
+  "files_sha256": {
+    "HOST-R1-development-v01.jsonl": "984ae04540b0ad0285d8a61a194aa362c25a17823b534ead37e0133a62fe2a19",
+    "NET-TRACE-development-v01.jsonl": "f82455393c776a0731dce2ae175274cc78852acf40fac591159b23eb8296c866",
+    "HOST-R1-validation-v01.jsonl": "81b509fb010e88a251b9438db91818bedea03bb63675121ff0d4dd5fcea71177",
+    "NET-TRACE-validation-v01.jsonl": "30f851f9280c36f32478a49ff3b9e1cc383db89ffc9f66e4d2ae676962a042e8",
+    "HOST-R1-final_test-v01.jsonl": "a2d82d33a6d349cb971df3fac98ad4de02c52dfeadb5568a9ff5d45ef2336338",
+    "NET-TRACE-final_test-v01.jsonl": "d4276dbca7dd6852a4b734851463d60d6ccb61d29f81c284722da68af6d246d5",
+    "procedencia-contexto-v01.jsonl": "fc5c3b24d1ef3af7e032436aaf2dbd3402eb15d334e2670d85d8908a6d0a7faf"
+  },
+  "source_archive_sha256": "9f0595c4ebe56ac9223763881f55369dd4f249a8108064e4ae108eb3309aeeb9",
+  "elapsed_seconds": 148.44235014915466,
+  "models_trained": false,
+  "final_test_executed": false,
+  "shared_representation_budget": 8192,
+  "budget_policy": "Drop oldest prior records until common field/schema/prompt conservative bytes+512+256 <=8192; renormalize whole retained window; never truncate focal alert"
+}

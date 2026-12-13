@@ -1,0 +1,8 @@
+{
+  "findings": [],
+  "scanned_text_files": 210,
+  "python_syntax": "passed",
+  "runtime_databases_included": false,
+  "contract_checks": 22,
+  "scope": "Comprobación por patrones, sintaxis y contrato; no auditoría formal de seguridad."
+}

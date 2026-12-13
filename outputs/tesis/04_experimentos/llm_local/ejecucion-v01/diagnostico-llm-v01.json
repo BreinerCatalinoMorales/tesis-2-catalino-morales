@@ -1,0 +1,1098 @@
+{
+  "HOST-R1": {
+    "cases": 400,
+    "effective_decisions": {
+      "requiere_revision": 213,
+      "investigar": 169,
+      "descartar": 18
+    },
+    "raw_decisions": {
+      "requiere_revision": 182,
+      "investigar": 195,
+      "descartar": 23
+    },
+    "guard_error_counts": {
+      "unsupported_quote": 69
+    },
+    "by_attack_type": {
+      "dnsteal": {
+        "cases": 13,
+        "investigate_conservative": 12,
+        "reviews": 4
+      },
+      "negative": {
+        "cases": 200,
+        "investigate_conservative": 188,
+        "reviews": 90
+      },
+      "wpscan": {
+        "cases": 55,
+        "investigate_conservative": 55,
+        "reviews": 33
+      },
+      "dirb": {
+        "cases": 57,
+        "investigate_conservative": 57,
+        "reviews": 40
+      },
+      "webshell_cmd": {
+        "cases": 6,
+        "investigate_conservative": 6,
+        "reviews": 0
+      },
+      "crack_passwords": {
+        "cases": 3,
+        "investigate_conservative": 3,
+        "reviews": 3
+      },
+      "attacker_change_user": {
+        "cases": 22,
+        "investigate_conservative": 20,
+        "reviews": 16
+      },
+      "escalated_sudo_command": {
+        "cases": 36,
+        "investigate_conservative": 33,
+        "reviews": 25
+      },
+      "service_scan": {
+        "cases": 8,
+        "investigate_conservative": 8,
+        "reviews": 2
+      }
+    },
+    "false_negatives": [
+      {
+        "id": "93441e0f9bb47485511313ba",
+        "scenario": "harrison",
+        "type": "dnsteal",
+        "raw_decision": "descartar"
+      },
+      {
+        "id": "24b8a3fb56320af0e9c97203",
+        "scenario": "harrison",
+        "type": "attacker_change_user",
+        "raw_decision": "descartar"
+      },
+      {
+        "id": "37b026bfbe9ba915187d77ca",
+        "scenario": "harrison",
+        "type": "escalated_sudo_command",
+        "raw_decision": "descartar"
+      },
+      {
+        "id": "1246f98aae6ce0018ff19df1",
+        "scenario": "russellmitchell",
+        "type": "attacker_change_user",
+        "raw_decision": "descartar"
+      },
+      {
+        "id": "894e6fc9c54566e5b005e68b",
+        "scenario": "russellmitchell",
+        "type": "escalated_sudo_command",
+        "raw_decision": "descartar"
+      },
+      {
+        "id": "035e5303e395042eacbe1bec",
+        "scenario": "russellmitchell",
+        "type": "escalated_sudo_command",
+        "raw_decision": "descartar"
+      }
+    ],
+    "guard_changes": [
+      {
+        "id": "64f028523bfc48f687538eb9",
+        "reference_class": "attack",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F009"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "ee2886258f4fc0da50c9ac0b",
+        "reference_class": "benign_proxy",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F005"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "2145e8dfeb087dd980236c1c",
+        "reference_class": "attack",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F005"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "c873ef280912565994870d00",
+        "reference_class": "benign_proxy",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F014"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "648dfbeb3655c1c12b359247",
+        "reference_class": "benign_proxy",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F014"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "208d4f17622f9d8f9dce3123",
+        "reference_class": "attack",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F011"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "76b14e54147945cafcb9e3dd",
+        "reference_class": "attack",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F011"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "cb28aacb2affe51908daccec",
+        "reference_class": "benign_proxy",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F003"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "7d91cd134b7d7560005940cf",
+        "reference_class": "benign_proxy",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F003"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "165c592e8f044ffb00342c98",
+        "reference_class": "benign_proxy",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F003"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "b45cc74ecdcf7b2a8a50833f",
+        "reference_class": "attack",
+        "raw": "descartar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F010"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "090a83b8f60d1023ea035b50",
+        "reference_class": "benign_proxy",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F003"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "425b7b84000b1d7f204ea1dd",
+        "reference_class": "benign_proxy",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F003"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "81de2c767b0bf007ad965014",
+        "reference_class": "benign_proxy",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F003"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "e92e1f322734ede6b93c4ddf",
+        "reference_class": "benign_proxy",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F003"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "3b5f6f05ab7aeda39688beb2",
+        "reference_class": "benign_proxy",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F011"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "f3fc1334ebf36bc15adb1be2",
+        "reference_class": "benign_proxy",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F003"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "d2ef8fc5ef87480f10996874",
+        "reference_class": "benign_proxy",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F003"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "c605f20ae166888ac97f2e53",
+        "reference_class": "benign_proxy",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F005"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "4c08918bd3aab890e439d40d",
+        "reference_class": "benign_proxy",
+        "raw": "descartar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F005"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "2875fabfe7c15e78033db24a",
+        "reference_class": "benign_proxy",
+        "raw": "descartar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F005"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "5d8f32196ecf70972d45bd7e",
+        "reference_class": "attack",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F009"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "5ae012e2984d164a1e7d315b",
+        "reference_class": "attack",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F009"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "002e914d0484aae722ce3e93",
+        "reference_class": "attack",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F009"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "6951a308b3fa81bde4563364",
+        "reference_class": "attack",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F009"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "d1f6edc039103ae7321e0bcc",
+        "reference_class": "attack",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F009"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "d4aef22005b5bedcbd174c1a",
+        "reference_class": "attack",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F009"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "5f57f66480cc90598458c0f1",
+        "reference_class": "attack",
+        "raw": "descartar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F005"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "9ee2398ed6793312c678a42a",
+        "reference_class": "benign_proxy",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F014"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "70e6d91ddaac29c81340b1e1",
+        "reference_class": "benign_proxy",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F014"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "bd5dbdc973521f913e9152b4",
+        "reference_class": "benign_proxy",
+        "raw": "descartar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F010"
+        ],
+        "technical_error": null
+      }
+    ],
+    "all_same_validation_ids_as_common_input": true,
+    "warm_p50_seconds": 1.7681148500123527,
+    "latency_note": "Validation requests after development loaded the model; cache effects and other processes are not isolated.",
+    "prompt_tokens_max": 792,
+    "output_tokens_max": 178
+  },
+  "NET-TRACE": {
+    "cases": 324,
+    "effective_decisions": {
+      "investigar": 252,
+      "requiere_revision": 67,
+      "descartar": 5
+    },
+    "raw_decisions": {
+      "investigar": 310,
+      "requiere_revision": 9,
+      "descartar": 5
+    },
+    "guard_error_counts": {
+      "unsupported_quote": 115
+    },
+    "by_attack_type": {
+      "dnsteal": {
+        "cases": 88,
+        "investigate_conservative": 88,
+        "reviews": 1
+      },
+      "negative": {
+        "cases": 200,
+        "investigate_conservative": 195,
+        "reviews": 57
+      },
+      "service_scan": {
+        "cases": 36,
+        "investigate_conservative": 36,
+        "reviews": 9
+      }
+    },
+    "false_negatives": [],
+    "guard_changes": [
+      {
+        "id": "4c290638fe1663fe9b12",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "16bf1f006c0bd47ecade",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "04a50feafe5501a94236",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "2b1cd5c3efda74172f2a",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "3bcd577d04e6c3a21850",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "19b8ee2c5918594c3ec1",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "6094bf452eacbb9987a8",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "35a1f3e997845f09a322",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "00a80819cdbf20d68e12",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "0bb634eb12f1c403a876",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "0cccb1de8f2aa614537f",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "0366fe18fe5d21799d04",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "1e8b75f00c4e550a2fa8",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "41fd01587ab90cfb7a11",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "2b65d64955481e50ca62",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "0059612e21f9276c577f",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "169d269450fdc6d355b6",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "54ab53394281555ffcb0",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "4f781ddbdfdb90a7f2ed",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "0ce6afdb6190d3f27722",
+        "reference_class": "attack",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F025"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "1822e32e04e6ff5fe4d3",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "2085d5a6e9127c3ed652",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "3c7150bbf9038929e1c5",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "1406247df689f62ba690",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "5e2c569b78a8886d3ee3",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "5ef3ea99c769462f1ac2",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "3d3dbcccd0b8f2765dfd",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "79531af81db90f51f26d",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "0e0bdfca7aa2e35540d6",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "680df854b0ab042e4238",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "16f1f510c78b2bdeecbe",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "40ff6d50051c1c1fb4ea",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "1dd139bb3c3e0e47fee3",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "143c9a45ad80f185b540",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "020745672b28d327f84c",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "22bec26b831ff91a0c9a",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "2a17d85b3e6776533344",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "24458c915c174c4dfc01",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "1ad12832f1ddf5531fe0",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "bd274cd53e90ed49d62e",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "0f1340e0bc46796d5634",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "75296263ebbfa4b956d7",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "5332240974924fae155c",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "1a7c40ccde7fea84a025",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "34d8988f2530fa0780ce",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "2bb0d6f80dad2f9c207c",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "1a4fb6da6cc86470b0c5",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "0101dab58858d3ac2e1d",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "105543e15c68fbc3a045",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "5022a9f2d0225a5bcf04",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "12ed3aff45cbae1c3f62",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "308dc23322d1f2152297",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "022168669f633a176e9e",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "08edf280cde539be3659",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "198f5fcb017d38316d0a",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "777d0ac33c934201191b",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "9b806fadd6e858cd0244",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      },
+      {
+        "id": "141a5aa62569fe5002d4",
+        "reference_class": "benign",
+        "raw": "investigar",
+        "effective": "requiere_revision",
+        "errors": [
+          "unsupported_quote:F018",
+          "unsupported_quote:F031"
+        ],
+        "technical_error": null
+      }
+    ],
+    "all_same_validation_ids_as_common_input": true,
+    "warm_p50_seconds": 1.6497403999965172,
+    "latency_note": "Validation requests after development loaded the model; cache effects and other processes are not isolated.",
+    "prompt_tokens_max": 1377,
+    "output_tokens_max": 108
+  }
+}

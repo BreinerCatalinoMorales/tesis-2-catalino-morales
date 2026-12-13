@@ -1,0 +1,32 @@
+{
+  "runtime": "0.40.6",
+  "backend": "CUDA/cuda_v12",
+  "stderr_sha256": "2465430ec7ff9e72bc7efec419b8d11646a0aee29aa446e014d978b3523beb92",
+  "model_loaded": {
+    "models": [
+      {
+        "name": "qwen3:4b-instruct-2507-q4_K_M",
+        "model": "qwen3:4b-instruct-2507-q4_K_M",
+        "size": 3877571133,
+        "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-10-21T15:49:42.0642508-05:00",
+        "size_vram": 3877571133,
+        "context_length": 8192,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "executable_sha256": "71d2002d3ae572d5fa8c1d368ce9d1b9a39c7187cf169e8b330c55410bf6c58e",
+  "host": "127.0.0.1:11435",
+  "cloud_inference": false
+}

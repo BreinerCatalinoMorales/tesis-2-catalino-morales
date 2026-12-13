@@ -1,0 +1,16 @@
+{
+  "phase": "validation",
+  "cohort": "NET-TRACE",
+  "prompt": "context_cautious",
+  "batch_completed": 324,
+  "batch_total": 324,
+  "new_calls_this_process": 860,
+  "elapsed_seconds": 1644.7789680000278,
+  "batch_decisions": {
+    "investigar": 252,
+    "requiere_revision": 67,
+    "descartar": 5
+  },
+  "last_error": null,
+  "updated_utc": "2026-10-21T04:47:00.866193+00:00"
+}

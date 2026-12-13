@@ -1,0 +1,12 @@
+{
+  "files_sha256": {
+    "evaluacion-validacion-v01.json": "641bba05f9b8d4706a96872637480a73fea6b237e47210cba61d4799daaac8f1",
+    "informe-sensibilidades-v01.md": "aa3a7fe1b9e91865623e8ff606c5f85a3fcc2746e9232a6fafef6d810e76fd65",
+    "LEEME.md": "101652506d5c898b7ce4577c03e6c73225da47683fc5336346fe17e56d0331c5",
+    "plan-sensibilidades-v01.json": "d9e60c042d57156cdca8f2808ef9e0aa18cd851450603b90d207d812abfb27f8",
+    "referencias-sensibilidad-v01.jsonl": "bf1f40d8782529b455f97768394bfc1a613d3b7efa090dd6709be48eaddb9c25",
+    "resumen-sensibilidades-v01.json": "51fe6ca79bbbfa6b1a2ca16ce8ab391433c03da5541be5b83eebd4e5a95da95c",
+    "verificacion-evaluacion-validacion-v01.json": "a4a840c9fa3e2cec082245df1d967fc128f96568cffaf26b4f99f9da024a53ff",
+    "verificacion-sensibilidades-v01.json": "aabd30cb762d6564c16c03e6b830000210faf38e943787369d76121abd375b7b"
+  }
+}

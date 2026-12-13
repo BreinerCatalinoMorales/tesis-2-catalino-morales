@@ -1,0 +1,46 @@
+{
+  "HOST-R1": {
+    "previously_missed_now_recovered": [
+      {
+        "id": "60339fa688db15d01fc042e7",
+        "type": "attacker_change_user"
+      }
+    ],
+    "newly_missed": [
+      {
+        "id": "4651b82c71ed7aaff6002de4",
+        "type": "dnsteal"
+      },
+      {
+        "id": "5f57f66480cc90598458c0f1",
+        "type": "dnsteal"
+      },
+      {
+        "id": "7244f2c2a2a5a68fb55d0faa",
+        "type": "dnsteal"
+      },
+      {
+        "id": "81d29e8e81e5e227d1740c7d",
+        "type": "dnsteal"
+      },
+      {
+        "id": "d75b1f34f29955c09cf7c41b",
+        "type": "dnsteal"
+      },
+      {
+        "id": "fc5a0a74167b1e1622d2593f",
+        "type": "dnsteal"
+      }
+    ],
+    "missed_in_both": 4,
+    "context_miss_types": {
+      "dnsteal": 10
+    }
+  },
+  "NET-TRACE": {
+    "previously_missed_now_recovered": [],
+    "newly_missed": [],
+    "missed_in_both": 0,
+    "context_miss_types": {}
+  }
+}

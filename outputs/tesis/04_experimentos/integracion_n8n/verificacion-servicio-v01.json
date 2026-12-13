@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "checks": 22,
+  "checks_passed": [
+    "demo-HOST-R1-1 contract",
+    "demo-HOST-R1-1 disabled llm",
+    "demo-HOST-R1-2 contract",
+    "demo-HOST-R1-2 disabled llm",
+    "demo-NET-TRACE-1 contract",
+    "demo-NET-TRACE-1 disabled llm",
+    "demo-wazuh-adapter contract",
+    "demo-wazuh-adapter disabled llm",
+    "exact retry",
+    "restart persistence",
+    "same ID different content",
+    "concurrent duplicate serialized",
+    "parallel same input",
+    "invalid rejected 0",
+    "invalid rejected 1",
+    "invalid rejected 2",
+    "invalid rejected 3",
+    "invalid rejected 4",
+    "invalid rejected 5",
+    "invalid rejected 6",
+    "invalid rejected 7",
+    "one stored record per accepted ID"
+  ],
+  "llm_calls": 0,
+  "scope": "local service contract; n8n execution verified separately"
+}

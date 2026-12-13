@@ -1,0 +1,150 @@
+[
+  {
+    "event_id": "demo-HOST-R1-1",
+    "format": "normalized-v1",
+    "alert": {
+      "description": "AMiner: New ip address in DNS logs.",
+      "detector": "aminer",
+      "domain_shapes": {
+        "<DOMAIN_1>": {
+          "entropy_floor": 5,
+          "labels": 9,
+          "length_upper_bucket": "256",
+          "max_label_upper_bucket": "64"
+        }
+      },
+      "groups": [],
+      "level": null,
+      "log": "<TIME> dnsmasq[<PROCESS_ID>]: query[A] <DOMAIN_1> from <IP_PRIVATE_1>",
+      "log_truncated": false,
+      "structured": {
+        "analysis_component_type": "NewMatchPathValueDetector",
+        "message": "New value(s) detected"
+      }
+    },
+    "methods": [
+      "rules",
+      "ml",
+      "llm"
+    ]
+  },
+  {
+    "event_id": "demo-HOST-R1-2",
+    "format": "normalized-v1",
+    "alert": {
+      "description": "Auditd: SELinux permission check.",
+      "detector": "wazuh",
+      "groups": [
+        "audit",
+        "audit_selinux"
+      ],
+      "level": 3,
+      "log": "type=AVC msg=audit(<TIME>:<EVENT_ID>): apparmor=\"STATUS\" operation=\"profile_replace\" info=\"same as current profile, skipping\" profile=\"unconfined\" name=\"/sbin/dhclient\" pid=<PROCESS_ID> comm=\"apparmor_parser\" type=SYSCALL msg=audit(<TIME>:<EVENT_ID>): arch=c000003e syscall=1 success=yes exit=44953 a0=6 a1=<POINTER> a2=af99 a3=0 items=0 ppid=<PROCESS_ID> pid=<PROCESS_ID> auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=<PROCESS_ID> comm=\"apparmor_parser\" exe=\"/sbin/apparmor_parser\" key=(null) type=PROCTITLE msg=audit(<TIME>:<EVENT_ID>): proctitle=apparmor_parser -r -T -W /etc/apparmor.d/sbin.dhclient",
+      "log_truncated": false,
+      "structured": {
+        "audit": {
+          "auid": "4294967295",
+          "command": "apparmor_parser",
+          "euid": "0",
+          "exe": "/sbin/apparmor_parser",
+          "gid": "0",
+          "type": "AVC",
+          "uid": "0"
+        }
+      }
+    },
+    "methods": [
+      "rules",
+      "ml",
+      "llm"
+    ]
+  },
+  {
+    "event_id": "demo-NET-TRACE-1",
+    "format": "normalized-v1",
+    "alert": {
+      "description": "Suricata: Alert - SURICATA TLS invalid record/traffic",
+      "detector": "suricata",
+      "domain_shapes": {
+        "<DOMAIN_1>": {
+          "entropy_floor": 3,
+          "labels": 4,
+          "length_upper_bucket": "32",
+          "max_label_upper_bucket": "8"
+        }
+      },
+      "flow_age_seconds": 0.064,
+      "groups": [
+        "ids",
+        "suricata"
+      ],
+      "level": 3,
+      "log": "",
+      "log_truncated": false,
+      "structured": {
+        "alert": {
+          "action": "allowed",
+          "category": "Generic Protocol Command Decode",
+          "gid": "<UID_1>",
+          "severity": "3",
+          "signature": "SURICATA TLS invalid record/traffic"
+        },
+        "app_proto": "tls",
+        "dest_ip": "<IP_PRIVATE_1>",
+        "dest_port": "<PORT_OTHER_1>",
+        "event_type": "alert",
+        "flow": {
+          "bytes_toclient": "221",
+          "bytes_toserver": "1771",
+          "pkts_toclient": "3",
+          "pkts_toserver": "8"
+        },
+        "metadata": {
+          "flowints": {
+            "tls": {
+              "anomaly": {
+                "count": "2"
+              }
+            }
+          }
+        },
+        "proto": "TCP",
+        "src_ip": "<IP_PUBLIC_1>",
+        "src_port": 443,
+        "tls": {
+          "ja3": {
+            "string": "771,4865-4867-4866-49195-49199-52393-52392-49196-49200-49162-49161-49171-49172-156-157-47-53-10,0-23-65281-10-11-16-5-51-43-13-28-21,29-23-24-25-256-257,0"
+          },
+          "sni": "<DOMAIN_1>",
+          "version": "UNDETERMINED"
+        }
+      }
+    },
+    "methods": [
+      "rules",
+      "ml",
+      "llm"
+    ]
+  },
+  {
+    "event_id": "demo-wazuh-adapter",
+    "format": "wazuh-json-v1",
+    "alert": {
+      "rule": {
+        "description": "PAM: Login session opened.",
+        "level": 3,
+        "groups": [
+          "pam",
+          "syslog"
+        ]
+      },
+      "full_log": "Oct 21 12:01:00 lab sshd[1234]: pam_unix(sshd:session): session opened for user student(uid=1000) by (uid=0)",
+      "data": {}
+    },
+    "methods": [
+      "rules",
+      "ml",
+      "llm"
+    ]
+  }
+]

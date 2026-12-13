@@ -1,0 +1,33 @@
+{
+  "version": "2.44.5",
+  "dist": {
+    "shasum": "4f7a5d9f4e30ca7a7f14884e947bdb8bb9965fb2",
+    "tarball": "https://registry.npmjs.org/n8n/-/n8n-2.44.5.tgz",
+    "fileCount": 6524,
+    "integrity": "sha512-Rse1fjEC67obii8adys9mQDodzdvgWjoZvSCXjeMnXfaqYQlsvx0FpJwceY2Tp1OO/GL7T0RJ9ua7uUDOJ4AyQ==",
+    "signatures": [
+      {
+        "sig": "MEQCIBrEjfwEBeWc/NC/JspLqs+CrGYVgZszbhXJbijqfu75AiA6ZEZnKeTS/HsZ5bbjtUFJNaIJE/f2luAoE7II5MEUhA==",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      },
+      {
+        "sig": "MEYCIQCl+NfxFpazzQQ4ZGM9Oa1OaFsZPjtp0WoXK9qgdKhmsgIhAOPkYujiTa6zoKGrBuFpcLIghSdMSQZsLTF617Qnu+4W",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      }
+    ],
+    "attestations": {
+      "url": "https://registry.npmjs.org/-/npm/v1/attestations/n8n@2.44.5",
+      "provenance": {
+        "predicateType": "https://slsa.dev/provenance/v1"
+      }
+    },
+    "unpackedSize": 29370933
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "repository": {
+    "url": "git+https://github.com/n8n-io/n8n.git",
+    "type": "git"
+  }
+}

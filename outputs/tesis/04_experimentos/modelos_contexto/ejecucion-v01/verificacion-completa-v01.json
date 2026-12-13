@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "checks_passed": 761,
+  "models_reloaded": 20,
+  "threshold_entries_reproduced": 340,
+  "final_test_executed": false,
+  "no_validation_refit": true
+}

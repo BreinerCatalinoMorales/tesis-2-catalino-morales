@@ -1,0 +1,162 @@
+{
+  "HOST-R1": {
+    "by_history_availability": {
+      "with_history": {
+        "cases": 274,
+        "positive_support": 189,
+        "negative_support": 85,
+        "false_negatives": 1,
+        "correct_negative_discards": 1,
+        "reviews": 139,
+        "changed_from_isolated": 127
+      },
+      "without_history": {
+        "cases": 126,
+        "positive_support": 11,
+        "negative_support": 115,
+        "false_negatives": 1,
+        "correct_negative_discards": 8,
+        "reviews": 110,
+        "changed_from_isolated": 44
+      }
+    },
+    "cases": 400,
+    "false_negatives": [
+      {
+        "id": "adab9845268bd2e57ca26e6a",
+        "scenario": "harrison",
+        "type": "escalated_sudo_command",
+        "context_count": 4
+      },
+      {
+        "id": "fc5a0a74167b1e1622d2593f",
+        "scenario": "russellmitchell",
+        "type": "dnsteal",
+        "context_count": 0
+      }
+    ],
+    "by_type": {
+      "wpscan": {
+        "cases": 55,
+        "investigate_conservative": 55,
+        "reviews": 16
+      },
+      "dirb": {
+        "cases": 57,
+        "investigate_conservative": 57,
+        "reviews": 18
+      },
+      "negative": {
+        "cases": 200,
+        "investigate_conservative": 191,
+        "reviews": 160
+      },
+      "escalated_sudo_command": {
+        "cases": 36,
+        "investigate_conservative": 35,
+        "reviews": 16
+      },
+      "attacker_change_user": {
+        "cases": 22,
+        "investigate_conservative": 22,
+        "reviews": 18
+      },
+      "dnsteal": {
+        "cases": 13,
+        "investigate_conservative": 12,
+        "reviews": 9
+      },
+      "webshell_cmd": {
+        "cases": 6,
+        "investigate_conservative": 6,
+        "reviews": 4
+      },
+      "service_scan": {
+        "cases": 8,
+        "investigate_conservative": 8,
+        "reviews": 5
+      },
+      "crack_passwords": {
+        "cases": 3,
+        "investigate_conservative": 3,
+        "reviews": 3
+      }
+    },
+    "guard_errors": {
+      "unsupported_quote": 87
+    },
+    "output_limit_generations": 4,
+    "parse_failures": 4,
+    "transport_or_other_errors": 0,
+    "effective_decisions": {
+      "requiere_revision": 249,
+      "investigar": 140,
+      "descartar": 11
+    },
+    "warm_median_seconds": 1.998465499986196,
+    "prompt_tokens_max": 1893,
+    "output_tokens_max": 209
+  },
+  "NET-TRACE": {
+    "by_history_availability": {
+      "with_history": {
+        "cases": 173,
+        "positive_support": 70,
+        "negative_support": 103,
+        "false_negatives": 0,
+        "correct_negative_discards": 3,
+        "reviews": 159,
+        "changed_from_isolated": 118
+      },
+      "without_history": {
+        "cases": 151,
+        "positive_support": 54,
+        "negative_support": 97,
+        "false_negatives": 1,
+        "correct_negative_discards": 9,
+        "reviews": 128,
+        "changed_from_isolated": 112
+      }
+    },
+    "cases": 324,
+    "false_negatives": [
+      {
+        "id": "765f74d15e135cb4d105",
+        "scenario": "russellmitchell",
+        "type": "service_scan",
+        "context_count": 0
+      }
+    ],
+    "by_type": {
+      "negative": {
+        "cases": 200,
+        "investigate_conservative": 188,
+        "reviews": 188
+      },
+      "dnsteal": {
+        "cases": 88,
+        "investigate_conservative": 88,
+        "reviews": 88
+      },
+      "service_scan": {
+        "cases": 36,
+        "investigate_conservative": 35,
+        "reviews": 11
+      }
+    },
+    "guard_errors": {
+      "unsupported_quote": 5
+    },
+    "output_limit_generations": 0,
+    "parse_failures": 0,
+    "transport_or_other_errors": 0,
+    "effective_decisions": {
+      "requiere_revision": 287,
+      "descartar": 13,
+      "investigar": 24
+    },
+    "warm_median_seconds": 1.6264057499938644,
+    "prompt_tokens_max": 1989,
+    "output_tokens_max": 227
+  }
+}

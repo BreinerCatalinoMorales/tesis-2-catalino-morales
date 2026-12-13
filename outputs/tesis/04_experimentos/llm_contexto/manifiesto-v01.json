@@ -1,0 +1,23 @@
+{
+  "files_sha256": {
+    "comparacion-descriptiva-validacion-v01.json": "05b45a7366b9df16aef8a167f6d830bc7200e05af31ff0765d519e4a3c59033e",
+    "context_llm_core.py": "707007fa6e15d715b29cc45bd13f7ae6fa461a7506dff3cc4dbeb87ac6a5296a",
+    "ejecucion-v01/cierre-servicio-v01.json": "02c029a9029af1a442d6dc7c0c56241be6008a0f3fd8cc126a09fa8459bd3779",
+    "ejecucion-v01/configuracion-fijada-v01.json": "daf4b844cf81674103f230e46128d36ba63d94f1c0cf402125f76e81f6967a4c",
+    "ejecucion-v01/diagnostico-llm-v01.json": "45b7f9036ef76057ec609d9bbeb3a637d0e0c2c1802450ba59f0b1ad9a18c2f7",
+    "ejecucion-v01/metricas-validacion-parcial.json": "5958615bafd2788245e3c1ca018712c26d38c8d3b2cf2ec1720c67bba76ecb3f",
+    "ejecucion-v01/model-loaded-after-development.json": "a8d7b7dc2662612eb10261dd334d78c6a5cd3da78c6a0b4505941658b1e4ec50",
+    "ejecucion-v01/progreso.json": "5794f62a907195d16ca660771dd4d4685f4e73e9dc06afe81c7634446b957daf",
+    "ejecucion-v01/respuestas-desarrollo.jsonl": "4a73936c60544a4366b6ac22ae59fc5afa65dd8f38d187135fdf1e2dd825579a",
+    "ejecucion-v01/respuestas-repeticion.jsonl": "0df93363bf7679729dfeed1f9fd6dfa78482c4f9c6149108cace7f0e7096eddb",
+    "ejecucion-v01/respuestas-validacion.jsonl": "8128959ecca61e24d98c8a34ad19bc829e90a8329c61fbf7907139f01842a56c",
+    "ejecucion-v01/resumen-llm-v01.json": "56dd4b671156f34854e72bce83df30b6a20ff30b3b91f7b5b129637e688c8826",
+    "ejecucion-v01/verificacion-completa-v01.json": "b9f9a9ebdcf0540aa4fe6a65dfae0d6f1d9d8fb9009e7f713fd58f026db95f5e",
+    "informe-contexto-v01.md": "1c53c128319a265d7115d7cc53f43bef23afc323bf87f43732abaee83f86c36f",
+    "LEEME.md": "f347ec73b4b9a4bc9bba56cc3ffd3199f5c5b7a664d0516e72e7f20f58ba1354",
+    "plan-llm-v01.json": "ee4cab1f753e3f3495781d082d1fd86b93831b7778a11637f310b079df5be925",
+    "run_context_llm.py": "88c665d14324dbc6bf9930848ad1bbbe9262603621afa6f9d9455c96a944cb06",
+    "start-local.ps1": "24566a080e01569b295a9a3a8d4228a9a303927001d68199bc550455c43124d0",
+    "verify_llm.py": "9a6da64c5a52cf25ff9fc2bc7b8d8baa4437a8e64987909e4a345ce95e342221"
+  }
+}

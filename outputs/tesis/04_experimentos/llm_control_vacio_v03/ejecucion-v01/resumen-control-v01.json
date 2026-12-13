@@ -1,0 +1,478 @@
+{
+  "completed_utc": "2026-10-21T18:43:21.853644+00:00",
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "same_context_configuration": true,
+  "server_runtime": {
+    "version": "0.40.6"
+  },
+  "configuration_reselected": false,
+  "models_refit": false,
+  "final_test_executed": false,
+  "input_files_read": [
+    "03_datos\\entradas_contexto_presupuesto\\HOST-R1-development-v01.jsonl",
+    "03_datos\\entradas_contexto_presupuesto\\NET-TRACE-development-v01.jsonl",
+    "03_datos\\entradas_contexto_presupuesto\\HOST-R1-validation-v01.jsonl",
+    "03_datos\\entradas_contexto_presupuesto\\NET-TRACE-validation-v01.jsonl",
+    "03_datos\\control_contexto_vacio\\HOST-R1-development-v01.jsonl",
+    "03_datos\\control_contexto_vacio\\NET-TRACE-development-v01.jsonl",
+    "03_datos\\control_contexto_vacio\\HOST-R1-validation-v01.jsonl",
+    "03_datos\\control_contexto_vacio\\NET-TRACE-validation-v01.jsonl"
+  ],
+  "cases": 788,
+  "new_inference_calls": 493,
+  "reused_identical_requests": 295,
+  "new_calls_median_seconds": 1.5197729999781586,
+  "stored_metric_latency_note": "Per-group warm_median_seconds includes old latency for reused responses; it is not new masked-arm elapsed compute. New-call latency reported separately.",
+  "metrics": {
+    "development|HOST-R1": {
+      "cases": 32,
+      "weighted": {
+        "macro_recall": 0.8535353535353536,
+        "macro_correct_discard": 0.07142857142857142,
+        "by_scenario": [
+          {
+            "scenario": "fox",
+            "cases": 16,
+            "recall": 0.8888888888888888,
+            "recall_support": 9,
+            "correct_discard": 0.14285714285714285,
+            "correct_discard_support": 7
+          },
+          {
+            "scenario": "santos",
+            "cases": 16,
+            "recall": 0.8181818181818182,
+            "recall_support": 11,
+            "correct_discard": 0.0,
+            "correct_discard_support": 5
+          }
+        ],
+        "false_negatives_panel": 3,
+        "discarded_panel": 4
+      },
+      "unweighted": {
+        "macro_recall": 0.8535353535353536,
+        "macro_correct_discard": 0.07142857142857142,
+        "by_scenario": [
+          {
+            "scenario": "fox",
+            "cases": 16,
+            "recall": 0.8888888888888888,
+            "recall_support": 9,
+            "correct_discard": 0.14285714285714285,
+            "correct_discard_support": 7
+          },
+          {
+            "scenario": "santos",
+            "cases": 16,
+            "recall": 0.8181818181818182,
+            "recall_support": 11,
+            "correct_discard": 0.0,
+            "correct_discard_support": 5
+          }
+        ],
+        "false_negatives_panel": 3,
+        "discarded_panel": 4
+      },
+      "raw_unweighted": {
+        "macro_recall": 0.8535353535353536,
+        "macro_correct_discard": 0.24285714285714285,
+        "by_scenario": [
+          {
+            "scenario": "fox",
+            "cases": 16,
+            "recall": 0.8888888888888888,
+            "recall_support": 9,
+            "correct_discard": 0.2857142857142857,
+            "correct_discard_support": 7
+          },
+          {
+            "scenario": "santos",
+            "cases": 16,
+            "recall": 0.8181818181818182,
+            "recall_support": 11,
+            "correct_discard": 0.2,
+            "correct_discard_support": 5
+          }
+        ],
+        "false_negatives_panel": 3,
+        "discarded_panel": 6
+      },
+      "raw_weighted": {
+        "macro_recall": 0.8535353535353536,
+        "macro_correct_discard": 0.24285714285714285,
+        "by_scenario": [
+          {
+            "scenario": "fox",
+            "cases": 16,
+            "recall": 0.8888888888888888,
+            "recall_support": 9,
+            "correct_discard": 0.2857142857142857,
+            "correct_discard_support": 7
+          },
+          {
+            "scenario": "santos",
+            "cases": 16,
+            "recall": 0.8181818181818182,
+            "recall_support": 11,
+            "correct_discard": 0.2,
+            "correct_discard_support": 5
+          }
+        ],
+        "false_negatives_panel": 3,
+        "discarded_panel": 6
+      },
+      "effective_reviews": 26,
+      "raw_reviews": 24,
+      "schema_invalid": 0,
+      "citation_invalid": 7,
+      "technical_errors": 0,
+      "guard_changed_decision": 2,
+      "warm_median_seconds": 1.5891081999870948
+    },
+    "development|NET-TRACE": {
+      "cases": 32,
+      "weighted": {
+        "macro_recall": 0.75,
+        "macro_correct_discard": 0.375,
+        "by_scenario": [
+          {
+            "scenario": "fox",
+            "cases": 16,
+            "recall": 0.625,
+            "recall_support": 8,
+            "correct_discard": 0.375,
+            "correct_discard_support": 8
+          },
+          {
+            "scenario": "santos",
+            "cases": 16,
+            "recall": 0.875,
+            "recall_support": 8,
+            "correct_discard": 0.375,
+            "correct_discard_support": 8
+          }
+        ],
+        "false_negatives_panel": 4,
+        "discarded_panel": 10
+      },
+      "unweighted": {
+        "macro_recall": 0.75,
+        "macro_correct_discard": 0.375,
+        "by_scenario": [
+          {
+            "scenario": "fox",
+            "cases": 16,
+            "recall": 0.625,
+            "recall_support": 8,
+            "correct_discard": 0.375,
+            "correct_discard_support": 8
+          },
+          {
+            "scenario": "santos",
+            "cases": 16,
+            "recall": 0.875,
+            "recall_support": 8,
+            "correct_discard": 0.375,
+            "correct_discard_support": 8
+          }
+        ],
+        "false_negatives_panel": 4,
+        "discarded_panel": 10
+      },
+      "raw_unweighted": {
+        "macro_recall": 0.75,
+        "macro_correct_discard": 0.375,
+        "by_scenario": [
+          {
+            "scenario": "fox",
+            "cases": 16,
+            "recall": 0.625,
+            "recall_support": 8,
+            "correct_discard": 0.375,
+            "correct_discard_support": 8
+          },
+          {
+            "scenario": "santos",
+            "cases": 16,
+            "recall": 0.875,
+            "recall_support": 8,
+            "correct_discard": 0.375,
+            "correct_discard_support": 8
+          }
+        ],
+        "false_negatives_panel": 4,
+        "discarded_panel": 10
+      },
+      "raw_weighted": {
+        "macro_recall": 0.75,
+        "macro_correct_discard": 0.375,
+        "by_scenario": [
+          {
+            "scenario": "fox",
+            "cases": 16,
+            "recall": 0.625,
+            "recall_support": 8,
+            "correct_discard": 0.375,
+            "correct_discard_support": 8
+          },
+          {
+            "scenario": "santos",
+            "cases": 16,
+            "recall": 0.875,
+            "recall_support": 8,
+            "correct_discard": 0.375,
+            "correct_discard_support": 8
+          }
+        ],
+        "false_negatives_panel": 4,
+        "discarded_panel": 10
+      },
+      "effective_reviews": 16,
+      "raw_reviews": 16,
+      "schema_invalid": 0,
+      "citation_invalid": 0,
+      "technical_errors": 0,
+      "guard_changed_decision": 0,
+      "warm_median_seconds": 1.6345647500129417
+    },
+    "validation|HOST-R1": {
+      "cases": 400,
+      "weighted": {
+        "macro_recall": 0.31089625622348116,
+        "macro_correct_discard": 0.05744951983923456,
+        "by_scenario": [
+          {
+            "scenario": "harrison",
+            "cases": 200,
+            "recall": 0.030723756528943918,
+            "recall_support": 100,
+            "correct_discard": 0.01613774071629972,
+            "correct_discard_support": 100
+          },
+          {
+            "scenario": "russellmitchell",
+            "cases": 200,
+            "recall": 0.5910687559180184,
+            "recall_support": 100,
+            "correct_discard": 0.0987612989621694,
+            "correct_discard_support": 100
+          }
+        ],
+        "false_negatives_panel": 18,
+        "discarded_panel": 30
+      },
+      "unweighted": {
+        "macro_recall": 0.9099999999999999,
+        "macro_correct_discard": 0.060000000000000005,
+        "by_scenario": [
+          {
+            "scenario": "harrison",
+            "cases": 200,
+            "recall": 0.88,
+            "recall_support": 100,
+            "correct_discard": 0.02,
+            "correct_discard_support": 100
+          },
+          {
+            "scenario": "russellmitchell",
+            "cases": 200,
+            "recall": 0.94,
+            "recall_support": 100,
+            "correct_discard": 0.1,
+            "correct_discard_support": 100
+          }
+        ],
+        "false_negatives_panel": 18,
+        "discarded_panel": 30
+      },
+      "raw_unweighted": {
+        "macro_recall": 0.9,
+        "macro_correct_discard": 0.14500000000000002,
+        "by_scenario": [
+          {
+            "scenario": "harrison",
+            "cases": 200,
+            "recall": 0.88,
+            "recall_support": 100,
+            "correct_discard": 0.09,
+            "correct_discard_support": 100
+          },
+          {
+            "scenario": "russellmitchell",
+            "cases": 200,
+            "recall": 0.92,
+            "recall_support": 100,
+            "correct_discard": 0.2,
+            "correct_discard_support": 100
+          }
+        ],
+        "false_negatives_panel": 20,
+        "discarded_panel": 49
+      },
+      "raw_weighted": {
+        "macro_recall": 0.2624677764287409,
+        "macro_correct_discard": 0.13640119844219467,
+        "by_scenario": [
+          {
+            "scenario": "harrison",
+            "cases": 200,
+            "recall": 0.030723756528943918,
+            "recall_support": 100,
+            "correct_discard": 0.07594936708860761,
+            "correct_discard_support": 100
+          },
+          {
+            "scenario": "russellmitchell",
+            "cases": 200,
+            "recall": 0.49421179632853796,
+            "recall_support": 100,
+            "correct_discard": 0.1968530297957817,
+            "correct_discard_support": 100
+          }
+        ],
+        "false_negatives_panel": 20,
+        "discarded_panel": 49
+      },
+      "effective_reviews": 321,
+      "raw_reviews": 299,
+      "schema_invalid": 0,
+      "citation_invalid": 56,
+      "technical_errors": 0,
+      "guard_changed_decision": 22,
+      "warm_median_seconds": 1.5658161499886774
+    },
+    "validation|NET-TRACE": {
+      "cases": 324,
+      "weighted": {
+        "macro_recall": 0.9374576325043427,
+        "macro_correct_discard": 0.05500000000000001,
+        "by_scenario": [
+          {
+            "scenario": "harrison",
+            "cases": 200,
+            "recall": 0.9999152650086853,
+            "recall_support": 100,
+            "correct_discard": 0.03999999999999999,
+            "correct_discard_support": 100
+          },
+          {
+            "scenario": "russellmitchell",
+            "cases": 124,
+            "recall": 0.875,
+            "recall_support": 24,
+            "correct_discard": 0.07000000000000002,
+            "correct_discard_support": 100
+          }
+        ],
+        "false_negatives_panel": 5,
+        "discarded_panel": 16
+      },
+      "unweighted": {
+        "macro_recall": 0.9275,
+        "macro_correct_discard": 0.05500000000000001,
+        "by_scenario": [
+          {
+            "scenario": "harrison",
+            "cases": 200,
+            "recall": 0.98,
+            "recall_support": 100,
+            "correct_discard": 0.04,
+            "correct_discard_support": 100
+          },
+          {
+            "scenario": "russellmitchell",
+            "cases": 124,
+            "recall": 0.875,
+            "recall_support": 24,
+            "correct_discard": 0.07,
+            "correct_discard_support": 100
+          }
+        ],
+        "false_negatives_panel": 5,
+        "discarded_panel": 16
+      },
+      "raw_unweighted": {
+        "macro_recall": 0.9275,
+        "macro_correct_discard": 0.05500000000000001,
+        "by_scenario": [
+          {
+            "scenario": "harrison",
+            "cases": 200,
+            "recall": 0.98,
+            "recall_support": 100,
+            "correct_discard": 0.04,
+            "correct_discard_support": 100
+          },
+          {
+            "scenario": "russellmitchell",
+            "cases": 124,
+            "recall": 0.875,
+            "recall_support": 24,
+            "correct_discard": 0.07,
+            "correct_discard_support": 100
+          }
+        ],
+        "false_negatives_panel": 5,
+        "discarded_panel": 16
+      },
+      "raw_weighted": {
+        "macro_recall": 0.9374576325043427,
+        "macro_correct_discard": 0.05500000000000001,
+        "by_scenario": [
+          {
+            "scenario": "harrison",
+            "cases": 200,
+            "recall": 0.9999152650086853,
+            "recall_support": 100,
+            "correct_discard": 0.03999999999999999,
+            "correct_discard_support": 100
+          },
+          {
+            "scenario": "russellmitchell",
+            "cases": 124,
+            "recall": 0.875,
+            "recall_support": 24,
+            "correct_discard": 0.07000000000000002,
+            "correct_discard_support": 100
+          }
+        ],
+        "false_negatives_panel": 5,
+        "discarded_panel": 16
+      },
+      "effective_reviews": 281,
+      "raw_reviews": 281,
+      "schema_invalid": 0,
+      "citation_invalid": 1,
+      "technical_errors": 0,
+      "guard_changed_decision": 0,
+      "warm_median_seconds": 1.445642750011757
+    }
+  },
+  "model_loaded": {
+    "models": [
+      {
+        "name": "qwen3:4b-instruct-2507-q4_K_M",
+        "model": "qwen3:4b-instruct-2507-q4_K_M",
+        "size": 3877571133,
+        "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-10-21T13:53:21.8104005-05:00",
+        "size_vram": 3877571133,
+        "context_length": 8192,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "plan_sha256": "17f3c5d4689ff03218f61821183acf791fdd484c51ee05ee1d8d3f1a7d01980e"
+}

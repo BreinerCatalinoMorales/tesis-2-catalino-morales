@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "cases": 2696,
+  "counts": {
+    "HOST-R1|attack": 800,
+    "HOST-R1|benign_proxy": 800,
+    "NET-TRACE|benign": 800,
+    "NET-TRACE|attack": 296
+  },
+  "host_source_files_checked": 63,
+  "network_negative_cases_rechecked": 800,
+  "checks": [
+    "Regression for hyphenated hostname mapping",
+    "Regression for rotated log aliases",
+    "Panel SHA-256 matches manifest",
+    "No repeated group within cohort/scenario/detector",
+    "No source-event group shared across data partitions",
+    "No reference fields in observable input dictionary",
+    "All selected host negatives unmarked in referenced published annotations",
+    "All selected host positives have at least one marked source line",
+    "All 800 selected network negatives explicit-benign, DNS/weak/conflict exclusions retained"
+  ],
+  "not_certified": [
+    "Independent expert verdicts",
+    "Operational benignity",
+    "Statistical independence of neighboring events",
+    "Absence of all possible semantic label errors"
+  ]
+}
